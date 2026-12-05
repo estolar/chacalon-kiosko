@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:17:33.329Z",
+  "generatedAt": "2026-12-05T14:16:51.482Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,44 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Luis Galarreta ratifica respaldo a ministros ante cuestionamientos del Congreso",
+        "title": "Yenifer y el oro, una crónica de Fernando Vivas sobre la presidenta de la Comisión de Energía y Minas",
+        "summary": "Yenifer Paredes, la presidenta de la Comisión de Energía y Minas, cumplió su cometido partidario; pero a costa de muchas contradicciones y de pronósticos de derrota.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/yenifer-pareres-y-el-oro-una-cronica-de-fernando-vivas-sobre-la-presidenta-de-la-comision-de-energia-y-minas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/H2K2MOMGBBFXXDA2NFC46GHUSA.jpg?auth=038c84106ec74fdee0c6fc4f12efd75266a2da93e8f682f990c8ac042c7d5924&smart=true&width=1920&height=1080",
+        "publishedAt": "2026-12-05T12:36:42.000Z"
+      },
+      {
+        "title": "Cámara de Diputados aprueba cierre definitivo del Reinfo este 31 de diciembre: ¿cómo votaron las bancadas?",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/la-camara-de-diputados-aprueba-el-cierre-del-reinfo-el-31-de-diciembre-del-2026-como-votaron-las-bancadas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FKFFRPQ2VNE5ZP24QL4DKP2XDI.jpeg?auth=a28555a0c30a886fe51f01e1a89a8bfc156dc5984ca45d47b2fa84805e1c5867&smart=true&width=4160&height=2773",
+        "publishedAt": "2026-12-05T12:36:17.000Z"
+      },
+      {
+        "title": "Jeanette Alonzo y Renovación Popular no acuden a entrega de credenciales: así se desarrolló la ceremonia",
+        "summary": "Jeanette Alonzo, Rafael López Aliaga y los 21 regidores de Renovación Popular no asistieron a la ceremonia de entrega de credenciales organizada por el JEE de Lima Centro para las autoridades electas de la Municipalidad Metropolitana de Lima. En total, solo 13 de las 40 autoridades proclamadas acudieron al acto protoco",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/elecciones-2026-municipalidad-de-lima-jeanette-alonzo-regidores-de-renovacion-popular-no-acuden-a-ceremonia-protocolar-de-entrega-de-credenciales-del-jee-jne-4-de-octubre-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/4KNXZNNF2VCX3I77IWQ6WYWH2I.jpg?auth=5df553e5073b042bb829018b92117fb9fbee67cad717d61266349e85abbe8cdb&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-05T12:34:04.000Z"
+      },
+      {
+        "title": "Luis Galarreta ratifica respaldo a canciller Espá y ministro Shinno ante cuestionamientos del Congreso",
         "summary": "Luis Galarreta ratificó el respaldo del Ejecutivo a los ministros Carlos Espá y Guillermo Shinno ante los cuestionamientos formulados en la Cámara de Diputados.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/luis-galarreta-ratifica-respaldo-a-ministros-ante-cuestionamientos-del-congreso-carlos-espa-guillermo-shinno-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/IDRGGRX6ERC3ZLEDDACTOU2JQI.jpg?auth=9b1f48403b5eecdd13f5280b3457c4011e2b78db78ea7d86058019d5ed35281c&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-05T02:33:47.000Z"
+        "publishedAt": "2026-12-05T12:33:50.000Z"
+      },
+      {
+        "title": "Algo está cambiando",
+        "summary": "Algo está cambiando en el país. Contra todo pronóstico, la Cámara de Diputados aprobó el dictamen en minoría sobre la ley MAPE que confirma la extinción del malhadado Reinfo el 31 de diciembre y le da al Minem un plazo de seis meses a partir de enero para culminar el “proceso de adecuación” de los que están en el Reinf",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/opinion/columnistas/algo-esta-cambiando-por-jaime-de-althaus-ley-mape-reinfo-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/SX7QCJ2TYNDWXEGW4ODFFWF4XU.jpg?auth=fad25fd4bf6311a6d0899b91220bf1830754fa058b197e322e2b2b59f3f83aa3&smart=true&width=1202&height=632",
+        "publishedAt": "2026-12-05T05:32:00.000Z"
       },
       {
         "title": "Primer ministro saluda cierre del Reinfo aprobado en la Cámara de Diputados",
@@ -46,104 +78,72 @@
         "url": "https://elcomercio.pe/politica/al-menos-seis-integrantes-de-la-comision-de-energia-y-minas-tiene-vinculos-o-han-respaldado-a-la-mineria-informal-quienes-son-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/QVJO7O4RXVG4NDWGNT3ICKQGCI.jpg?auth=cc385db1fee1bd625e146e5a375e81c247dc58dca3ae1f87b4451dc68d2a8e06&smart=true&width=1200&height=647",
         "publishedAt": "2026-12-04T23:01:00.000Z"
-      },
-      {
-        "title": "JEE entregó credenciales a autoridades electas de Lima para el período 2027-2030",
-        "summary": "El JEE de Lima Centro realiza este viernes 4 de diciembre la ceremonia de entrega de credenciales a Jeanette Alonzo Contreras como alcaldesa electa de Lima y a Rafael López Aliaga como primer regidor, junto con los demás integrantes del Concejo Metropolitano para el periodo 2027-2030. Los regidores de Renovación Popula",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/en-vivo-jeanette-alonzo-y-rafael-lopez-aliaga-jee-entrega-este-viernes-las-credenciales-a-la-alcaldesa-y-los-regidores-electos-de-lima-quienes-participan-y-quenes-no-asisten-a-la-ceremonia-renovacion-popular-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/AW5RIYW67VAURHKXCETCEVJQDU.jpeg?auth=6a31a6ff338bf83c571ebd2287a7ba4cf521b9cb5bb87ddaa76c76d9be73145b&smart=true&width=1266&height=706",
-        "publishedAt": "2026-12-04T22:58:14.000Z"
-      },
-      {
-        "title": "Municipalidad de Lima inicia proceso de transferencia de gestión con alcaldesa electa Jeanette Alonzo",
-        "summary": "La Municipalidad Metropolitana de Lima instaló la Comisión de Transferencia de Gestión Administrativa con la participación de Renzo Reggiardo y Jeanette Alonzo.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/municipalidad-de-lima-inicia-proceso-de-transferencia-de-gestion-con-alcaldesa-electa-jeanette-alonzo-renzo-reggiardo-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/45U53PG63REX3GXKHA5P54HGIA.jpg?auth=a7106eb671597e0b2e5b699b50e7aa138177eb2d301e6df61246cf0fcd790830&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-04T21:57:27.000Z"
-      },
-      {
-        "title": "Ministro de Energía y Minas, Guillermo Shinno, será interpelado el viernes 11 de diciembre",
-        "summary": "El Pleno de la Cámara de Diputados aprobó la moción de interpelación en contra del ministro de Energía y Minas, Guillermo Shinno, para que responda por cuestionamientos en la gestión de su sector. La decisión del hemiciclo establece que el titular de la cartera será citado para presentarse el viernes 11 de diciembre a ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/ministro-de-energia-y-minas-guillermo-shinno-sera-interpelado-el-viernes-11-de-diciembre-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/SD756DE6HFFJLFEOMR3WNGT5XI.jpg?auth=e9997de0329863977e0bb74d3d3c6c62e79089fa672c2b617b6089b4461333c7&smart=true&width=1321&height=903",
-        "publishedAt": "2026-12-04T20:35:56.000Z"
-      },
-      {
-        "title": "Congreso da el primer paso para cerrar el Reinfo: las claves de la nueva Ley MAPE que aprobó la Cámara de Diputados",
-        "summary": "Horas después de que la Comisión de Energía y Minas de la Cámara de Diputados aprobara el dictamen en mayoría que pretende ampliar el Registro Integral de Formalización Minera (Reinfo) hasta fines de 2027, en el marco de la nueva Ley MAPE, las bancadas de Fuerza Popular, Renovación Popular y Partido de Buen Gobierno pr",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/la-ley-mape-de-fuerza-popular-renovacion-y-buen-gobierno-cuales-son-los-puntos-claves-del-dictamen-que-busca-cerrar-el-reinfo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/FJZBQ5YTC5BFVICK75IYDW6EK4.jpg?auth=87eab7d4dfa8136164b19ea34ead7bfddd315066ff6bb266d2d66837dbf7627f&smart=true&width=1170&height=762",
-        "publishedAt": "2026-12-04T20:21:09.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Finlandia, el país “más feliz” del mundo, apunta a los minerales críticos de Perú: ¿por qué?",
-        "summary": "Timo Jaatinen, viceministro de Economía y Empleo de Finlandia, precisó a Gestión los frentes de colaboración económica que su país busca explorar con Perú en los próximos años. Aquí los detalles.",
+        "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
+        "summary": "La identificación de los beneficiarios del bono preventivo de S/200 estará a cargo del Estado y no requerirá ningún trámite por parte de los ciudadanos, informó Maritza Canales Martínez, ministra de Desarrollo e Inclusión Social.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/finlandia-el-pais-mas-feliz-del-mundo-apunta-a-los-minerales-criticos-de-peru-por-que-noticia/",
-        "image": "https://gestion.pe/resizer/v2/TIDSFEYHHNFBXCSVILTUQ26WLM.jpg?auth=828b2d7ca16cf1d9f4232e2f44e2714b209c818b8c110e70efb188b246f6b351&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-05T00:54:00.000Z"
+        "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
+        "image": "https://gestion.pe/resizer/v2/RCBR7PPB65CZREVB2PQWKYPWNU.png?auth=542da17c9423dc9f86d7a94507cd9273f0c88fa939ae35e6519124a4343f5f75&smart=true&width=1400&height=800",
+        "publishedAt": "2026-12-05T13:26:51.000Z"
       },
       {
-        "title": "Autorizan aumento de la cuota del Perú en el FMI: ¿Cuántos millones se aportará ahora?",
-        "summary": "Autorizan aumento de la cuota del Perú en el FMI: ¿Cuánto se aportará ahora el país? Propuesta del BCRP para aumentar la cuota del Perú en el FMI ahora deberá ser debatida por el Senado.",
+        "title": "Almacenes tipo A ganan terreno en Lima: precios se ajustan ligeramente al alza",
+        "summary": "El mercado de almacenes en Lima y Callao registró un desempeño positivo durante la primera mitad de año y se espera que mantenga ese dinamismo de cara al cierre del 2026. A pesar del contexto macroeconómico y climático, el sector muestra una sólida resiliencia, impulsada por la constante demanda de espacios y la incorp",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/autorizan-aumento-de-la-cuota-del-peru-en-el-fmi-cuanto-se-aportara-ahora-el-pais-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BJ4G4IPEFVDRXIDLCPMA2PYAGE.jpg?auth=b73da08355344b0b445eca39966e019ec5ce3fa169b554dcb00f4d55f582ac0f&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-05T00:13:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/almacenes-tipo-a-ganan-terreno-en-el-mercado-precios-se-ajustan-ligeramente-al-alza-noticia/",
+        "image": "https://gestion.pe/resizer/v2/ZYOR4GW3BBCLXD6T5CLHQKRESI.jpg?auth=3bd590e5ab16f6ecee4bd77160f4e5917735b3aca8a1d7f8e086795f1b933437&smart=true&width=2560&height=1440",
+        "publishedAt": "2026-12-05T12:22:33.000Z"
       },
       {
-        "title": "Roque Benavides: casi el 50% del consumo de electricidad del Perú proviene de la minería",
-        "summary": "Roque Benavides, presidente de Compañía de Minas Buenaventura, se presentó en un evento del Consejo Empresarial Alianza por Iberoamérica (CEAPI) y advirtió sobre la falta de formalización en minería.",
+        "title": "Jockey Club del Perú proyecta utilidad de S/2 millones en 2026 tras más de una década de pérdidas",
+        "summary": "Jockey Club del Perú proyecta cerrar 2026 con ganancias y busca elevar los ingresos por eventos sociales y corporativos, además de evaluar nuevos proyectos inmobiliarios para 2027.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/roque-benavides-casi-el-50-del-consumo-de-electricidad-del-peru-proviene-de-la-mineria-noticia/",
-        "image": "https://gestion.pe/resizer/v2/S7JP4NWGOREF7ATYQFV56OGRPA.jpg?auth=f4e45cf3a4a0c6304cd7947e3a752c97cb90cfa26222beaf18b3c0833208969b&smart=true&width=1024&height=768",
-        "publishedAt": "2026-12-05T00:04:55.000Z"
+        "url": "https://gestion.pe/economia/jockey-club-del-peru-proyecta-utilidad-de-s2-millones-en-2026-tras-mas-de-una-decada-de-perdidas-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4AKXQZ2E75C27CJKPL3QPBYUOU.png?auth=19890a70b926e1d87910d316eb3d363dd844adddb95e47a74b7e92188d7da9c3&smart=true&width=1536&height=1024",
+        "publishedAt": "2026-12-05T12:00:00.000Z"
       },
       {
-        "title": "Si caen las ventas por El Niño: ¿la empresa podrá aplicar la suspensión perfecta de labores?",
-        "summary": "Durante el periodo de suspensión perfecta de labores el personal de una empresa no trabaja y tampoco recibe un pago.",
+        "title": "Pesimismo no se va: expectativas sobre la economía a 3 meses se mantienen en terreno negativo",
+        "summary": "La encuesta de expectativas del BCRP mide también seis indicadores de situación actual y hay preocupación por uno de ellos.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/si-caen-las-ventas-por-el-nino-la-empresa-podra-aplicar-la-suspension-perfecta-de-labores-noticia/",
-        "image": "https://gestion.pe/resizer/v2/HXCMOKYVCNHUTGKZ2IGFJLFHEY.jpg?auth=f997c7a7aeffc7aa4342b6d1ef169bb1d57cfd162db5d6e630f21eae6d16f940&smart=true&width=1174&height=653",
-        "publishedAt": "2026-12-04T22:31:00.000Z"
+        "url": "https://gestion.pe/economia/expectativas-sobre-la-economia-a-3-meses-se-mantienen-en-terreno-negativo-en-noviembre-y-pesimismo-no-se-va-noticia/",
+        "image": "https://gestion.pe/resizer/v2/NESDRPOXRFHHNB6ONDUTFAGAPQ.jpg?auth=6cc922f3fcb28708c6934721f572045adb680e2490b93d6710b7b1630b896bd4&smart=true&width=1200&height=690",
+        "publishedAt": "2026-12-05T10:59:00.000Z"
       },
       {
-        "title": "Perú apunta a elevar en 5% el comercio con países de la Alianza del Pacífico en 2027",
-        "summary": "El Perú se ha propuesto incrementar en 5% las exportaciones e importaciones entre los países integrantes de la Alianza del Pacífico durante el 2027. La meta forma parte de las prioridades económicas y comerciales que promoverá el país cuando asuma la presidencia pro tempore del bloque, informó el ministro de Comercio E",
+        "title": "Inflación: expectativas de analistas y sistema financiero superan el 5% en 2026, ¿y 2027?",
+        "summary": "Adrián Armas, del BCRP, dijo recientemente que “la proyección del banco es que la inflación va a regresar al rango meta del BCRP en el horizonte de proyección, que es hasta finales del 2027″. ¿Qué piensan los actores del mercado?",
         "source": "Gestión",
-        "url": "https://gestion.pe/peru/peru-apunta-a-elevar-en-5-el-comercio-con-paises-de-la-alianza-del-pacifico-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/6PQSRZSFBVBK7EKAVSNNVU676M.jpg?auth=25402450659eaa1e8ddc81fc8248e8cea291453b1f5ef00f8d335cf2afdc0aff&smart=true&width=1200&height=801",
-        "publishedAt": "2026-12-04T22:07:20.000Z"
+        "url": "https://gestion.pe/economia/alza-de-precios-expectativas-de-analistas-y-sistema-financiero-sobre-inflacion-superan-el-5-para-2026-y-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/VUF24PWW4ZH7DAONJTNFBFL3WQ.jpg?auth=62eca0e193e576b899bb7c88a85d4e9a6fc8844189c14f880013b3103e56ac51&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-05T10:48:00.000Z"
       },
       {
-        "title": "El desafío de invertir en 2027: ¿qué deben mirar los inversionistas?",
-        "summary": "Especialistas señalaron los factores a monitorear durante el evento “Inversiones 2027: Perspectivas y escenarios para anticipar tus decisiones”, organizado por SURA Investments.",
+        "title": "Indecopi: empresas ya no podrían “retractarse” tras allanarse a una denuncia",
+        "summary": "Indecopi cambia de criterio sobre el allanamiento de empresas denunciadas. Conoce cuándo ya no podrán retractarse y qué derechos conservan.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/mercados/el-desafio-de-invertir-en-2027-que-deben-mirar-los-inversionistas-noticia/",
-        "image": "https://gestion.pe/resizer/v2/OKELND2WNRFJNN4RIUUJNS7D4U.jpg?auth=e8ae0ea54e38b5e62d04ab2a2c12df2e024e3d5a67e6161e91c87b7452aef2f2&smart=true&width=1342&height=897",
-        "publishedAt": "2026-12-04T22:06:31.000Z"
+        "url": "https://gestion.pe/economia/indecopi-cambia-de-criterio-empresas-ya-no-podrian-retractarse-tras-allanarse-a-una-denuncia-de-que-se-trata-el-ajuste-noticia/",
+        "image": "https://gestion.pe/resizer/v2/SA2FP2DEIJFPJMGMSXCNUGD7VI.jpg?auth=eaf9e453feccc958d403b3b861b941544072aa3ae1fc9f8a0cf53f9fc676b9ed&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-05T10:47:00.000Z"
       },
       {
-        "title": "Sport Boys fuera de la Liga 1: irá al TAS y cambia plan de viabilidad ante SUNAT, ¿qué pasó?",
-        "summary": "Sport Boys se quedó si la licencia para jugar la Liga 1 2027, en su centenario, por no acreditar pago de deudas ante SUNAT.",
+        "title": "Caja Trujillo se acerca al mercado de valores, ¿cuánto espera captar en su primera emisión?",
+        "summary": "La entidad había adelantado a Gestión, en una entrevista concedida a inicios de año, su intención de incursionar en este mercado. Ahora cuenta con mayores detalles sobre la operación.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/sport-boys-fuera-de-la-liga-1-para-2027-ira-al-tas-y-cambia-plan-de-viabilidad-ante-sunat-noticia/",
-        "image": "https://gestion.pe/resizer/v2/YCRBFCIMOFCQRNPBSO7IAX367E.jpg?auth=a511c535197f70c24425a7be390ef8f753abf7a107b4972bbec7e813c4aea4ae&smart=true&width=2048&height=1366",
-        "publishedAt": "2026-12-04T21:54:45.000Z"
+        "url": "https://gestion.pe/economia/mercados/caja-trujillo-se-acerca-al-mercado-de-valores-cuanto-espera-captar-en-su-primera-emision-noticia/",
+        "image": "https://gestion.pe/resizer/v2/JRARGN4OIBDHPMXBBBT6GCUX2Y.jpg?auth=38f6469a1011ea28ae0ee869b5925c552303971e04ba80f31bbb1c932af60e1c&smart=true&width=1281&height=1003",
+        "publishedAt": "2026-12-05T10:10:00.000Z"
       },
       {
-        "title": "¿Dónde invertir US$ 10,000? Platino, bonos o semiconductores: Tres expertos opinan",
-        "summary": "En medio de las turbulencias que sacuden a Wall Street, las inversiones menos llamativas empiezan a ganar atractivo. La incertidumbre en torno a la inteligencia artificial ha provocado fuertes altibajos en las acciones de las grandes compañías tecnológicas. La salida a bolsa de Anthropic y la destitución y posterior re",
+        "title": "Trabajadores temporales: los “verdaderos” requisitos para justificar esto contratos",
+        "summary": "Sunafil precisa qué deben acreditar las empresas para contratar trabajadores temporales y qué pruebas deben sustentar las inspecciones laborales.",
         "source": "Gestión",
-        "url": "https://gestion.pe/g-de-gestion/reportaje/donde-invertir-us-10000-platino-bonos-o-semiconductores-los-expertos-opinan-noticia/",
-        "image": "https://gestion.pe/resizer/v2/RPDOQRZAURG3PMB3GWDR5TX57I.jpg?auth=781d05a013483910952e2be39f9b4f2ef2113b1d4a42cf888f0dea00c165a86a&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-04T21:42:00.000Z"
+        "url": "https://gestion.pe/economia/management-empleo/trabajadores-temporales-por-incremento-de-actividad-los-verdaderos-requisitos-para-justificar-esto-contratos-lo-que-dice-sunafil-y-el-tribunal-de-fiscalizacion-laboral-noticia/",
+        "image": "https://gestion.pe/resizer/v2/KEAL2GNJDFFWTNR6IDKGI3XRE4.jpg?auth=1d8aefe4f218fcaa2d27e31786f336b0d0cfd6f85b8db091c2f577d979e5d00a&smart=true&width=1600&height=899",
+        "publishedAt": "2026-12-05T10:05:00.000Z"
       }
     ],
     "sociedad": [
@@ -180,22 +180,6 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
-        "title": "Presupuesto Público de 2027 se define el viernes 20 de noviembre: Lo que contempla - Infobae",
-        "summary": "Presupuesto Público de 2027 se define el viernes 20 de noviembre: Lo que contempla &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2YyeDVwYjJQblBnRGhnT1JSSFc3SW5PN3hzMnVwRFRiM2VRVVZLcng4ZXV0QmFuVDRaaHIycnBDeVJyTTdfWXpPLWpjOERQZHgzWGtLLUFaWjhpczhiS0toY3RZMEk3V2xBWTUwT3FxRHgyc0w2ZEMtV0RuV1FwRUlQYnd1UjhsdDFOVzhfaVItbkt0Vm1wb2RUa1I2UHlmRUVTOFlxVFZnSG9PSEQ3Y0FpWWJITzNzcEEyZFZWa9IB2gFBVV95cUxQajZyb3VHZlZIOU55bzk2czNSNlV0OFJUS19XTXZnMm9SS09TRVpuWUVPQUdadTVYSEZ0YXU2WDhBTWFuc1Q5UlBrNGhBUE1hMXJDSzNqdnA2M0RGRjJGT1cyWUVTUWhNOEd3c0NpU184Wl9XYllMbWNERC12WmlJeEZ6RFVzQ2xHM0k0MFpoajZhZ3c1NHhZM3I4Q3hsZzZYQTY0d2JBWG02M0o2MHlVSW9DR0xvVjFaZERZNFF4cjJWUHg3Y0liWTBYZ1NhLS1UbXlYelZQTWpkZw?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-14T08:00:00.000Z"
-      },
-      {
-        "title": "Seguridad, El Niño y obras: los tres frentes con los que el Gobierno peruano busca marcar sus primeros 100 días - ICNDiario",
-        "summary": "Seguridad, El Niño y obras: los tres frentes con los que el Gobierno peruano busca marcar sus primeros 100 días &nbsp;&nbsp; ICNDiario",
-        "source": "ICNDiario",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZWxEMENnQUlTOGFjcDJNTGdqQ3lVMDFTS1lNcVpBazRiZXotYjlMd3h0RjdHNm5WX2pxUjRyVEd2M2tucnZ5S0F5dDNTa051ZTlleWtIQVpJZFdETG1HTXVyS1pxUVB6bERzWnh0V05sRzd3dkplekZrSEFhOXc3QVRzUHdPQjRnNFpEUW9mdUhNTllvMHpJLVRsdlJhSVdPQ2pzSFljcjhZai1sNmxucjlGZ2Z2djI4VXprZDlCTXZ4bHExQVM3MTlTZUNxRVREZWEwNW9RWQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-06T08:00:00.000Z"
-      },
-      {
         "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - Visión 360",
         "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; Visión 360",
         "source": "Visión 360",
@@ -210,6 +194,22 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
         "image": "",
         "publishedAt": "2026-10-30T07:00:00.000Z"
+      },
+      {
+        "title": "Fujimori elogia en El Salvador la receta de seguridad de Bukele: “Es un faro de esperanza para Latinoamérica” - EL PAÍS",
+        "summary": "Fujimori elogia en El Salvador la receta de seguridad de Bukele: “Es un faro de esperanza para Latinoamérica” &nbsp;&nbsp; EL PAÍS",
+        "source": "EL PAÍS",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjRKZUZhYVpVX21qdEMtMGVCNkYxVmUxcUphdGt2X1R0czFlckZfYkc2TEdXRnAyVkh2YWYzYThoZnZzN2tZOTZpN01ua29IbWdKU1I0VVNEZlNCVVpaQVN3S21NVXVEUWozZU9xUDdEUUdHNThoa09UVGpZOHhVZ3ptVHo4cnJHRm1sRW5rTWltMGRvd1ZfSHRCRnFueGNiREx4OXRpbGdyamI2TXh0U1ByX182b2MxT19ETFR6U1JSN1NIN2ViZEx3N09FcmJlS01TZUVTN0x2eGtwT09XRjNmY9IB9wFBVV95cUxQQkoyZ1Y0LWFwcGVqR0dXZDk1V2MxU0NCSDBBMEhOcGZLeW9UM21ITXpCTGlNTVpGTzhFSmk4MzFXcWNnUjRHUElLWTc3TkxtaUQ5QTJPMFRObEprWWxrZHYyRVZoMHN2elo0Qk14THJPRTZWdEZUM1BUZlFPMDU5RU1VYUd4bzNHREdMdUx2anp3VndWX2FxSHVuMFUyVnczbDNNc3lHNzF6cVZIQnQwNGpiN0RvRzR2SWxIMjBENERjTzhMMFVBQWdRM0sxZXNxQjNnbGYwT3ptdjlXclhzLU1vdEo0ZDNTTjNLSDB2S0ozcDNXd2xz?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-29T07:00:00.000Z"
+      },
+      {
+        "title": "El Minsa aprueba lineamientos para el uso seguro y ético de inteligencia artificial en sus sistemas - Infobae",
+        "summary": "El Minsa aprueba lineamientos para el uso seguro y ético de inteligencia artificial en sus sistemas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenpfM2l5cGdQQWEtdV9OZnhzZk1BemQ2Ym1zYThvRkYzcENRak9tLS1NTFU5TXdHa2x0OTlBcHR5ZlE3QWl6cG15d0dLdzQtS2E3YzhQVDNrM1VTM0lQSVdDQnZJOU9RQ2ZuNFJXTGtvSGtfcnNZcERtWEl4Z2oxc2dmc2ExX2dlb3ZVNkt1enBIMlZzcGRPNlJPSENoUVVWdDFZdG85Q01wdFZ2Q2poa19BR19KS2pqRDhINWMwdEx0WjdWTHhNYWluWTdBTEZONzhqeWdlUdIB8gFBVV95cUxNMzAyY1RSUmpVNjBqaHBnVHFzejZELTFQYXhfMW8tLUd6dEtFODY1ZUZpWE1nd1ZfeXE2NFNzWkROcy13dWJ6cXFFT0tYeVhjaVRqYlRRbk00ZUhxTVN6Z1BOcW1TMWVXWERwNVVTSThiUEpPbDdGY1VQeVd4X2FUNlBuX2JwQldoT3kyVmEwc080YnhpRUtMN0xNR3RsWjRCaFhoYjNvb29mMzZBT1hhUTFtSk5VSEtkVkNBUWVXUTNEMjBQS05aRkwtVE1iLUsxUzg0Y2JwUmJyLTgzOFlxN1hWa21OLTdKZk5wbDQtbVNtQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-06T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -370,6 +370,14 @@
         "publishedAt": "2026-12-02T20:04:50.000Z"
       },
       {
+        "title": "IA y competitividad digital por Juan Carlos Mathews - Perú 21",
+        "summary": "IA y competitividad digital por Juan Carlos Mathews &nbsp;&nbsp; Perú 21",
+        "source": "Perú 21",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTlV5M2hHVVdPOWd4bHh3Mzh4bzdWRkFobmxVNW5kY0V0cGI1elZsbEFIMVFjdmlTTXM5N3dkYXozSnB4RGlfRVYyMlgzSVVZSXlJRC1XV3R4UWZhZmhvTFY0b3BUUm9ieXBfUklJVmhjRnhQTUZqeE55Wnozd1Jwa2hld3PSAYoBQVVfeXFMTnY3SVNMcDhDWUtQZ2FheC1MU3dSWE9uSVgyX2thRjVUNnhrVDFNUUYyaUY3dnVxX1VjR04yRTQzR1BVRk9ZdnJQc3RDbFBTMVJWLXFodDlPV096QmFlOGEyWEFFVXRUbWRFQWFLTnBHaWNSVjdXbUJxXzRQbDB2ZEY2UGtXVk1fQnN3?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-01T23:19:08.000Z"
+      },
+      {
         "title": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago? - Perú Retail",
         "summary": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago? &nbsp;&nbsp; Perú Retail",
         "source": "Perú Retail",
@@ -400,17 +408,17 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
         "image": "",
         "publishedAt": "2026-11-24T08:00:00.000Z"
-      },
-      {
-        "title": "Ciberseguridad empresarial en la era de la IA: cuáles son y cómo prevenirlos - La República",
-        "summary": "Ciberseguridad empresarial en la era de la IA: cuáles son y cómo prevenirlos &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNi1xeWpqekZwYThTS0VOcUVBc0RsdHJiazU5aXVVTnFGTjNRYzhpR1ZOZjRXeDAxNzJtcl81TEI0U3I0RFZ3cUQ4NTVJTDlBYkJVX09sV3pBNFp3QTI0RDZiVWlWNjlJYjNnUTE1VjR0MmNMUEFucnZ6QlZjNHlGQVFvMjA1c29SQWZpWTdGbGsxUFh6RFV5ai1wUTduQ2lsU2Y1RGtfYkE0a1o4LVZGTjRLdnlITzB3TmI2dXJ2aWotaVhXNTlWQVVZMlBfckJLRW4zSFhJREV0RGNiX0RSejF4czlaOWhnX00tQ0lfTQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-20T20:46:13.000Z"
       }
     ],
     "tendencias": [
+      {
+        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
+        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
+        "source": "Gastrolab",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-26T07:00:00.000Z"
+      },
       {
         "title": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral - https://hbanoticias.pe/",
         "summary": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral &nbsp;&nbsp; https://hbanoticias.pe/",
@@ -466,14 +474,6 @@
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDdQVXh1NTJtWjY0ZFN3dGNLclJncG1udmlobUJYT0VoQ1Jfb0lxQXJUU2tuTGZTLWtKeEY1Y2xMdXhwQ3dXX05ocHUwal8talFLdHhNUmU0STZuWXEyLTVfSnVFaUV0T3VYNk5EaHJIaTNDcV9rMUNXVzV0QUVEcXNfaDk0UjVSWEdDOC1fcHFBdjg3alJ2ckpOaFNVSkt2WWhBeUcwQUoxcnRtU2lyZVBjQXdMaUxQTnhkZXBRaWdDSjRGNWRpSEdZcVZ3WFV0Q3p0cjhqMnF5U3U4Y1E?oc=5",
         "image": "",
         "publishedAt": "2026-08-29T07:00:00.000Z"
-      },
-      {
-        "title": "Qué quiere decir la expresión “farmear aura”: así es la tendencia viral en redes sociales - Infobae",
-        "summary": "Qué quiere decir la expresión “farmear aura”: así es la tendencia viral en redes sociales &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZGdDYk8yYWZZa1pGdmhMYWxkU2RkNDBFamVzRWg5dnZjal9kMUtiVGpENS1hUS1QdGhoMjAwSUZkYkpKMjlXSzhzaDhDcUVTU1RPVjdreHRJc0pGUWhnbERmNVhkOW9aNi1WSk1xQkhSdWdOWkhnUTNkSmo3VWNlU1pEUVg3NFI4VmFpTjlKang2enlMMFMwbFBXVkZjc2toUF8tZVBhal9Xa01YaUg1X0xxOUhjSDlBNjkwd3FGVDJmT3l20gHfAUFVX3lxTFA3WktjdXNIbUg3a2w0X200YW1sV04tYVJ0UVl1Mk40RWlCd25GTUt2YUl0dld4MTFMLWVsak5uejdOX0gwQ01iNWFfSGFxSDczb3UtNlVKaHJVRTlBLW52UVQtQmV6SXlUMUd5OHhCbThfSXZmUG0wMVVzZGQ0T0NySnN5OXdZS0FLMFlVUjRvQV8xTGFRWTN6Y2dYRzFZY00tb3U4N0FQUVRCalljSkIzRTVUYXhHV2o3VGZlQmRJSEY5dkgwd05ENXphLW83ZU9rRXNnbVRZcm1hcHhOOTg?oc=5",
-        "image": "",
-        "publishedAt": "2026-08-23T07:00:00.000Z"
       }
     ],
     "farandula": [
@@ -503,7 +503,7 @@
       },
       {
         "title": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conduct",
-        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, aunque aún no confirma el canal ni el formato definitivo. #Expre",
+        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, &nbsp;&nbsp; Facebook",
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZExXbW1XdXJFcjlMc24xa244M0hta3lETG5aQTdfaU5mc0RDNmZQYWROclZxVFhmLUt5UlBwbmg4a0p2dTJyb3RMbWppVzg5UUthVHFOMGFBY1FLMHktUjRTdUE1MWZTUmpSMkJ6S0FJVXNaOGdrMkZIb2MwWUZwVXU1NlZfSWhiYU05MWprdHNpNURFYU5xYWhDUGVEdlAybFE0R1ltMEtyNUN3al9CZnVYUldKYkNRb2RIbC1BTmVKWE4tVmxQa0JqaTRkT1kyQXNXVEg5SlhNLVR4WllERjMxWnNkS1dsTmhfeGtyc2VadXJGREE?oc=5",
         "image": "",
