@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:54:59.230Z",
+  "generatedAt": "2026-12-06T03:12:40.997Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -22,6 +22,14 @@
         "url": "https://www.hildebrandtensustrece.com/reportaje/articulo/3053",
         "image": "https://www.hildebrandtensustrece.com/storage/reportaje/hVBeDlrEzIryyBCXiTEGcV4X7SxvFjgV1gMCGvCm.jpg",
         "publishedAt": "2026-09-01T00:00:00.000Z"
+      },
+      {
+        "title": "Organizaciones destacan relevancia del Acuerdo BBNJ para los intereses marítimos del Perú",
+        "summary": "Cinco entidades de derecho internacional y ambiental resaltaron los beneficios científicos del tratado BBNJ, aclarando que mantiene intacta la soberanía sobre las 200 millas y la posición frente a la Convemar.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/organizaciones-destacan-relevancia-del-acuerdo-bbnj-que-regula-la-conservacion-y-uso-sostenible-de-la-biodiversidad-en-altamar-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/SKR2LXJECFCPHB6PFZNBIGBIAE.jpg?auth=3bd33fc7f0c658f06e95daf0c249a2f48305ca2a3f80eb41501d204349836206&smart=true&width=1600&height=900",
+        "publishedAt": "2026-12-06T00:17:28.000Z"
       },
       {
         "title": "Congreso da el primer paso para cerrar el Reinfo: las claves de la nueva Ley MAPE que aprobó la Cámara de Diputados",
@@ -70,17 +78,17 @@
         "url": "https://elcomercio.pe/politica/elecciones-2026-municipalidad-de-lima-jeanette-alonzo-regidores-de-renovacion-popular-no-acuden-a-ceremonia-protocolar-de-entrega-de-credenciales-del-jee-jne-4-de-octubre-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/4KNXZNNF2VCX3I77IWQ6WYWH2I.jpg?auth=5df553e5073b042bb829018b92117fb9fbee67cad717d61266349e85abbe8cdb&smart=true&width=1200&height=647",
         "publishedAt": "2026-12-05T17:11:00.000Z"
-      },
-      {
-        "title": "¿Quién es Carlos Arias Lazarte, elegido presidente del Poder Judicial para el período 2027-2028?",
-        "summary": "El juez supremo, Carlos Arias Lazarte, fue electo presidente del Poder Judicial (PJ) para el período 2027-2028.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/perfil-carlos-arias-lazarte-quien-es-el-nuevo-presidente-del-poder-judicial-2027-2028-magistrado-afirmo-que-la-justicia-debe-estar-mas-cerca-de-las-personas-detalles-de-la-eleccion-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/4PGOH6MUTVHCLJFIA4ZPK22DFQ.png?auth=076f6c99ff92de112b824418c5bebc51225edf31d09386bf552905ece5ed9eaa&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-05T15:37:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Si caen las ventas por El Niño: ¿la empresa podrá aplicar la suspensión perfecta de labores?",
+        "summary": "Durante el periodo de suspensión perfecta de labores el personal de una empresa no trabaja y tampoco recibe un pago.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/si-caen-las-ventas-por-el-nino-la-empresa-podra-aplicar-la-suspension-perfecta-de-labores-noticia/",
+        "image": "https://gestion.pe/resizer/v2/HXCMOKYVCNHUTGKZ2IGFJLFHEY.jpg?auth=f997c7a7aeffc7aa4342b6d1ef169bb1d57cfd162db5d6e630f21eae6d16f940&smart=true&width=1174&height=653",
+        "publishedAt": "2026-12-06T00:21:00.000Z"
+      },
       {
         "title": "Pesimismo no se va: expectativas sobre la economía a 3 meses se mantienen en terreno negativo",
         "summary": "La encuesta de expectativas del BCRP mide también seis indicadores de situación actual y hay preocupación por uno de ellos.",
@@ -136,14 +144,6 @@
         "url": "https://gestion.pe/economia/finlandia-el-pais-mas-feliz-del-mundo-apunta-a-los-minerales-criticos-de-peru-por-que-noticia/",
         "image": "https://gestion.pe/resizer/v2/TIDSFEYHHNFBXCSVILTUQ26WLM.jpg?auth=828b2d7ca16cf1d9f4232e2f44e2714b209c818b8c110e70efb188b246f6b351&smart=true&width=1200&height=800",
         "publishedAt": "2026-12-05T18:02:00.000Z"
-      },
-      {
-        "title": "Jockey Club del Perú proyecta utilidad de S/ 2 millones en 2026 tras más de una década de pérdidas",
-        "summary": "Jockey Club del Perú proyecta cerrar 2026 con ganancias y busca elevar los ingresos por eventos sociales y corporativos, además de evaluar nuevos proyectos inmobiliarios para 2027.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/jockey-club-del-peru-proyecta-utilidad-de-s2-millones-en-2026-tras-mas-de-una-decada-de-perdidas-noticia/",
-        "image": "https://gestion.pe/resizer/v2/4AKXQZ2E75C27CJKPL3QPBYUOU.png?auth=19890a70b926e1d87910d316eb3d363dd844adddb95e47a74b7e92188d7da9c3&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-05T17:59:50.000Z"
       }
     ],
     "sociedad": [
@@ -230,18 +230,18 @@
         "publishedAt": "2026-10-19T07:00:00.000Z"
       },
       {
-        "title": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio - Trome.com",
-        "summary": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORk04NFNkNFAzWTFTRTBmaXBPZ3VTY3pSelpWRjF0Rnh4Y3dJbDl2RVB2U05CSmdBcnJDdUE5U2tqVVpNQmxTMjJUbmNHdm1nem1EYUdMWlRvNEhGU2d0Q3lvUExOZ29CSVMyM01KSEwxak5GazBzekl2cTF5dXI5YmZ0RFFDWW1iOGgzaGUxaFVrQmM3RE9vWVQyOVRibDNvRHphYkpjVjNWWXpzS05VRnV2czExNXdoRTVaMlViWjJvMnJoRkNQTGRTbzQySjBLWXM0WVQ3al9xSkJrdU96OE9yVlQ0NVdfamZHUzc5cXluR0hfLWfSAYoCQVVfeXFMTlB6cm0wQnFpcnl6NTRqdS1hME1DV2lOSUsxSzYzWUV0LUxNU0NPZFJYTG1VdkVmTGxOd1FKaHlGTjctSnlKdWF1c1liZjdYdHJKeU0xZUhxYWY1Z3FoZTZQV2pxQ1Mwak0teXg4S3E4QW9LVkROdzg2cllCeWhoS1EyQzhjTDdvdEJTc2ZLVXpHUFZDQjc3ekYxUVQtcDYtd0wzRkpORnBoY0FoLVhhSVQ1SEdxWmtMbU5wdDR2aGd6T3pNaC1wUm5uX2hOa1dkeU1wejR0dWNwRm56eVcxS1g2bDdkeVFHZmRHRTFaR2dpMXMxc2M5SmU2aWFxbFRWMnZMeDdJTkxjdHc?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-13T07:00:00.000Z"
-      },
-      {
         "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - latinanoticias.pe",
         "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; latinanoticias.pe",
         "source": "latinanoticias.pe",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-13T07:00:00.000Z"
+      },
+      {
+        "title": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio - Trome.com",
+        "summary": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORk04NFNkNFAzWTFTRTBmaXBPZ3VTY3pSelpWRjF0Rnh4Y3dJbDl2RVB2U05CSmdBcnJDdUE5U2tqVVpNQmxTMjJUbmNHdm1nem1EYUdMWlRvNEhGU2d0Q3lvUExOZ29CSVMyM01KSEwxak5GazBzekl2cTF5dXI5YmZ0RFFDWW1iOGgzaGUxaFVrQmM3RE9vWVQyOVRibDNvRHphYkpjVjNWWXpzS05VRnV2czExNXdoRTVaMlViWjJvMnJoRkNQTGRTbzQySjBLWXM0WVQ3al9xSkJrdU96OE9yVlQ0NVdfamZHUzc5cXluR0hfLWfSAYoCQVVfeXFMTlB6cm0wQnFpcnl6NTRqdS1hME1DV2lOSUsxSzYzWUV0LUxNU0NPZFJYTG1VdkVmTGxOd1FKaHlGTjctSnlKdWF1c1liZjdYdHJKeU0xZUhxYWY1Z3FoZTZQV2pxQ1Mwak0teXg4S3E4QW9LVkROdzg2cllCeWhoS1EyQzhjTDdvdEJTc2ZLVXpHUFZDQjc3ekYxUVQtcDYtd0wzRkpORnBoY0FoLVhhSVQ1SEdxWmtMbU5wdDR2aGd6T3pNaC1wUm5uX2hOa1dkeU1wejR0dWNwRm56eVcxS1g2bDdkeVFHZmRHRTFaR2dpMXMxc2M5SmU2aWFxbFRWMnZMeDdJTkxjdHc?oc=5",
         "image": "",
         "publishedAt": "2026-10-13T07:00:00.000Z"
       },
@@ -346,14 +346,6 @@
     ],
     "ia": [
       {
-        "title": "Investigadores desarrollan ordenador con células cerebrales para abordar el consumo energético de la IA - La República",
-        "summary": "Investigadores desarrollan ordenador con células cerebrales para abordar el consumo energético de la IA &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcTF3NlFEb2U2R0ZfcU9DQXNEeUxUVFA0Yjdnc3lVS3pLamkwRWNJTmtlbWxXRDJjYXRfMnhZRUZ6RjFYS2V5VDd1dlVFLTNkUFFfNUN0SHV4YXBRZ0U4emFqU29FcWRsZWdXOXNlZHdEOVBZMlhYVTZQamI1cEsxSXp0WkFoNy1heERMLVBPTFRuQ2pZTW1OeTNlc2VlWkE4SXFycXIxMHdrbGZScERqQXVJRWtCTVdUUnZlUGh3emdBekpva0k2VmtmUmpZUXJuWUxueTZwZkhGTUY4a1gwOFZEa0JtVGpnLWx1M3dDYmFrQjRoTnk3dG9GcUppNGVBZE03Tk9HZXZDY1AwVlNSWnVn?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-04T17:00:35.000Z"
-      },
-      {
         "title": "Cómo la inteligencia artificial podría transformar la agricultura y las pequeñas empresas en Perú - Diario Ahora",
         "summary": "Cómo la inteligencia artificial podría transformar la agricultura y las pequeñas empresas en Perú &nbsp;&nbsp; Diario Ahora",
         "source": "Diario Ahora",
@@ -408,6 +400,14 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSzEzclMwTUZlQ2FWaUx0Wl9iYkt2dmJSdGlzdDhvSnpwVU9nMTV2R1Q3YmpRS3phSXFPTkVyd0xlX281RlVzQnpGNGRrR2s4TUdtOWlCZzdRcmx3WWs2Q1ZZazRMNnZCVFh2M3lya0tzTGk4SWs2a2xGalZGZnpvZWw5SGtLRTNEQ3BCSTF5ZXJCa0JHYlpUVXVPVVYydThkZ1h0SzlDajVjQV90YjNYQjZPOHpfUE55ekF2THcta25QUQ?oc=5",
         "image": "",
         "publishedAt": "2026-11-24T08:00:00.000Z"
+      },
+      {
+        "title": "Pronunciamiento sobre la Inteligencia Artificial (IA) en el Perú del G12, GEPS y CP de noviembre 2026 - Gestión",
+        "summary": "Pronunciamiento sobre la Inteligencia Artificial (IA) en el Perú del G12, GEPS y CP de noviembre 2026 &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVklnVXdsSFVNVXBQZUo2bGg0RzNRWmpuQVRvanBFMDgyS1ZSMU9IOFVnY0VYNUkzM00wS1BDS2RZeU9ueHFTaDZfNjlvYUItUkc1dDlBZzFfQjVfbmJCeUgtU1l5QVFydzNiTGZ4ay1sQXpuNEhjdkRRZFc2MG1Ed0lfOXdkNnJnTWprWFRVRURWZWc2OTFwa2RYWXV1VzF1c0ZwM2NCMnBSZXRSSDVrMjF0NFRDbFduaWs5OUNjR2hPVlRoM21vX3ZtYmdNOEstcUxMNXppSVo3MEk4WDRuVm1vd2I1SjhhWnFPRg?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-20T20:32:06.000Z"
       }
     ],
     "tendencias": [
@@ -503,7 +503,7 @@
       },
       {
         "title": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conduct",
-        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, aunque aún no confirma el canal ni el formato definitivo. #Expre",
+        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, &nbsp;&nbsp; Facebook",
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZExXbW1XdXJFcjlMc24xa244M0hta3lETG5aQTdfaU5mc0RDNmZQYWROclZxVFhmLUt5UlBwbmg4a0p2dTJyb3RMbWppVzg5UUthVHFOMGFBY1FLMHktUjRTdUE1MWZTUmpSMkJ6S0FJVXNaOGdrMkZIb2MwWUZwVXU1NlZfSWhiYU05MWprdHNpNURFYU5xYWhDUGVEdlAybFE0R1ltMEtyNUN3al9CZnVYUldKYkNRb2RIbC1BTmVKWE4tVmxQa0JqaTRkT1kyQXNXVEg5SlhNLVR4WllERjMxWnNkS1dsTmhfeGtyc2VadXJGREE?oc=5",
         "image": "",
