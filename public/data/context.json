@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:25:41.832Z",
+  "generatedAt": "2026-12-07T02:29:47.847Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -22,6 +22,38 @@
         "url": "https://www.hildebrandtensustrece.com/reportaje/articulo/3053",
         "image": "https://www.hildebrandtensustrece.com/storage/reportaje/hVBeDlrEzIryyBCXiTEGcV4X7SxvFjgV1gMCGvCm.jpg",
         "publishedAt": "2026-09-01T00:00:00.000Z"
+      },
+      {
+        "title": "Roque Benavides: “El Perú debe iniciar una nueva etapa, donde la formalización sea política de Estado”",
+        "summary": "Presidente del directorio de la Compañía Minera Buenaventura analiza la situación de la minería informal y plantea no solo un proceso real y transparente de formalización como política de Estado, sino que también apuesta por empoderar las tareas que tiene el Ministerio de Energía y Minas.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/roque-benavides-el-peru-debe-iniciar-una-nueva-etapa-donde-la-formalizacion-sea-politica-de-estado-reinfo-ley-mape-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/4XEVKSE2XRBOJG2HZIY2AUA45E.jpg?auth=b4c8a1ee1e378f20e281e292323b523c8915326210b1a47e041f90c284887ddf&smart=true&width=2756&height=4134",
+        "publishedAt": "2026-12-07T02:18:00.000Z"
+      },
+      {
+        "title": "Revelan que dos trabajadores del despacho del diputado César Padilla son investigados por presuntos vínculos con organizaciones criminales",
+        "summary": "Dos trabajadores del despacho del diputado César Padilla (Obras) son investigados por el Ministerio Público por sus presuntos vínculos con organizaciones criminales, según reveló “Panorama”.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/cesar-padilla-revelan-que-dos-trabajadores-del-despacho-del-diputado-de-obras-son-investigados-por-presuntos-vinculos-con-organizaciones-criminales-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/MPQZ744J4NBZHPJFZZ5DPLRHZY.jpg?auth=35c5a52a5dafd8d0ee05633e07b81a2670cbfebf474adf9337e8216670ed419d&smart=true&width=1575&height=1028",
+        "publishedAt": "2026-12-07T02:04:24.000Z"
+      },
+      {
+        "title": "El fin del Reinfo",
+        "summary": "La estrategia parecía bastante arriesgada, pero finalmente tuvo éxito. Fuerza Popular, Renovación Popular y el Partido del Buen Gobierno apostaron por las ausencias coordinadas durante la sesión de la Comisión de Energía y Minas del último miércoles. Con ello, permitieron que se aprobara el dictamen promovido por Yenif",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/opinion/columnistas/el-fin-del-reinfo-por-hector-villalobos-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/UHQ3CKZPVFCF7DRH37O7QVIU4I.jpg?auth=86a349876601de4d8556ce4c964fd556c9b208829ea7f8ad3bd7f04761d395ad&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-07T00:23:16.000Z"
+      },
+      {
+        "title": "Ley MAPE, carrera contra el tiempo, una crónica de Fernando Vivas sobre el trámite en el Congreso para el fin del Reinfo",
+        "summary": "Se habrán sorprendido cuando vieron que en la Comisión de Energía y Minas de Diputados, ganó un dictamen que aprobó la ampliación del Reinfo. Pero, ¿cómo?, si los que se oponían de Fuerza Popular (FP), Renovación Popular (RP) y el Partido de Buen Gobierno (PBG), sumaban 11 de los 19 miembros. Faltaron a la votación 5 d",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/ley-mape-carrera-contra-el-tiempo-una-cronica-de-fernando-vivas-sobre-el-tramite-en-el-congreso-para-el-fin-del-reinfo-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BQYGTFWOUBAMZCF56YEIUIAHVM.jpg?auth=92727081e0bb63dc1fd9ec09833b501760eb03779c8b85ef1fea235046552ff7&smart=true&width=1732&height=1182",
+        "publishedAt": "2026-12-07T00:16:44.000Z"
       },
       {
         "title": "Martín Vizcarra: Poder Judicial decidirá si confirma o no su condena a 14 años de cárcel por corrupción, los detalles del caso",
@@ -46,41 +78,25 @@
         "url": "https://elcomercio.pe/politica/perfil-carlos-arias-lazarte-quien-es-el-nuevo-presidente-del-poder-judicial-2027-2028-magistrado-afirmo-que-la-justicia-debe-estar-mas-cerca-de-las-personas-detalles-de-la-eleccion-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/4PGOH6MUTVHCLJFIA4ZPK22DFQ.png?auth=076f6c99ff92de112b824418c5bebc51225edf31d09386bf552905ece5ed9eaa&smart=true&width=1200&height=647",
         "publishedAt": "2026-12-06T19:35:00.000Z"
-      },
-      {
-        "title": "Yenifer y el oro, una crónica de Fernando Vivas sobre la presidenta de la Comisión de Energía y Minas",
-        "summary": "Yenifer Paredes, la presidenta de la Comisión de Energía y Minas, cumplió su cometido partidario; pero a costa de muchas contradicciones y de pronósticos de derrota.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/yenifer-pareres-y-el-oro-una-cronica-de-fernando-vivas-sobre-la-presidenta-de-la-comision-de-energia-y-minas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/H2K2MOMGBBFXXDA2NFC46GHUSA.jpg?auth=038c84106ec74fdee0c6fc4f12efd75266a2da93e8f682f990c8ac042c7d5924&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-06T19:15:00.000Z"
-      },
-      {
-        "title": "Congreso da el primer paso para cerrar el Reinfo: las claves de la nueva Ley MAPE que aprobó la Cámara de Diputados",
-        "summary": "Horas después de que la Comisión de Energía y Minas de la Cámara de Diputados aprobara el dictamen en mayoría que pretende ampliar el Registro Integral de Formalización Minera (Reinfo) hasta fines de 2027, en el marco de la nueva Ley MAPE, las bancadas de Fuerza Popular, Renovación Popular y Partido de Buen Gobierno pr",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/la-ley-mape-de-fuerza-popular-renovacion-y-buen-gobierno-cuales-son-los-puntos-claves-del-dictamen-que-busca-cerrar-el-reinfo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/FJZBQ5YTC5BFVICK75IYDW6EK4.jpg?auth=87eab7d4dfa8136164b19ea34ead7bfddd315066ff6bb266d2d66837dbf7627f&smart=true&width=1170&height=762",
-        "publishedAt": "2026-12-06T18:55:00.000Z"
-      },
-      {
-        "title": "Ley MAPE, carrera contra el tiempo, una crónica de Fernando Vivas sobre el trámite en el Congreso para el fin del Reinfo",
-        "summary": "Se habrán sorprendido cuando vieron que en la Comisión de Energía y Minas de Diputados, ganó un dictamen que aprobó la ampliación del Reinfo. Pero, ¿cómo?, si los que se oponían de Fuerza Popular (FP), Renovación Popular (RP) y el Partido de Buen Gobierno (PBG), sumaban 11 de los 19 miembros. Faltaron a la votación 5 d",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/ley-mape-carrera-contra-el-tiempo-una-cronica-de-fernando-vivas-sobre-el-tramite-en-el-congreso-para-el-fin-del-reinfo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/BQYGTFWOUBAMZCF56YEIUIAHVM.jpg?auth=92727081e0bb63dc1fd9ec09833b501760eb03779c8b85ef1fea235046552ff7&smart=true&width=1732&height=1182",
-        "publishedAt": "2026-12-06T18:40:00.000Z"
-      },
-      {
-        "title": "El fin del Reinfo",
-        "summary": "La estrategia parecía bastante arriesgada, pero finalmente tuvo éxito. Fuerza Popular, Renovación Popular y el Partido del Buen Gobierno apostaron por las ausencias coordinadas durante la sesión de la Comisión de Energía y Minas del último miércoles. Con ello, permitieron que se aprobara el dictamen promovido por Yenif",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/el-fin-del-reinfo-por-hector-villalobos-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/UHQ3CKZPVFCF7DRH37O7QVIU4I.jpg?auth=86a349876601de4d8556ce4c964fd556c9b208829ea7f8ad3bd7f04761d395ad&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-06T18:20:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Del mercado San Pedro a Asia: la historia de la familia detrás de Sol del Cusco",
+        "summary": "Incasur nació en Cusco hace más de seis décadas y hoy exporta quinua, kiwicha y chocolate a Estados Unidos, Europa y Asia.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/de-un-puesto-en-san-pedro-a-exportar-a-asia-la-historia-de-incasur-noticia/",
+        "image": "https://gestion.pe/resizer/v2/3LENO6MLD5F2LJ5NVZGFRL57C4.png?auth=bb99fbdf56025df3daba9d4f78d0f3185d83cb0c1ac702a1ff1d49bd71d01d0e&smart=true&width=1536&height=1024",
+        "publishedAt": "2026-12-07T01:26:00.000Z"
+      },
+      {
+        "title": "MEF espera moderar incremento del gasto en planillas y otros desde 2027, ¿es posible?",
+        "summary": "Aunque el gasto en remuneraciones, bienes y transferencias seguirá aumentando, el MEF prevé una menor velocidad y una participación cada vez menor en el PBI.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mef-espera-moderar-incremento-del-gasto-del-estado-en-planillas-y-otros-desde-2027-es-posible-noticia/",
+        "image": "https://gestion.pe/resizer/v2/P6F3PCFNTBH6RIIZYBBYTR5ZD4.jpg?auth=e57642ba1f977247ff13bd84d30d21c898b38fb2727849e274505856f1d56353&smart=true&width=1800&height=1212",
+        "publishedAt": "2026-12-06T22:01:57.000Z"
+      },
       {
         "title": "Si caen las ventas por El Niño: ¿la empresa podrá aplicar la suspensión perfecta de labores?",
         "summary": "Durante el periodo de suspensión perfecta de labores el personal de una empresa no trabaja y tampoco recibe un pago.",
@@ -128,22 +144,6 @@
         "url": "https://gestion.pe/economia/gobierno-del-peru-modifica-programa-para-estudiantes-y-egresados-de-carreras-agrarias-que-cambia-noticia/",
         "image": "https://gestion.pe/resizer/v2/B3TH5IVSTFHEBLMJTGUGRJUJKQ.jpg?auth=6ce37cbd252f8715f8553f8bebbc4e7a03e4665274edf6f733022f522a1b4fe0&smart=true&width=1800&height=1202",
         "publishedAt": "2026-12-06T16:39:59.000Z"
-      },
-      {
-        "title": "Gobierno crea Red de Análisis de Riesgos Migratorios, ¿qué implica?",
-        "summary": "Con la modificación en la ley que crea la Superintendencia Nacional de Migraciones se permite que la entidad intercambie datos biométricos y antecedentes con otros países.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/gobierno-del-peru-crea-red-de-analisis-de-riesgos-migratorios-que-implica-noticia/",
-        "image": "https://gestion.pe/resizer/v2/Q5CUPBJYE5E6VGTPI4NX3FB754.jpg?auth=073fe413783fb3086294e1ad79928eedc02a9e7f14d44bfe0d1b3b999e08eb35&smart=true&width=1200&height=675",
-        "publishedAt": "2026-12-06T16:39:04.000Z"
-      },
-      {
-        "title": "Poder de compra de trabajadores cae en casi todos los sectores, ¿qué esperar ahora?",
-        "summary": "Hasta el tercer trimestre del 2026, los ingresos ajustados a la inflación se redujeron para los trabajadores de la mayoría de actividades económicas.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/salarios-poder-de-compra-de-trabajadores-cae-en-casi-todos-los-sectores-que-esperar-al-cierre-del-2026-noticia/",
-        "image": "https://gestion.pe/resizer/v2/X4RJBCJYOZEGFE7YS6ESJVZPBQ.jpg?auth=7501a164d07d3080cc9f37113e28da407f9420eead84e2814d9105689e4d1c17&smart=true&width=1200&height=791",
-        "publishedAt": "2026-12-06T16:37:00.000Z"
       }
     ],
     "sociedad": [
@@ -407,7 +407,7 @@
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVklnVXdsSFVNVXBQZUo2bGg0RzNRWmpuQVRvanBFMDgyS1ZSMU9IOFVnY0VYNUkzM00wS1BDS2RZeU9ueHFTaDZfNjlvYUItUkc1dDlBZzFfQjVfbmJCeUgtU1l5QVFydzNiTGZ4ay1sQXpuNEhjdkRRZFc2MG1Ed0lfOXdkNnJnTWprWFRVRURWZWc2OTFwa2RYWXV1VzF1c0ZwM2NCMnBSZXRSSDVrMjF0NFRDbFduaWs5OUNjR2hPVlRoM21vX3ZtYmdNOEstcUxMNXppSVo3MEk4WDRuVm1vd2I1SjhhWnFPRg?oc=5",
         "image": "",
-        "publishedAt": "2026-11-20T08:00:00.000Z"
+        "publishedAt": "2026-11-20T20:32:06.000Z"
       }
     ],
     "tendencias": [
@@ -503,7 +503,7 @@
       },
       {
         "title": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conduct",
-        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, &nbsp;&nbsp; Facebook",
+        "summary": "🔵⚪ Gisela Valcárcel evalúa regresar con un especial de ‘Aló, Gisela’ vía streaming el próximo 28 de octubre, fecha en que se cumplirán 39 años del estreno del programa. La conductora planteó la posibilidad de realizar una transmisión en vivo por YouTube, aunque aún no confirma el canal ni el formato definitivo. #Expre",
         "source": "Facebook",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZExXbW1XdXJFcjlMc24xa244M0hta3lETG5aQTdfaU5mc0RDNmZQYWROclZxVFhmLUt5UlBwbmg4a0p2dTJyb3RMbWppVzg5UUthVHFOMGFBY1FLMHktUjRTdUE1MWZTUmpSMkJ6S0FJVXNaOGdrMkZIb2MwWUZwVXU1NlZfSWhiYU05MWprdHNpNURFYU5xYWhDUGVEdlAybFE0R1ltMEtyNUN3al9CZnVYUldKYkNRb2RIbC1BTmVKWE4tVmxQa0JqaTRkT1kyQXNXVEg5SlhNLVR4WllERjMxWnNkS1dsTmhfeGtyc2VadXJGREE?oc=5",
         "image": "",
