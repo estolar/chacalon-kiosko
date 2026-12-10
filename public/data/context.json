@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:42:46.324Z",
+  "generatedAt": "2026-12-10T04:06:06.844Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,20 +24,28 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Carlos Espá: Diputados debaten este jueves moción de censura al canciller ¿Qué bancadas están a favor de su salida?",
-        "summary": "El pleno de la Cámara de Diputados debatirá este miércoles 9 de diciembre la moción que propone censurarlo.",
+        "title": "Fernando García, diputado del Partido del Buen Gobierno: “Nos ratificamos en la decisión de votar por la censura de Carlos Espá”",
+        "summary": "El diputado del Partido del Buen Gobierno, Fernando García ratificó que su bancada votará a favor de la moción de censura contra el canciller Carlos Espá, que se verá este jueves en la Cámara de Diputados.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/mocion-de-censura-a-carlos-espa-que-bancadas-respaldan-su-salida-de-la-cancilleria-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/ZTJKHP4O5NBCRDSVDXS5QFTDB4.jpg?auth=5695817a086660fa47bd67c25f427fb2ce5eda56e0066eb8e7750a9c73db32a7&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-09T12:30:42.000Z"
+        "url": "https://elcomercio.pe/politica/congreso/fernando-garcia-diputado-del-partido-del-buen-gobierno-nos-ratificamos-en-la-decision-de-votar-por-la-censura-de-carlos-espa-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/WRJYA6QV7NAFRHBRIOOOGW2O3Y.jpg?auth=f54c89bc5b8f47ef8bf080e4978f30ea61b080742ea565fb67987ee268e04732&smart=true&width=938&height=753",
+        "publishedAt": "2026-12-10T03:21:30.000Z"
       },
       {
-        "title": "Julián Pérez Mallqui: ¿por qué la fiscalía archiva la investigación en su contra pese a constatar lesiones en la denunciante?",
-        "summary": "El fiscal supremo Luis Arce Córdova dispuso no formalizar ni continuar con la investigación preparatoria contra el diputado Julián Pérez Mallqui, de Juntos por el Perú, denunciado por agresiones físicas y psicológicas contra su expareja.",
+        "title": "Reinfo: Predictamen del Senado mantiene la propuesta aprobada por Diputados y será debatido este jueves",
+        "summary": "El predictamen de la Comisión de Defensa Nacional y Orden Interno del Senado sobre la pequeña minería y minería artesanal (Ley Mape) recoge la misma fórmula que aprobó la Cámara de Diputados el pasado 4 de diciembre; es decir, entre otros puntos, el cierre del Registro Integral de Formalización Minera (Reinfo) para el ",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/justicia/julian-perez-mallqui-por-que-la-fiscalia-archiva-la-investigacion-en-su-contra-pese-a-constatar-lesiones-en-la-denunciante-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/B3A7QPZQ5RBPFFAHEZZNVK5JDA.jpg?auth=84349bda3f3ad12a6f504639536aa27dbd68f046cd0a9d580c53a73b069536f1&smart=true&width=1200&height=798",
-        "publishedAt": "2026-12-09T12:27:29.000Z"
+        "url": "https://elcomercio.pe/politica/congreso/reinfo-predictamen-del-senado-mantiene-la-propuesta-aprobada-por-diputados-y-sera-debatido-este-jueves-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/CJT7Q4367FCEVBEM6532NV6MGU.jpeg?auth=1d416ec4debb495057f7e2318a43350377cb27ac8e5faaf64c72ec678118533d&smart=true&width=1600&height=1066",
+        "publishedAt": "2026-12-10T01:56:44.000Z"
+      },
+      {
+        "title": "Arturo Alegría rechaza moción de censura al canciller: “La izquierda trata de desestabilizar para tapar mala gestión en sus comisiones”",
+        "summary": "El diputado de Fuerza Popular Arturo Alegría rechazó la moción de censura contra el canciller Carlos Espá y acusó a sectores de izquierda, entre ellos Juntos por el Perú, de buscar desestabilizar al Gobierno bajo el argumento de los problemas registrados durante la misa de despedida del papa León XIV.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/diputado-arturo-alegria-rechaza-mocion-de-censura-al-canciller-carlos-espa-la-izquierda-trata-de-desestabilizar-para-tapar-mala-gestion-en-sus-comisiones-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/WCGDRWAZR5BCBGWALUUOVMFZUY.jpg?auth=10054cfaa10b58166e80c43778b4ed8a47896727cc018761d88a339f2f4ba5dc&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-10T00:14:47.000Z"
       },
       {
         "title": "“Es una ley con nombre propio”: Cuatro expertos cuestionan proyecto presentado por Obras para no perder su inscripción",
@@ -45,81 +53,73 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/es-una-ley-con-nombre-propio-cuatro-expertos-cuestionan-proyecto-presentado-por-obras-para-no-perder-su-inscripcion-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/QFNO2DLLMBBO5FVBLVNICUQFM4.jpg?auth=baf07dde534bb26b02b4c49fb74c6d0df5a6fd3621fd4918a1603eda23ab7885&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-09T12:27:08.000Z"
+        "publishedAt": "2026-12-10T00:00:40.000Z"
       },
       {
-        "title": "La Ley MAPE pasa a manos de comisión del Senado controlada por Renovación Popular: los entretelones de esta decisión",
-        "summary": "La Cámara de Diputados, presidida por Oscar Reto (Bueno Gobierno), trasladó el dictamen y el expediente de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) al Senado el último lunes por la tarde. Y luego la Oficialía Mayor de la Cámara Alta envió el documento a la Comisión de Defensa y Orden Interno, dirigid",
+        "title": "Barragán reconoce que proyecto sobre cancelación de partidos favorece a Obras: “Sí, es cierto, es una norma con nombre propio”",
+        "summary": "El senador Daniel Barragán (Obras) reconoció que el proyecto presentado por el diputado Raúl Camargo, donde propone un salvavidas para mantener su inscripción, favorece a su partido, cuyo líder y fundador es el exalcalde de Lima Ricardo Belmont.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/la-ley-mape-pasa-a-manos-de-comision-del-senado-controlada-por-renovacion-popular-los-entretelones-de-esta-decision-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/APKOHXPNHJBFNBHBYHJZSNI4FY.png?auth=1d84adadf89b05a6e62435b9c9e11354cd7282afd0061de14c3c17ddde84e6d2&smart=true&width=1160&height=660",
-        "publishedAt": "2026-12-09T12:26:58.000Z"
+        "url": "https://elcomercio.pe/politica/daniel-barragan-reconoce-que-proyecto-sobre-cancelacion-de-partidos-favorece-a-obras-si-es-cierto-es-una-norma-con-nombre-propio-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/ORA6DXA7NRAP3MDIP4PMGW5XII.jpg?auth=3086c9d92f097de22498d4ead4427a2ea46daf77d9eccc7a39bb40e742918b5e&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-09T23:18:43.000Z"
       },
       {
-        "title": "Pedro Castillo insiste ante el Poder Judicial en anular su proceso por crimen organizado",
-        "summary": "Pedro Castillo insiste en anular su proceso por crimen organizado. A través de un recurso de apelación pretende que la Sala Penal Permanente de la Corte Suprema revoque el fallo de primera instancia que rechazó una ‘cuestión previa’ que formuló cuestionando la instancia suprema a cargo de su caso.",
+        "title": "Pleno de la Cámara de Diputados debate este jueves moción de censura al canciller Carlos Espá",
+        "summary": "El pleno de la Cámara de Diputados debatirá este miércoles 9 de diciembre la moción que propone censurarlo.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/pedro-castillo-insiste-ante-el-poder-judicial-en-anular-su-proceso-por-crimen-organizado-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/NTALMF5MTFCGPLYB52JCXLAUKY.jpg?auth=328ef0101bb1d055bf9cbabca40e749b0e10e73eebb2a903de793920a3bf3e0a&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-09T11:30:00.000Z"
+        "url": "https://elcomercio.pe/politica/carlos-espa-en-vivo-camara-de-diputados-define-pedido-de-censura-al-canciller-debate-votacion-detalles-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FVDSF2P4SFDMROPNG542PBSEI4.jpg?auth=d3520130a4e38e6520c5c5b47aeaa86337666ad909ca7d75ab96e19aaa8ea8c7&smart=true&width=1920&height=1080",
+        "publishedAt": "2026-12-09T21:38:40.000Z"
       },
       {
-        "title": "El camino a seguir",
-        "summary": "La definición en la Cámara de Diputados sobre la fórmula legislativa que determina el cierre definitivo del Registro Integral de Formalización Minera (Reinfo) ha marcado la ruta del bloque definitivo de derecha para contrarrestar el control que Juntos por el Perú (JP) tiene en comisiones dictaminadoras claves. Este nue",
+        "title": "Comandante general del Ejército: “Somos una institución respetuosa del escrutinio público, pero firme frente a toda distorsión de la realidad”",
+        "summary": "El comandante general del Ejército peruano, Oswaldo Calle, aseguró que su institución es “respetuosa del escrutinio público, pero firme frente a toda distorsión de la realidad” que afecte la dignidad y moral de su personal.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/el-camino-a-seguir-por-martin-hidalgo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/O7JOQFQBTNEVDJQIXLNKSV4474.jpg?auth=237b6fcdddd36e95caa66a075db18ebda49c7e91720fd695f8afbb7721f7149e&smart=true&width=776&height=444",
-        "publishedAt": "2026-12-09T11:00:01.000Z"
-      },
-      {
-        "title": "Diputado Christian Aranda solicita reforzar la protección policial para senadores por protesta de mineros informales",
-        "summary": "El diputado Christian Aranda (Renovación Popular) solicitó al Ministerio del Interior (Mininter) reforzar la protección policial para los senadores ante la anunciada protesta de mineros informales de la Confederación Nacional de Pequeña Minería y Minería Artesanal del Perú (Confemin) en rechazo al cierre del Registro I",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/reinfo-diputado-christian-aranda-solicita-reforzar-la-proteccion-policial-para-senadores-por-protesta-de-mineros-informales-ley-mape-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/OYJGVPRTO5HW7NZZWPRTCT4RAI.jpg?auth=a203babd9b971679ad199ad7ab96cacf71e3fc8771a10a73299d3f66cd12b1c7&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-09T00:45:06.000Z"
+        "url": "https://elcomercio.pe/politica/actualidad/comandante-general-del-ejercito-somos-una-institucion-respetuosa-del-escrutinio-publico-pero-firme-frente-a-toda-distorsion-de-la-realidad-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/HCJ2MVTNJVFDHBMGRZS7N2XZQY.jpg?auth=1b7b40c5a53b6315064a9f1fc84e732b090b5ea80fbfde9cc4f6a5982393b230&smart=true&width=2047&height=1365",
+        "publishedAt": "2026-12-09T20:20:53.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "El Niño: 9 millones de peruanos en riesgo por inundaciones, mientras agro aún “tiembla”",
+        "summary": "Según reciente documento del Cenepred, que revisó Gestión, se identificaron 153 distritos con nivel de riesgo muy alto por inundaciones. Además, precios de alimentos siguen al alza.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-9-millones-de-peruanos-en-riesgo-por-inundaciones-mientras-agro-aun-tiembla-segun-pronosticos-hasta-febrero-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/S2B6JVCK5FE5DIU62XXVGOBWYA.jpg?auth=bedb688b7d0520007b0bad95748e04923254348faa0617e3217ace4e96e254ea&smart=true&width=900&height=560",
+        "publishedAt": "2026-12-10T04:00:00.000Z"
+      },
+      {
+        "title": "El Niño y el sector pecuario: ¿a qué frentes de protección deben ir las inversiones?",
+        "summary": "El FEN podría reducir la productividad ganadera, afectar los pastizales y elevar los costos de crianza. ¿Qué riesgos enfrenta el sector pecuario en Perú?",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-y-el-sector-ganadero-y-otras-crianzas-a-que-frentes-de-proteccion-deben-ir-las-inversiones-en-la-actividad-pecuaria-noticia/",
+        "image": "https://gestion.pe/resizer/v2/WDNUCAQW3BELHNRBQHW44IHM7M.jpg?auth=574f970d920b67fc5bee63a06066024b5991e74948c98ddd176bde78d4d432ea&smart=true&width=5120&height=3413",
+        "publishedAt": "2026-12-10T03:45:00.000Z"
+      },
+      {
+        "title": "El Niño: Agroexportaciones peruanas podrían caer incluso a dos dígitos en 2027",
+        "summary": "Las agroexportaciones peruanas se verían golpeadas por el impacto climático en cultivos como la palta, el arándano, la uva y el mango.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-agroexportaciones-peruanas-podrian-caer-incluso-a-dos-digitos-en-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/R2N537Z4WBCG5O5P5RLBOZI7VM.jpg?auth=ec70feb1f9e73aa071e50631977932bebf866799cb68a0b76508e5daa9eb91ee&smart=true&width=1200&height=821",
+        "publishedAt": "2026-12-10T03:30:00.000Z"
+      },
       {
         "title": "Generación eléctrica con basura, ¿qué puede aprender Perú del modelo chino?",
         "summary": "El desarrollo de proyectos como el Fushan Circular Economy Industrial Park no dependen solo de conseguir tecnología o capital, sino de contar con un marco de políticas públicas.",
         "source": "Gestión",
         "url": "https://gestion.pe/economia/generacion-electrica-con-basura-que-puede-aprender-peru-del-modelo-chino-noticia/",
         "image": "https://gestion.pe/resizer/v2/AKLCQL3FJRFITOJZC2BR2QBMDA.JPG?auth=9e5fc38c97121c25739c4c0ee4b8e743e8eac543a05f24deaf08a2c6d97a87b7&smart=true&width=855&height=641",
-        "publishedAt": "2026-12-09T11:11:33.000Z"
+        "publishedAt": "2026-12-10T03:00:00.000Z"
       },
       {
-        "title": "GAC Group contempla mayores inversiones en Perú, ¿buscará cooperación con empresas locales?",
-        "summary": "La empresa de fabricación de autos GAC Group pone sobre la mesa posible incremento de inversiones y cooperación con empresas peruanas.",
+        "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
+        "summary": "La identificación de los beneficiarios del bono preventivo de S/200 estará a cargo del Estado y no requerirá ningún trámite por parte de los ciudadanos, informó Maritza Canales Martínez, ministra de Desarrollo e Inclusión Social.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/gac-group-contempla-mayores-inversiones-en-peru-buscara-cooperacion-con-empresas-locales-noticia/",
-        "image": "https://gestion.pe/resizer/v2/FTCMW2BBWBHYBOZUHNOH6CBPRI.JPG?auth=4251a5e8091cf0e187c8159ac564388fbbb4bf6faa44d5e7c8fc1e21b85b45c0&smart=true&width=4032&height=3024",
-        "publishedAt": "2026-12-09T11:11:18.000Z"
-      },
-      {
-        "title": "Menos redes, más ruedas: la ‘jugada’ de un operador logístico peruano tras El Niño",
-        "summary": "Antares Logistics, del Grupo Transmeridian, prevé cerrar el 2026 con S/ 82 millones en ventas y apunta a S/ 87 millones en 2027. Su gerente general, Roy Viale, explica por qué apuesta por los autos en contenedores, la agroexportación desde Matarani y el mercado colombiano.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/antares-logistics-del-grupo-transmeridian-va-por-s-87-millones-que-negocios-prepara-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ZJQZOPDG6BDBPMODQV6JY2E24U.png?auth=afd3692c8f3342b9e6fb937a4f5fad703e6895488782869f3327e7edea967d1e&smart=true&width=3962&height=2531",
-        "publishedAt": "2026-12-09T10:15:00.000Z"
-      },
-      {
-        "title": "Trabajadores temporales: los “verdaderos” requisitos para justificar esto contratos",
-        "summary": "Sunafil precisa qué deben acreditar las empresas para contratar trabajadores temporales y qué pruebas deben sustentar las inspecciones laborales.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/trabajadores-temporales-por-incremento-de-actividad-los-verdaderos-requisitos-para-justificar-esto-contratos-lo-que-dice-sunafil-y-el-tribunal-de-fiscalizacion-laboral-noticia/",
-        "image": "https://gestion.pe/resizer/v2/KEAL2GNJDFFWTNR6IDKGI3XRE4.jpg?auth=1d8aefe4f218fcaa2d27e31786f336b0d0cfd6f85b8db091c2f577d979e5d00a&smart=true&width=1600&height=899",
-        "publishedAt": "2026-12-09T03:44:00.000Z"
-      },
-      {
-        "title": "Empleo temporal por Navidad crecería hasta 15%: ¿Qué pasará con los sueldos?",
-        "summary": "La temporada navideña es un periodo clave para las empresas y comercios, pues permite dinamizar sus ventas y mejorar el desempeño del negocio al cierre del año. A ello se suma que, durante diciembre, los trabajadores reciben la gratificación, lo que incrementa su disponibilidad de dinero y favorece la compra de product",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/campana-navidena-impulsa-contratacion-temporal-principalmente-en-retail-y-los-sueldos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/LIBFFEHYHJHE7F435O26VLTI2Q.png?auth=4f57d71cbd815b34a27cb0bb31be5b74d50838fba8498759965d1d862dc6f718&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-09T03:03:00.000Z"
+        "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
+        "image": "https://gestion.pe/resizer/v2/RCBR7PPB65CZREVB2PQWKYPWNU.png?auth=542da17c9423dc9f86d7a94507cd9273f0c88fa939ae35e6519124a4343f5f75&smart=true&width=1400&height=800",
+        "publishedAt": "2026-12-10T02:26:05.000Z"
       },
       {
         "title": "Mientras Central Plaza sigue en obra, Los Olivos plantea otro mall: ¿en qué terreno?",
@@ -127,23 +127,23 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/los-olivos-reaviva-su-busqueda-de-un-mall-plantea-uno-en-su-sede-y-otro-estaria-en-2027-noticia/",
         "image": "https://gestion.pe/resizer/v2/NZEDUQY2TNFXTPOVTUJ6ZGOF5E.png?auth=f2d814b02c1661d1adf7876b22327d91dcd03e2f8a5ba086af743560f91dd19a&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-09T01:36:10.000Z"
+        "publishedAt": "2026-12-10T01:33:28.000Z"
       },
       {
-        "title": "Infraseguro por El Niño: Gallagher advierte activos desfasados y prevé crecer en Perú",
-        "summary": "Gallagher prevé cerrar el 2026 con un crecimiento de entre 7% y 9% en Perú, pese a las elecciones y El Niño, y ya abrió oficina en Piura. De cara a su centenario en 2027, la corredora estadounidense alista retomar la compra de brókers: hoy evalúa al menos tres para su portafolio.",
+        "title": "Comisión de Defensa del Senado debatirá la Ley MAPE este jueves 10 de diciembre",
+        "summary": "Comisión de Defensa del Senado debatirá la Ley MAPE este jueves 10 de diciembre en el Congreso.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/seguros-ante-el-nino-gallagher-preve-crecer-hasta-9-en-peru-y-va-por-compras-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/VAMVK6BQFFEF5GFUJ7MYIYAPUY.jpeg?auth=4753d7071068f8f7bd76e04201cbb832519c6d138c8c7f4636c7105971a9de90&smart=true&width=4241&height=2829",
-        "publishedAt": "2026-12-09T01:35:49.000Z"
+        "url": "https://gestion.pe/peru/politica/comision-de-defensa-del-senado-debatira-la-ley-mape-este-jueves-10-de-diciembre-noticia/",
+        "image": "https://gestion.pe/resizer/v2/IFFR4LP7HZDS7HLV3AEBIQ5LME.jpg?auth=dfc28c5e8844e10d61f7d37ece4c6a76b824671d55a11f56ff1f395887d25562&smart=true&width=1604&height=1080",
+        "publishedAt": "2026-12-10T01:31:00.000Z"
       },
       {
-        "title": "Canastas navideñas: ¿las empresas pueden dejar de entregarlas a sus trabajadores?",
-        "summary": "La entrega de las canastas navideñas es un beneficio voluntario dado por el empleador, pero en ciertos casos se vuelve obligatorio. Sepa los detalles.",
+        "title": "Comisión de Economía propone archivar proyectos de nuevo retiro de ahorros de las AFP",
+        "summary": "Comisión de Economía propone archivar proyectos que plantean nuevo retiro de hasta 4 UIT de las AFP",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/canastas-navidenas-las-empresas-pueden-dejar-de-entregarlas-a-sus-trabajadores-noticia/",
-        "image": "https://gestion.pe/resizer/v2/MNN23QFBAZE7DJBI32JUWVC7GI.jpg?auth=33864d214a06f8a66512ce4f521d4e553bfda651f099340474f2a355bec22fe8&smart=true&width=1284&height=715",
-        "publishedAt": "2026-12-09T00:38:14.000Z"
+        "url": "https://gestion.pe/economia/comision-de-economia-de-diputados-propone-archivar-proyectos-de-nuevo-retiro-de-ahorros-de-las-afp-noticia/",
+        "image": "https://gestion.pe/resizer/v2/B7A7IJAGORALNICNL7KNM4ERJU.jpg?auth=12338ad657bd4578445f28b55036722fd10715602a7ad79afe4b6fd5ec26b0c9&smart=true&width=1200&height=720",
+        "publishedAt": "2026-12-09T23:45:00.000Z"
       }
     ],
     "sociedad": [
@@ -162,6 +162,14 @@
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2xPQzhVSy12MUlGczhQMkM0aXBjbVR6TWpxWkZBQ0l6OUxSRUpfajZQY0xnWWdpU0sySUxJNnhNeGRKRmpBcTFRNWRXYUMtRFhoLTUxcnpOYU0yb01tcFAwMV8zdHEtV2RCaUxlUU9NMElRekMzMXRHMW03aFF6YUJJVXVCWFlrRWhlTnFtT0hNamliZnRXMlhkZlBqXzdRREx5S3RxTE1ISUduWEFQSnNVX254bS1ybjlmN0pUejQ3dFQ0NEFYTUxQREtTSGluclYzNHlfMzY?oc=5",
         "image": "",
         "publishedAt": "2026-11-25T08:00:00.000Z"
+      },
+      {
+        "title": "Los coleros | Diego Macera - Instituto Peruano de Economía",
+        "summary": "Los coleros | Diego Macera &nbsp;&nbsp; Instituto Peruano de Economía",
+        "source": "Instituto Peruano de Economía",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DSGVsUjlWM2RzNVpkblQyMHhBS3ZVSUxZRkNadFM1UXc0d0d4VXhZbDJWWVU1bFBlSE00dmQ5VVFKY1MwR0E?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-23T08:00:00.000Z"
       },
       {
         "title": "Titular de la PCM destaca aprobación del Presupuesto 2027 antes del plazo señalado por la Constitución - El Peruano",
@@ -202,14 +210,6 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ0x4ZTF4RHdDRjFtek5hU0pnTkl4Z0huWmRYUF9tUEk0RlltWUQyODhoWkdCZzgwNVVXdFBNX1J1dmM3TENQaUNYWHR5VzJ4MEQ3LWdpaFFzemVObXJiTjh0cDk0dmpySmxZcTdBWnB4ZjFaVGp5OWNSRU55UVlqZGt0RzF4cjRlNkRkZk9GVUEySWsxZXJrbnhpbjQ0dW1FOHVfSmJXMHlfRWptZ3VmSHdEdkN6SjZ2Y1V3WUNZZlhpTjTSAd4BQVVfeXFMT08wS1ozb0h5T2VwVjdaUmJyczhxc3VBa19TakFpZGZGUUR0ODZEMWd5aXBsUzhxeGFfeWk2NUZheTlYTDk2QWJLNlE3a0V3SmtzcU0zbWV1Tk9UcXNpRmYzNkhqaGpyX1hrTW5ray1tZHNGNE15dURPTzBLaTlCQ2pvb1JldTNjNmoxcDRzZmh4dUIwNjlwQ2NReWdwcnJFY2ZxWE9MRHlpTFVrU3I3ekJGQW45dHBpTkt4YlZPZXJZdGdmbmVhNDh3ZGw3Zlk5Q3Z4RTRoVjhLdkwwMEpR?oc=5",
         "image": "",
         "publishedAt": "2026-10-13T07:00:00.000Z"
-      },
-      {
-        "title": "El Minsa aprueba lineamientos para el uso seguro y ético de inteligencia artificial en sus sistemas - Infobae",
-        "summary": "El Minsa aprueba lineamientos para el uso seguro y ético de inteligencia artificial en sus sistemas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenpfM2l5cGdQQWEtdV9OZnhzZk1BemQ2Ym1zYThvRkYzcENRak9tLS1NTFU5TXdHa2x0OTlBcHR5ZlE3QWl6cG15d0dLdzQtS2E3YzhQVDNrM1VTM0lQSVdDQnZJOU9RQ2ZuNFJXTGtvSGtfcnNZcERtWEl4Z2oxc2dmc2ExX2dlb3ZVNkt1enBIMlZzcGRPNlJPSENoUVVWdDFZdG85Q01wdFZ2Q2poa19BR19KS2pqRDhINWMwdEx0WjdWTHhNYWluWTdBTEZONzhqeWdlUdIB8gFBVV95cUxNMzAyY1RSUmpVNjBqaHBnVHFzejZELTFQYXhfMW8tLUd6dEtFODY1ZUZpWE1nd1ZfeXE2NFNzWkROcy13dWJ6cXFFT0tYeVhjaVRqYlRRbk00ZUhxTVN6Z1BOcW1TMWVXWERwNVVTSThiUEpPbDdGY1VQeVd4X2FUNlBuX2JwQldoT3kyVmEwc080YnhpRUtMN0xNR3RsWjRCaFhoYjNvb29mMzZBT1hhUTFtSk5VSEtkVkNBUWVXUTNEMjBQS05aRkwtVE1iLUsxUzg0Y2JwUmJyLTgzOFlxN1hWa21OLTdKZk5wbDQtbVNtQQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-06T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -230,9 +230,9 @@
         "publishedAt": "2026-10-19T07:00:00.000Z"
       },
       {
-        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - latinanoticias.pe",
-        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; latinanoticias.pe",
-        "source": "latinanoticias.pe",
+        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - Latina Noticias",
+        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; Latina Noticias",
+        "source": "Latina Noticias",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
         "image": "",
         "publishedAt": "2026-10-13T07:00:00.000Z"
@@ -346,22 +346,6 @@
     ],
     "ia": [
       {
-        "title": "ASUS Zenbook 14, la laptop ultraportátil: diseño ligero y potencia con IA - Expreso",
-        "summary": "ASUS Zenbook 14, la laptop ultraportátil: diseño ligero y potencia con IA &nbsp;&nbsp; Expreso",
-        "source": "Expreso",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV3NuRS1jZUVYOXhvNklZUV9EVEZnd09ERzIyUHBIc01IeHlJU3UwZ2dmNGRTRkVwN1lSblh2bzM3dlhoQThDbE1DRFl0V2ZFeWV6dzMteFRpWk9jNmZOR3NUVjFZa3VKYWEyOHJabzVxOGRUQWhaWkdGeHpIQjgwTDEtNFkwRkl6SkhqSEFoWG5HN3ZFQVdxOTkxZnNzVW53T2xLMkpGci1qTmMyUjhMdTBJTzRnVWRoRTZhTlNYbUZhYXpKM1JMV1NBU19ra05Ob1lrRE9heVdhYTJLNTEyWE95WVc?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-08T14:05:59.000Z"
-      },
-      {
-        "title": "Cómo la inteligencia artificial podría transformar la agricultura y las pequeñas empresas en Perú - Diario Ahora",
-        "summary": "Cómo la inteligencia artificial podría transformar la agricultura y las pequeñas empresas en Perú &nbsp;&nbsp; Diario Ahora",
-        "source": "Diario Ahora",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNUwwRm5ROVRhYTJuX0RCWEVaNW4yU1lQU0k0anlPcFRITnJEZTItWXJnVDF5MkYxODhCSV9sSWRJelduRjFLRnNYTDZGVG15WVdDQTJkRUpBVFd4V2FZazA2Q3ZvNGgxV2M3Z2FlcEl5cHJESEZoRWwyM0VPQ2MwWlpBc3BSakN3N25NTi1UNU1rWEhwejBONjQ1dTdUS3Y5Y1RUc0Y4dkpOZzFvTFJsWnZJREZGMmpwb2tPeFpyRnpha1Q5MWRlQw?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-04T09:54:52.000Z"
-      },
-      {
         "title": "IA peruana busca anticipar dengue con cuatro semanas - La República",
         "summary": "IA peruana busca anticipar dengue con cuatro semanas &nbsp;&nbsp; La República",
         "source": "La República",
@@ -376,6 +360,22 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5",
         "image": "",
         "publishedAt": "2026-11-28T08:00:00.000Z"
+      },
+      {
+        "title": "IA es el nuevo estándar en tecnología - El Peruano",
+        "summary": "IA es el nuevo estándar en tecnología &nbsp;&nbsp; El Peruano",
+        "source": "El Peruano",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4U2Y4T2JyZXowTE1VYXJ4amRDbXJlaS1tOFNqdFFLdEYxbEhGMFpxRF91dGtFb2VlX1dBdW5LN1lldmFBTjdZcmd5T3VJal9lbWQ0SFM1WFg1VUJvOWpFZHB1RXNQNFRmQU9lR0IzeDkzRzNiQzNfY2R4OXpkdw?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-25T08:00:00.000Z"
+      },
+      {
+        "title": "Perú busca modernizar la gestión pública con inteligencia artificial y nuevas tecnologías: ¿qué falta para lograrlo? - Infobae",
+        "summary": "Perú busca modernizar la gestión pública con inteligencia artificial y nuevas tecnologías: ¿qué falta para lograrlo? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYWRkaUk4TEgxSXVXdFpCbkp3Qkl6R290QWZmVVhWSjJzWkNCM0tvTGZXNXJ3UHVnN1pIcDlJRUNSTDNOYVBoRnVwZktFaW1oWFVyYW9fOVdlbVNfRmc1WWVnMk9QVHBtOFZVckI4ZFRlZ2l2RGc3NGpEUGJjdlJLVEJtLXF2ZTlIVXJacWd2MG4zbENPQm9mRXhYMnlPY2EtMXpVcktHUFRPWTNZcGJKbE1LOXJFdjJJSGh3VVRkVjdjczVZSGpjbTdhRHMxR0RudHZoVGlmcGtXVkR4ZkczUnZCQ0Y2WFVETWfSAYQCQVVfeXFMUGYxOHNTSWZjSnZ5cUVQaTNSNGQ3amk2VmRnbDNBQWVGcmJOYk1xNTJoUWlTSi1EcE9fRkd5ajA1WlJub0theTk4Z2lMQ0stMWhuOVpBQUhMSm1VR3NYbVVESjhGWkpZLUZQWG9WOVh0bGZtRDJEM3VnQ0dTbVlURnhKZFRYZFNzUFZCUTFxeWtBUFlRYlphV2xOVUdEM2RLT2Nidm5iLV9VRWNYWTV6a1c3TjFSeVZwenM4cnBNUHRXb0pWQUxJOFlTcFA5TDl2LU1scXdqakVyamdpMW1tLU95Y3hRUm9BVU5nT294YWdtN0V3MDRVTEJwcU1PU2xuY1BSZGQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-25T08:00:00.000Z"
       },
       {
         "title": "La IA ya puede hacer tareas sin intervención humana: así funciona - La República",
@@ -402,10 +402,10 @@
         "publishedAt": "2026-11-20T08:00:00.000Z"
       },
       {
-        "title": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar - Infobae",
-        "summary": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdW1GVXhYVVJFWEQ3SDZtXzNlZmptRDdPZ0tFUmF6X21QUkg4R05JM2trYmFiejcwb19xUXZMbWZHUERXLUFQUHJUblRtNUc3U3BPUUdOM05mVFN2REVwYU5PRnpKVnNScjhpUUxVR1NZZ1Z1bHpKd1NSYlROSFhLaGRndHRnamUwenVNY21kUzJvRkNiYm4yaEpQT3pFNXdIa0s3MDBZOHFOelZ1ZkVnZWswS0ZEQ0NscGxGemlBUkFIdHNvckg4cXQ2a0FZU0xkQk5KWGlwQ0dpaUpfcWJqZEJLNXNxVllQdW03c0UyQlpKM3lmaWZIZmxn0gGUAkFVX3lxTE1zN0NsdmVReU5XcDJuaGF5SkxJQjhRSkNkMVdXWnpXUjFLczhQeTc2MGxqbmdQdm9BVDEtZ0hTbGpsS3NERHZtZHlHRk1ZbEJUNTBYOGFSU2VhTEp5QzlxWXJ0OVNiSmZqazkxUWhfOTlaRk1BbHU4SFFTM3hTSFBtV2VMS2VRZnNnVXVDN0FURDFodHNOanpDZVJlMmhDYlVlVkpfckQ3WWdMRzZJTUx2TDVjbm1GMnpxX2VldFY1TFVLNkhzdjU4QllFNEtLSENsWFhSd25aS2tCaE1zQ3l4VnRURXlTQWtteVI1UGRDbF9KZzYzUjFJbE15ODBRdmF0M0Q5QXB6R3dkNWpEZHhvaDZvUw?oc=5",
+        "title": "Perú avanza en soberanía de datos, pero solo el 5% de sus empresas integra la IA a procesos clave, según Tivit - Forbes Perú",
+        "summary": "Perú avanza en soberanía de datos, pero solo el 5% de sus empresas integra la IA a procesos clave, según Tivit &nbsp;&nbsp; Forbes Perú",
+        "source": "Forbes Perú",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOLW5qUGk2OGtGdXJYWlZlVmNSZzZMdDNwVWpGZ0s4UEZLSHJ3VlV6alZfNklNTXZYNjdST3FNRXdoOVppajRFT0RrNmM5LXN0eFNqZnBMYzNJVEo4Tll6UGktNnFIb2dhV3lkVUkzWFRLNG1VTndUc0gyMm5FX2phNTBrOVhLbV9ybGdNMmF0b2E2MXRiZGV1b2NmbzZlN083SGYwa19FN29sZEYtdlRiU2tFbjBTZmxZNkV0ajJoaHVZQ0g0Wm1vY0otWTZTQkJaMk9jUFNHektldEZzZTJlQnAtU2RzWUEwNlQzdFBiLURXVjQwTFE?oc=5",
         "image": "",
         "publishedAt": "2026-11-19T08:00:00.000Z"
       }
@@ -417,7 +417,7 @@
         "source": "El Comercio Perú",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
         "image": "",
-        "publishedAt": "2026-12-08T16:09:43.000Z"
+        "publishedAt": "2026-12-09T17:13:00.000Z"
       },
       {
         "title": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral - https://hbanoticias.pe/",
@@ -444,6 +444,14 @@
         "publishedAt": "2026-09-24T07:00:00.000Z"
       },
       {
+        "title": "Memes de Chile se vuelven virales: ¿por qué todos bromean con lo “estrecho” que es el país? - DSN Noticias",
+        "summary": "Memes de Chile se vuelven virales: ¿por qué todos bromean con lo “estrecho” que es el país? &nbsp;&nbsp; DSN Noticias",
+        "source": "DSN Noticias",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1FuelJNbjJSNFk2U0F1WGljRTJDNFNmTEtXWlpvNm53U2dROFYxVUt0QS16ZFhBX0tSWkl3enhLVF8xeWx2cmxaMWpiY3VZOW1IRDlSZmYyQVZfUjFUX1k2bkJMa012cnhadXgteHpRekhrcHowUGxEc3dILUJxX3dVbUtjb1RidjN2UnFLVkVKX1JwZkxzTDdLcS12ZlZRdl9oQw?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-24T07:00:00.000Z"
+      },
+      {
         "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
         "summary": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar &nbsp;&nbsp; La República",
         "source": "La República",
@@ -466,14 +474,6 @@
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDdQVXh1NTJtWjY0ZFN3dGNLclJncG1udmlobUJYT0VoQ1Jfb0lxQXJUU2tuTGZTLWtKeEY1Y2xMdXhwQ3dXX05ocHUwal8talFLdHhNUmU0STZuWXEyLTVfSnVFaUV0T3VYNk5EaHJIaTNDcV9rMUNXVzV0QUVEcXNfaDk0UjVSWEdDOC1fcHFBdjg3alJ2ckpOaFNVSkt2WWhBeUcwQUoxcnRtU2lyZVBjQXdMaUxQTnhkZXBRaWdDSjRGNWRpSEdZcVZ3WFV0Q3p0cjhqMnF5U3U4Y1E?oc=5",
         "image": "",
         "publishedAt": "2026-08-29T07:00:00.000Z"
-      },
-      {
-        "title": "Qué quiere decir la expresión “farmear aura”: así es la tendencia viral en redes sociales - Infobae",
-        "summary": "Qué quiere decir la expresión “farmear aura”: así es la tendencia viral en redes sociales &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZGdDYk8yYWZZa1pGdmhMYWxkU2RkNDBFamVzRWg5dnZjal9kMUtiVGpENS1hUS1QdGhoMjAwSUZkYkpKMjlXSzhzaDhDcUVTU1RPVjdreHRJc0pGUWhnbERmNVhkOW9aNi1WSk1xQkhSdWdOWkhnUTNkSmo3VWNlU1pEUVg3NFI4VmFpTjlKang2enlMMFMwbFBXVkZjc2toUF8tZVBhal9Xa01YaUg1X0xxOUhjSDlBNjkwd3FGVDJmT3l20gHfAUFVX3lxTFA3WktjdXNIbUg3a2w0X200YW1sV04tYVJ0UVl1Mk40RWlCd25GTUt2YUl0dld4MTFMLWVsak5uejdOX0gwQ01iNWFfSGFxSDczb3UtNlVKaHJVRTlBLW52UVQtQmV6SXlUMUd5OHhCbThfSXZmUG0wMVVzZGQ0T0NySnN5OXdZS0FLMFlVUjRvQV8xTGFRWTN6Y2dYRzFZY00tb3U4N0FQUVRCalljSkIzRTVUYXhHV2o3VGZlQmRJSEY5dkgwd05ENXphLW83ZU9rRXNnbVRZcm1hcHhOOTg?oc=5",
-        "image": "",
-        "publishedAt": "2026-08-23T07:00:00.000Z"
       }
     ],
     "farandula": [
@@ -492,6 +492,14 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
         "image": "",
         "publishedAt": "2026-12-08T05:06:38.000Z"
+      },
+      {
+        "title": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” - Trome.com",
+        "summary": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEstT2tDMnBuZDRXd01zVlZhV3JNTWh5blV3eXdVaGVDUmt4YmpFWElEVHVwQjJjcnF3LWJYMnVqenBhX3dsUzczU2xwUl83U1hxZXVsd1c1Rm5pMktCVW5vRkU4RUladzN4NXBrc2ZydjQtdW1EUm0yT2hvdE8tcHRmLUFYUEdqUHdnZGZ4WUZCV1JWMF9jb0xRdWpNX2ZiMGVYbWdxeUR3cEx6RkE1ZU0wX1BYUW9HUGp5Y0stSTFBa3dsZThjMU5TbDBLcWVlMTdmSWRTdktJZUluRFRJZEUyRGFtTDlsd1HSAf4BQVVfeXFMTVhpUFprMVd5Yi10UTBEU2FFckY4MlNTNHRCa0g1NERLSFBWMG5USlpYSUowZ2J3UERTRE5hZmNrWWJLQWRjeGhEaEJ1ZlZ4TkhaT18yY2NWSmx4M2JJUklhTXU0QVFPOF91a2lVaEhIbXJFaG9LQmFWS1U0VGtWWi0yTFdBNlFBVEZVakw3NzFiNlhaLW9MNjBYOUhRdFRVeWpnS0pESDB4YUliU2dndzVieVlKVVB6SU56LUxGaXN0TWtaQmNwMXQ0SjAtYThKdzJVanNiczY5RmkxRVdHUDA2QzctRWtPSVJMdDZXTk13ZVRwVks3d2FnZlZxSWc?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-07T06:42:00.000Z"
       },
       {
         "title": "🔴 Milett Figueroa sorprende al hablar de Marcelo Tinelli: “Lo admiro hasta el día de hoy” - Facebook",
@@ -532,17 +540,17 @@
         "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNekRuOHA2bzF2M0J2S21oMWpfOXlGaTR4LUFycU9xQ2ZXeUt2YmxJcmFZUk9WV3dUUTFIVUE5Tml3amdpNFo1OGNVY3pGcHVkREc5LU1fd3h4MDhNdFRfSG9JZnpnUmtlTXJHanBqUTNlUnhwWVphUkhvN1NtQ1h1TXB5NHJNNGJ1dTJzRGtlaWh5VExHZGRmR0RKRE1XeEZxeF9qLW9RRzZ0MU9mMTRQNWEzUEU4Zmk3NVhvWTItakZVdFczWjlHRDJINUFabERhTzhSN21ZN1ZZMnNXZmlib1JRUnJMdnotN1dFQkQ1V1l2NHhYX1ppdTlLbWVzUkZHRHNCU0ZTSGphSm1D0gGgAkFVX3lxTE9ueEZ2d3Jnbll2cVVyaGVuTGNfQkxpd2VLY1hqd0dXeThZM01wczNfcFBoWXYxSjVnYXNqQS1aZVFYTG9oYnVBTzdSZFhqeld6czVrV01QZlU2blUzYURQQm5zR1RBQUIza1V3NkVkSlBlZzF2cjRPZkxzMGR0M0ZWaHluSGRVdEsxUzdmaEVXX0NZZHUzMFZUYWZva2g4Vll6SmwyeDNlN2lUVlFYTXVqdmdEbzFFUDhzY1F1LVN4QkM2MEE4dHJBYzFvT21pNHBjZGpJT2d1QjhROUw2TVZBdzFFRVJxdHBuNE9BelM0eW03c1k1bnZWVzY3Z2VZUjhvdlB5dHQtZEJzdlZVUmE5MUxReG9xWWY4TThoWHY5MQ?oc=5",
         "image": "",
         "publishedAt": "2026-10-07T07:00:00.000Z"
-      },
-      {
-        "title": "Carlos Orozco lanza dura crítica contra los papás de las ARMY en medio del primer concierto de BTS y redes explotan: “F por sus cuentas” - Trome.com",
-        "summary": "Carlos Orozco lanza dura crítica contra los papás de las ARMY en medio del primer concierto de BTS y redes explotan: “F por sus cuentas” &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcTdFUGJ5a284a2hXdEJwYlFhZkpYOFcyR3VKS2ZsNnM3R2x2QXlmZEcta0J5alhrdFpRY3JLYk5pSjh2ZzJjQW5FRlFWalZ2SF8yM0tYVWVDN01xaUoyQk9iVlhZdmRyY3RELXhWOVk4Q3NSOTZvM3NxbFBldnk1Mnh1T2hpQkFDb3ZOU0ttbWtTRFZZaWtxWEx6aGFobzRjajVESm9kaWhRNjFZMlloSzI5LUN1MXRrV0dfanJ5aUhTYWVvMm14ZVQzSlVKNVdXYWNndks3eEJGeEtPRVR4YmtHR0RkdXBYNUE0ZHZoWEl3UDRfYmFKNjJZX3I3X3ZiQzRtdDdPanh3enPSAZ8CQVVfeXFMTXNYSlpzVzh0bHFscE9XdlZzcERQaDZKUTN6THUtR1pqdTdrS3pNOEV0cU1CYm5XVXRmMnhYTVEwNjBUZFBCTGVtX0pHNGdJd2NwemtTTmJrbmEzclBHaUlqcW1pNDJSX1B6a2d6V1ZiV3d1ejR3aWFZdm85WWhkekpNY05keUUyNVhnUnAySk4yX0Z0MXg5TmNvME9ubFUya1E5SzNtLVM4R180WExoNDk1b2ctd1JCRmhldU5TcHFIeldNM3cyU1VPeVpDVzZzN0tKZkJmdC1mR3pZV2lpUTJqV0lEXzNqN2ZhdGNCLThEWklPOFlSbTVnM3JBSnJKNlpGdXFFcUdFUmtqX2stSlVWdWQ1NFVwWHRqSlVpY3c?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-07T07:00:00.000Z"
       }
     ],
     "cultura": [
+      {
+        "title": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado - RPP Noticias",
+        "summary": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado &nbsp;&nbsp; RPP Noticias",
+        "source": "RPP Noticias",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbjUwbmgyanpGWHE4ZVBwdFN5bG96Rzh4dzlNb3dOclNZWlBOTlFtTTBKNUNzNDBYZk44Rk1mWFJqTUdmT01ZdWRmTUdiank5U29ReFBoMGt3bnBZZGtKYUc2QmFGNkVQR1dkdTlUN2dRRlp4YjhRQjZZUzdPTVh1V2w0aVhDUmFJUUk3U3lPNHg0N21ocXZ1a2F1aHZGbm1JNXhuTll4WFk2STI2amsyZTdQZGpxQlJoNktIOVo1MUFPRHZRUzEycWpaekdUZjl6X3pvUVlMMmRzRS1GckRkMmdDYnJhem96dkh3blZqTTVVV21Yd082VFB4MF9uMGx6bnI2SnpKOXg?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-28T08:00:00.000Z"
+      },
       {
         "title": "Lima recibe por undécima vez a la Expo Argentina con rock, cumbia, parrillas y mascotas bienvenidas - Infobae",
         "summary": "Lima recibe por undécima vez a la Expo Argentina con rock, cumbia, parrillas y mascotas bienvenidas &nbsp;&nbsp; Infobae",
@@ -584,14 +592,6 @@
         "publishedAt": "2026-10-16T07:00:00.000Z"
       },
       {
-        "title": "¿Qué hacer hoy 8 de octubre en Lima? Feriado tiene conciertos, teatro, exposiciones y show de 150 drones de BTS - DSN Noticias",
-        "summary": "¿Qué hacer hoy 8 de octubre en Lima? Feriado tiene conciertos, teatro, exposiciones y show de 150 drones de BTS &nbsp;&nbsp; DSN Noticias",
-        "source": "DSN Noticias",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRk52T3hESnc5MG83NVlDbF9vNGpLOWJKalpCOW14LXpGRjJaUU1XVnJPSUpDQmViNHU1OWJvcTlBVDNQUnRkS2ZPWDdTVExaTU84VEotQlJlNVhzX1VobTBiWkFkQ0RDbl9BYmdXeFM5YXhJWmotc2s3eU02b1JSNFdyS1dtZTNXT2RWUHFxZ2s2UGV5SGpQTzZ3WDRCMmJfdnYzcEsxZnYtTlhKNzJ5anVtOUw1RDg?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-08T07:00:00.000Z"
-      },
-      {
         "title": "Lima Jazz Fest vuelve en octubre: fecha, lugar y entradas para el evento cultural que reunirá a músicos nacionales e internacionales - La República",
         "summary": "Lima Jazz Fest vuelve en octubre: fecha, lugar y entradas para el evento cultural que reunirá a músicos nacionales e internacionales &nbsp;&nbsp; La República",
         "source": "La República",
@@ -605,7 +605,7 @@
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNnBsekZxUkhLV3VkTVl6S1dxLUlJaXZPZjF1TE9GMFJnTUJRQWtGLVlPQTlFNVZabVdSeGRscGFTbmRJRThMdW5zRXhRaXA2dU5tNk5nTVl0ZmFadjJPeW9yTzJtY3FwUUFYVFBUTlkySzNXdm56dTZQa1p6V0ZtRS0xeHdWSmotTjM4TFpXOEZsODRRTnI3UHFxVWdqNlJuRVRRV3NyU0dnZ0trX3NtbHRzaHAyYk5RTmlHTkctR1A2cXNuQlJnUzFTUG1BcE0tSGdtc3JZUXJYdnQ2VS1jR3kzajBkOEUwZGx0elB2dTN5Q0pjaG1tV3NoR3HSAZcCQVVfeXFMTWMydDVBdFhCMXdLbXVsZXBsZWZYeklCZnNsbjVFUTFJVGtzUjRIWTFfQ2VRTGMweG0zZDdKMkR0blVLS0JTMkxOZk0wcmxWNzVsYTdpT3lFNEVhTDRzOTZ4MFd3LVotS0tMc2QyNTZfS1dFTEJnRFBmQlhmRUVFRjNUMVNuYnpyWDVoakVIb21NMXZ6aHFLSHpiM2FTTTdweS1UalhYY2w1WVFXLWtCaUxOdlZPemVfTnRldWx1VV9KSHpSaENIUDQxQWRzeE1Cc0pyTi1WbTVQUER3STZsRm5SNUFzZ3E5N3U4N3lFclZ1UExrQkU2R2dTZnh6M1pUdzNjQzVTVmlWaElwQ1c0WWlLR1NFTmNR?oc=5",
         "image": "",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
+        "publishedAt": "2026-09-13T07:00:00.000Z"
       }
     ]
   },
