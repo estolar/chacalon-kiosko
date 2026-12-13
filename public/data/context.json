@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:33:49.987Z",
+  "generatedAt": "2026-12-13T08:32:17.155Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,36 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "EN VIVO |Senado: Pleno vota de dictamen que cierra el Reinfo",
-        "summary": "La iniciativa llegó al pleno de la Cámara Alta luego de que la Comisión de Defensa y Orden Interno del Senado aprobara el dictamen por mayoría.",
+        "title": "Fin del Reinfo: Senado aprueba Ley MAPE e incorpora nuevos puntos, ¿cuáles son?",
+        "summary": "",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/reinfo-pleno-del-senado-cierre-definitivo-del-registro-detalles-votacion-dictamen-final-posicion-de-las-bancadas-noticia/",
+        "url": "https://elcomercio.pe/politica/fin-del-reinfo-senado-aprueba-ley-mape-e-incorpora-nuevos-puntos-cuales-son-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/MQBF2MSHOJFOFHEIXJXQ245J3M.jpeg?auth=7fe12a80719e0e26f65570d99150c568b941a6a1559bf9a797950e785446704a&smart=true&width=1280&height=853",
+        "publishedAt": "2026-12-13T05:01:00.000Z"
+      },
+      {
+        "title": "Luis Galarreta sobre nueva Ley Mape: “Quiero saludar a todos los grupos políticos que han permitido esta decisión importante para el Perú”",
+        "summary": "Luis Galarreta agradeció el consenso de las bancadas sobre la ley de minería artesanal y advirtió que bloquear carreteras es un delito, con fiscales desplegados.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/lima/luis-galarreta-quiero-saludar-a-todos-los-grupos-politicos-que-han-permitido-esta-decision-importante-para-el-peru-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/6GCK6VMLCZFSTDUIMTSTJVFKIQ.jpg?auth=c244100d9e63bdcad572be833e9663153f62bfc42675f32a16e3d03e5e159a6e&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-12T23:30:37.000Z"
+      },
+      {
+        "title": "Miguel Torres: “Después de 10 años de prórrogas ponemos fin al Reinfo este 31 de diciembre”",
+        "summary": "El presidente del Senado, Miguel Torres, confirmó la aprobación en el pleno del dictamen de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE), la cual establece el cierre definitivo del Registro Integral de Formalización Minera (Reinfo) para el 31 de diciembre. La medida legislativa, como destacó, busca poner",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/miguel-torres-despues-de-10-anos-de-prorrogas-ponemos-fin-al-reinfo-este-31-de-diciembre-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/75JCFNCBANAKHBEHU7UXS7YTDU.jpg?auth=05ae08238c15e9ea8f8e1c217216e3c5d77666504aa9754bdb799ad0140fb428&smart=true&width=2048&height=1365",
+        "publishedAt": "2026-12-12T20:57:23.000Z"
+      },
+      {
+        "title": "Senado: Pleno aprueba dictamen sobre Ley Mape que pone fin al Reinfo",
+        "summary": "La iniciativa fue aprobada con 40 votos luego de un cuarto intermedio para añadir sugerencias de las bancadas.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/senado-pleno-aprueba-dictamen-sobre-ley-mape-que-pone-fin-al-reinfo-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/57V53JZUF5CKZJSBCA54ILL6ZU.jpg?auth=53cce40334e46d530d47d27e1a3e9ce269982ac53efa7850911a054b23a35c39&smart=true&width=799&height=533",
-        "publishedAt": "2026-12-12T19:26:16.000Z"
+        "publishedAt": "2026-12-12T19:38:22.000Z"
       },
       {
         "title": "Senadora Agripina Flores sufre una descompensación en medio del debate sobre la Ley MAPE",
@@ -54,33 +78,41 @@
         "url": "https://elcomercio.pe/politica/actualidad/carlos-espa-gobierno-autoriza-viaje-del-canciller-a-estados-unidos-luego-de-superar-mocion-de-censura-en-diputados-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/OBXOFZROQ5FT7FJG4X5PBJC3JQ.jpg?auth=720af6a564435a4cf5a7d8b316f32643698fa18d6786faac7d8d3cc0dcf1418b&smart=true&width=2048&height=1365",
         "publishedAt": "2026-12-12T17:23:16.000Z"
-      },
-      {
-        "title": "El Comercio, América y la SNI organizan nuevo foro “Acción frente a El Niño”",
-        "summary": "A lo largo del 2026, El Comercio y América Multimedia han organizado diversos espacios de debate y diálogo sobre los principales desafíos del país. En esa línea, este lunes 14 realizarán, junto con la Sociedad Nacional de Industrias (SNI), el foro “Acción frente a El Niño: atender la emergencia y sostener el crecimient",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/el-comercio-america-y-la-sni-organizan-foro-accion-frente-a-el-nino-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/QJZIWVBBPVHQNBA4RJGGF6OGNM.jpg?auth=c5a5aaced1b95661af7ddac546cbabcf81611d78640f32e2283db8f6461f0cc3&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-12T17:14:00.000Z"
-      },
-      {
-        "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
-        "summary": "Keiko, con más ganas que el gabinete, respaldó denodadamente a su canciller Carlos Espá. Este se salvó de la censura gracias al calculado ausentismo de algunos diputados de la oposición.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/LWARZTLM5VFH3GDWCJE3UPG47E.jpg?auth=7d08228465b8b32cb91bc470d9d5c3a4eb1bed88278128a0b0b696366129958a&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-12T17:05:00.000Z"
-      },
-      {
-        "title": "Keiko Fujimori en Puno: “No hay diferencias políticas para obras importantes, todos estamos acá unidos”",
-        "summary": "La presidenta de la República, Keiko Fujimori, encabezó el lanzamiento de la cuarta etapa del Proyecto Integral de Agua y Alcantarillado en el distrito de Juliaca, Puno. Durante la actividad oficial, la jefa del Estado destacó que las necesidades básicas de la población deben atenderse al margen de las posturas partida",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-en-puno-no-hay-diferencias-politicas-para-obras-importantes-todos-estamos-aca-unidos-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/5QDT6GBOURAV7MLTY6DWPBPIFU.jpg?auth=4f1cdc8d02008257b0e340179f4774f0590c15187672bdfb9692762282990096&smart=true&width=2048&height=1365",
-        "publishedAt": "2026-12-12T16:48:59.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Glencore busca habilitar 1.6 hectáreas de su terminal del Callao para operaciones aduaneras",
+        "summary": "La compañía vinculada al grupo Glencore presentó ante el Senace un tercer ITS que contempla cinco intervenciones en su terminal de concentrados minerales. Las obras incluyen infraestructura para operaciones aduaneras, ampliación de almacenes y mejoras en seguridad.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/perubar-plantea-cinco-mejoras-en-su-unidad-logistica-del-callao-noticia/",
+        "image": "https://gestion.pe/resizer/v2/IIXXN3XIIZCM5HOMOXQHOMENO4.jpg?auth=b5f584a97349e1844a967486ef7fedf47bdc33c21047032579eeeb56d397669a&smart=true&width=1000&height=551",
+        "publishedAt": "2026-12-13T03:07:00.000Z"
+      },
+      {
+        "title": "Aldo & Co. mira a Estados Unidos y España mientras prepara su expansión en Perú",
+        "summary": "Aldo & Co. proyecta abrir una nueva tienda en Lima en 2027 y evalúa su expansión a provincias, Estados Unidos y España.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/aldo-co-alista-nueva-tienda-en-lima-y-evalua-llegar-a-estados-unidos-y-espana-noticia/",
+        "image": "https://gestion.pe/resizer/v2/LFH3LYNQRVG5ZKZ5OLHP3IYR6U.jpeg?auth=26e200ee2ea8d1e2309025bc920acf48a8ae70e9f1a055c85b2a7595a6c1fc50&smart=true&width=3520&height=1980",
+        "publishedAt": "2026-12-13T02:07:00.000Z"
+      },
+      {
+        "title": "Tres barreras de crecimiento digital que enfrentan las emprendedoras peruanas este 2027",
+        "summary": "La digitalización de los negocios liderados por mujeres seguirá enfrentando importantes desafíos en 2027. Aunque las microempresarias han avanzado en el uso de redes sociales y herramientas para comercializar sus productos, todavía existen brechas en educación financiera, conectividad y gestión empresarial que limitan ",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/microempresarias-tres-barreras-para-su-crecimiento-digital-en-2027-como-avanzar-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4DSASD7KSBFXJFGQZIVLILCMHY.png?auth=ee9c2b42cc64dc6febbdc1050778ba9633800b8e7ff6f979d69d15727f86a47e&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-13T00:06:00.000Z"
+      },
+      {
+        "title": "Los cuatro cambios laborales claves aprobados este 2026, con impacto en los trabajadores",
+        "summary": "El alza del sueldo mínimo fue uno de los principales cambios laborales del año. Sepa cuáles fueron otras medidas relevantes.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/los-cuatro-cambios-laborales-claves-aprobados-este-2026-con-impacto-en-los-trabajadores-noticia/",
+        "image": "https://gestion.pe/resizer/v2/2PV542ZA6ZA2JC7PEPEEUDCXTA.jpg?auth=7a2ac339a187597cda286edfbd8326d6cade99e66906dbf9a6a6ade988cd135c&smart=true&width=3888&height=2592",
+        "publishedAt": "2026-12-12T19:46:00.000Z"
+      },
       {
         "title": "InRetail alista compra de acciones de Intercorp en Oechsle y Promart por US$ 355 millones",
         "summary": "InRetail alista la compra de acciones de Oechsle y Promart (Perú y Ecuador) a Intercorp por US$ 355 millones. La operación ya tiene el visto bueno del directorio y la decidirá la junta de accionistas el 22 de diciembre.",
@@ -112,38 +144,6 @@
         "url": "https://gestion.pe/economia/minerales-criticos-estan-fuera-de-la-ocde-peru-que-aun-no-esta-dentro-de-este-grupo-es-pieza-clave-noticia/",
         "image": "https://gestion.pe/resizer/v2/RHDIXUBHOJBQDCYUTZNWEFZHBI.jpg?auth=b5482917415a76da342dcfbf8185bf3d481959d28015d1f44bce13bbebd9643a&smart=true&width=5996&height=3998",
         "publishedAt": "2026-12-12T17:18:00.000Z"
-      },
-      {
-        "title": "Mercado cosmético movería S/ 1,200 millones en Navidad: fragancias lideraría ventas",
-        "summary": "La campaña navideña será favorable para el sector cosmético y de higiene personal. El Gremio Peruano de Belleza y Bienestar – Cosméticos, Higiene Personal y Aseo Doméstico (Copecoh) de la Cámara de Comercio de Lima (CCL), proyectó que las ventas alcanzarían los S/ 1,200 millones, lo que representaría un crecimiento de ",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/mercado-cosmetico-moveria-s-1200-millones-en-navidad-fragancias-lidera-ventas-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GM4TAOBNGA3S2MBRKQZDIORTHE.jpg?auth=17107c5bccc484d6baee1ff712a9a923edc02bd520b61b75283ac71532d21529&smart=true&width=2121&height=1193",
-        "publishedAt": "2026-12-12T17:10:00.000Z"
-      },
-      {
-        "title": "Bien de lujo sin explotar: ¿qué frena hoy el potencial económico de la fibra de alpaca?",
-        "summary": "Perú concentra el 80% de las alpacas del mundo, pero la industria de su fibra aún enfrenta retos para conquistar el mercado de lujo.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/exportacion-de-fibra-de-alpaca-que-frena-hoy-el-potencial-economico-de-la-lana-de-este-camelido-noticia/",
-        "image": "https://gestion.pe/resizer/v2/QU52XFT4DNFDRPSK6GWWA4QTU4.jpg?auth=3c9b3b3e9246bf080ae5f1b527b1e4114fff61f3aeef50dc93a4fa19f582a29c&smart=true&width=8640&height=5760",
-        "publishedAt": "2026-12-12T16:40:00.000Z"
-      },
-      {
-        "title": "Se viene boom de inversiones RER por US$ 10,000 millones, pero COES ve estos riesgos",
-        "summary": "Reglamento clave para inversión en energías renovables se aprobará en el primer trimestre del 2027, según el Minem.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/solares-y-eolicas-se-viene-boom-de-inversiones-por-energias-renovables-por-us-10000-millones-pero-coes-ve-riesgos-para-sistema-electrico-interconectado-noticia/",
-        "image": "https://gestion.pe/resizer/v2/L5ESDXCMJJCCFNQJ33QWDBAP6Q.jpg?auth=0ccaaa4ad427afa09a43b2c73f8054d05b32b3c43ab8bede507b3967060fc171&smart=true&width=1600&height=1066",
-        "publishedAt": "2026-12-12T16:20:00.000Z"
-      },
-      {
-        "title": "Los cuatro cambios laborales claves aprobados este 2026, con impacto en los trabajadores",
-        "summary": "El alza del sueldo mínimo fue uno de los principales cambios laborales del año. Sepa cuáles fueron otras medidas relevantes.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/los-cuatro-cambios-laborales-claves-aprobados-este-2026-con-impacto-en-los-trabajadores-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2PV542ZA6ZA2JC7PEPEEUDCXTA.jpg?auth=7a2ac339a187597cda286edfbd8326d6cade99e66906dbf9a6a6ade988cd135c&smart=true&width=3888&height=2592",
-        "publishedAt": "2026-12-12T15:46:43.000Z"
       }
     ],
     "sociedad": [
@@ -230,14 +230,6 @@
         "publishedAt": "2026-10-19T07:00:00.000Z"
       },
       {
-        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - Latina Noticias",
-        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; Latina Noticias",
-        "source": "Latina Noticias",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-13T07:00:00.000Z"
-      },
-      {
         "title": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio - Trome.com",
         "summary": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
@@ -270,12 +262,20 @@
         "publishedAt": "2026-09-28T07:00:00.000Z"
       },
       {
-        "title": "De emprendimiento a empresa: claves para crecer y consolidarse - hbanoticias.pe",
-        "summary": "De emprendimiento a empresa: claves para crecer y consolidarse &nbsp;&nbsp; hbanoticias.pe",
-        "source": "hbanoticias.pe",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXJZT1o1eXpYeHR5OHlNRnYyOHMtUW9SVVVvNXVmUUxkdUxld0lZRi1QV2wzc19VdWdHa09WRG1kY3VFYVIxT3o3VlBQOHQ0b0VncUZZZU94ZDdsaXJDOERjTlE3UnVHQnN6RnVBRVJ4YmZEeUktS1NkaERQS1pBQTRBZUxOQlFMenhVbHpR?oc=5",
+        "title": "El 44,9% de peruanos no emprende por miedo al fracaso: solo dos de cada 10 planean abrir un negocio en los próximos tres años - Infobae",
+        "summary": "El 44,9% de peruanos no emprende por miedo al fracaso: solo dos de cada 10 planean abrir un negocio en los próximos tres años &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNakhVY04xTW1nZFRxMHA4d3F1ZHBObE5qczdBVERnX1FoQ1otSldfaEQwS0hvQ3BRRkszWHZ1TmtheFJHdzVSNzRieFJRTUpwUzhvUjJXYzJUc2EweUt3RlBTOTc5eEhmMGpjTHVqMWRjOFhvODlsX0hWdWt4V0Uza0oySDEwS3lidm9TMFhBcWR2QVRRWVZETUJGb0s1V1FPdExnYmJSOVFiZmN5OVpVdWEyYzY1R0FXa2thSFZYbUxvOF9sSklzdDhQYW9FMEJHNTNXMXIxWlpPb1o2N1JldE5WNTRvdXpxOWY0MExfTWJ0cU1hUGfSAZACQVVfeXFMTXV2X3NuaHg2bm5KcEtseVRyUEpPUnVfTlQ1V0l0M29uY2N3cUdhQ2gyeGIzSGlGNEgtckw0RlZvYVZGaVFpY2szWlFwVTJZaUJjUE13a3p1ZU13WHJEU183aTVYdW1RYWFkXzVmR0dieGNpTGctM09ITW85WkxvQlMtRF9WbXE4YktObWI5RVpwQTU2UkpxSHBtUkg5T2kyOHgxUEh4dXk0OGR3cUhKdGVNYnkteDBQT29DSGhteXNVenB2UHRYWWhTZkgtQ0ZqUEl2SU53blJIeENETE1pOEVUOU1RMzRXd3JUYk1tQ3VuZThRQldtUllVVEFlb0V2VzJTTnFhRmMxZTVsT1Boa24?oc=5",
         "image": "",
-        "publishedAt": "2026-09-18T07:00:00.000Z"
+        "publishedAt": "2026-07-30T07:00:00.000Z"
+      },
+      {
+        "title": "Más de la mitad de las nuevas empresas en Perú son lideradas por mujeres: cómo la IA está impulsando su gestión - Infobae",
+        "summary": "Más de la mitad de las nuevas empresas en Perú son lideradas por mujeres: cómo la IA está impulsando su gestión &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczV0aHBxeXJTcnQ2eUR5UWh5LUVNaU9UUUd1eGFETGpiUTF4cXBCXzZGVWFSM2hWR0c4a2tTMTNhZVVvWTJOWTNyQTB0VFdFWE50WmtxQXpIaFhHd1VrdERmeGl1eFlEZm94ZWNwMGVLNWJ5TXNreHFwWU8tWEZONVctOVRQc2VGeVJkNGdHcFJXSFZBLXIwalotRVFuWmJSYjBVSDJLVkp2emw1ZzlCNEpadzVoSExUM0RYSXJWZlgxNXp5a255LUN4QXJ5V25ISUpuUS1ORElpaTNxb1B1dFp5UTdRZ9IBgAJBVV95cUxQbzBRUy1EZnc5ZnhzandnWFd5T0oyODQ4akMteWVWcnJqaFNYZHpTTG5fZUxFU0tFUTR6c04zNEIzRThldVllMGFjVlFybzdFeHZsam1KR1Y5TkZIV2lxcGFsLVpVa1loWk9qdy14N3p0Ql9oRnhBSUU4MExjYzVTR2FhYTVJQWV4aGJlQl84NExEVUV0SThfUTZpb1FCQ0duUUJ3QXZWd1QxcDNzRERBR0tpMnhfTE5VQzV5dWhPbFJMTWpiZ2EtbENla0dKb1Z5U1FydmZUeUdLYnVVRG1sNTl3TEZtN0MtM0VmcHJUOW1sSlFLdGlKSlJfT0JuOFY0?oc=5",
+        "image": "",
+        "publishedAt": "2026-07-21T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -354,14 +354,6 @@
         "publishedAt": "2026-12-11T18:00:02.000Z"
       },
       {
-        "title": "Perú financiará proyectos de IA para prevenir robos y tecnología satelital para prevenir inundaciones por el Fenómeno El Niño - Infobae",
-        "summary": "Perú financiará proyectos de IA para prevenir robos y tecnología satelital para prevenir inundaciones por el Fenómeno El Niño &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaEVtbE9VV2V4S3VzZjZQbEdhckMxR3RaUTdhems5RnowbWR1VFpHM0c4TE1LVTFaWmQ4MFhIeE1oWTlDb05vUTR2XzdZb3I4YTdENm83d3RINl94RlpGcUNSdXZ3VFZ0VjZLNmRLeXVqSS1BN3VGMWdaMmhPdzM1ZXVyTlVFdHdXOUFKSnZpS3FLUWo0azdBRGQwQzJFVmU3S01pbk9GQWRrTUh3bElBMlVLNk93d2t3Z1poNkFuOWx1c3ZZX0F4NDFRd2lLSnpkOWJWTGQwR1h0ZUxuOURtWUtxaHQyYU0waXdxRGhmSVlUTktpYWwxTGx30gGUAkFVX3lxTE9YaHJyRS1LWk12TTFZUnVoN29aUGZaMUZNSXhTN3VmYUJrdlgwUHdvMnhFRF9xZG5CTlR3bnBMSW8yUW5YYld2ZDJjZVBtdUJtNWRoZEFaaUxFdENHTjlMSW9BZS1mdHFKckhMRkZMcVZMZXh2ZEkwSF9OSDZhNVNWQkF1cFhuczRPN2R2S0kwa2ZHNG43QWUxanNraTA1NEM0WmZkYWNmZnA0ZDBYeGptZWdYNk8tWWRnamRSUTNpTUs5UDVEVG9pUm9hRkJQNmRNWF9rRkJBRzYxN2VoOEtvMTBQSFRaUVY1alJ5clN1TGtOUXYyd3hkaklKYmhQN1FOLTYtbDFIc0JTTmdhUmYyaDJ0ZQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-11T01:00:00.000Z"
-      },
-      {
         "title": "IA contra el crimen y fenómeno El Niño: financian proyectos por más de 2 millones de soles - Agencia Andina",
         "summary": "IA contra el crimen y fenómeno El Niño: financian proyectos por más de 2 millones de soles &nbsp;&nbsp; Agencia Andina",
         "source": "Agencia Andina",
@@ -384,6 +376,14 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRMYzFIbk9JQmI5Vmktc2dDS29MVnJTZkJFdEZsLWNuaXplNUNDU3JsZ3VoUmNmNGlCbkUwOUFwMERHdzlibWIxWmExSjNfdjJ0U0dfS1piXzBWTmZ3TDQ1ZkxlOTJtQld0QmNmZ2NkbVA2bHN2TURlWFhjU2s2cldSTTJOSEHSAYwBQVVfeXFMUEpGRjBXUHBjaWE4aTdTelNMWVFibnU2Tk4yeHBxT09QWDVJSlYzejJ1WDEzMVJuNWJGQjVubWd5Z0VWQ1hvOTV3ZEFiQ0JiV2RTcXJROXg4S3VocU9MWjlkTGJwcUl2VlNiN3RPYjZKU0stanRPV1BKMm1YUURfQkpMVGN5LU43RFBGNlM?oc=5",
         "image": "",
         "publishedAt": "2026-12-09T23:01:36.000Z"
+      },
+      {
+        "title": "IA peruana busca anticipar dengue con cuatro semanas - La República",
+        "summary": "IA peruana busca anticipar dengue con cuatro semanas &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRE9oekc4M0R5OEdiUnR0OUx3WDkyMmI1RENWNEMzV2tPd0p5Wk16Z1VXS3BPUzR3bzFJUGttTTNvNEJpeWpRV25sX3BjSkV5Rm9tUEZvUzA2VGFnZXBLNk1qWUdiaFkwZ1FnaHhldnlEd3dVdENNS2lOa0YxZF95Z2Z0OXAxeEplblJ0aEVpalVFMnBseHBEdC1Jd0VuRDc5emV1RC1WZUN3ZXluYm5TTjVWNDh5cHBuX1BWelcwRHV6RzJXTWNPWkZmSDZKSkdvQTh0SjBVMmhBY2NieHRQM2NyUVlidVRreTVtU3hWX1NKSzJDd3dlek03QQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-02T20:02:37.000Z"
       },
       {
         "title": "Expertos internacionales se reunieron en Perú para mostrar avances de IA y tecnología aplicados a la salud - Business Empresarial",
@@ -411,14 +411,6 @@
       }
     ],
     "tendencias": [
-      {
-        "title": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso - El Comercio Perú",
-        "summary": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-09T17:13:00.000Z"
-      },
       {
         "title": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral - https://hbanoticias.pe/",
         "summary": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral &nbsp;&nbsp; https://hbanoticias.pe/",
@@ -450,6 +442,14 @@
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1FuelJNbjJSNFk2U0F1WGljRTJDNFNmTEtXWlpvNm53U2dROFYxVUt0QS16ZFhBX0tSWkl3enhLVF8xeWx2cmxaMWpiY3VZOW1IRDlSZmYyQVZfUjFUX1k2bkJMa012cnhadXgteHpRekhrcHowUGxEc3dILUJxX3dVbUtjb1RidjN2UnFLVkVKX1JwZkxzTDdLcS12ZlZRdl9oQw?oc=5",
         "image": "",
         "publishedAt": "2026-09-24T07:00:00.000Z"
+      },
+      {
+        "title": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso - El Comercio Perú",
+        "summary": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-12T07:00:00.000Z"
       },
       {
         "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
