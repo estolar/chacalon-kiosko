@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:31:19.300Z",
+  "generatedAt": "2026-12-16T17:55:36.070Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,52 +24,36 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Lee Jae Myung: “Para nuestro país, el Perú es un socio de especial relevancia de cara al futuro”",
-        "summary": "El presidente de Corea del Sur, Lee Jae Myung, habla en exclusiva con El Comercio sobre su visita oficial al Perú, las relaciones bilaterales y las oportunidades de cooperación en comercio, infraestructura, defensa, tecnología y seguridad.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/lee-jae-myung-para-nuestro-pais-el-peru-es-un-socio-de-especial-relevancia-de-cara-al-futuro-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/GYFGCAJA4JHMPM7JDHGQEYGIWQ.jpg?auth=b3faa2b217c37e8d8d1673b4ea1fae4edaa392cf08a0b3857373b05886ed2372&smart=true&width=1024&height=1280",
-        "publishedAt": "2026-12-16T05:01:00.000Z"
-      },
-      {
-        "title": "Congreso amplía la legislatura hasta el 21 de diciembre para evaluar caso del diputado Heber López",
-        "summary": "El presidente de la Cámara de Diputados, Oscar Reto (Obras), anunció que convocará a un periodo de sesión extraordinario para evaluar caso del legislador de su partido Heber López, quien fue intervenido y detenido por conducir en presunto estado de ebriedad y darse a la fuga en la Bajada de Armendáriz, en el distrito d",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/oscar-reto-presidente-de-la-camara-de-diputados-convocara-a-un-periodo-de-sesion-extraordinario-para-evaluar-caso-de-heber-lopez-comision-de-etica-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/5NMW6J3S5ND5PKWOZTLPZU6NNI.jpg?auth=268e1077506c56d002afd11b82dbc30883fe4e421afea0942cbbb63bea5632fa&smart=true&width=2048&height=1365",
-        "publishedAt": "2026-12-16T02:26:32.000Z"
-      },
-      {
-        "title": "Diputado Heber López: “Sí manejé ebrio mi vehículo”",
-        "summary": "El Poder Judicial realizará esta mañana la audiencia única de incoación de proceso inmediato contra el diputado Heber López Letona, investigado por el presunto delito de conducción en estado de ebriedad, tras el incidente de tránsito ocurrido en la Bajada de Armendáriz.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/justicia/heber-lopez-poder-judicial-realiza-este-martes-audiencia-de-proceso-inmediato-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/C3J65YXLGBCXBPK3RU455BH4JI.jpg?auth=694eef2fa1bab0d54be420c96ec31389504925c6d0636fbbe0abb44b862bd06d&smart=true&width=1856&height=906",
-        "publishedAt": "2026-12-16T00:27:41.000Z"
-      },
-      {
-        "title": "Unión Europea impulsa inversión para fortalecer la infraestructura digital y conectividad en el Perú",
-        "summary": "El embajador de la Unión Europea en el Perú, Jonathan Hatwell, reafirmó el compromiso con la transformación digital peruana, respaldado por el Acuerdo de Colaboración Estratégica suscrito entre la UE y ProInversión en abril de 2026. \"Diario El Comercio. Todos los derechos reservados.\"",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/union-europea-impulsa-inversion-para-fortalecer-la-infraestructura-digital-y-conectividad-en-el-peru-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/NBEYY4CTIRDT5PIB2YPXSYAZMA.jpeg?auth=ac04b1b5d79100c19d3f2cdea3498bea7a51f242cc13073e87e236738ce2665b&smart=true&width=905&height=641",
-        "publishedAt": "2026-12-15T23:41:32.000Z"
-      },
-      {
-        "title": "Heber López: tres expertos advierten que su condición de diputado no lo exime de responder penalmente, ¿qué deberá afrontar?",
+        "title": "Diputado Heber López registra 21 papeletas: Tres penalistas analizan consecuencias de su actual proceso",
         "summary": "El diputado Heber López Letona fue detenido en Miraflores con 1,46 gramos de alcohol por litro de sangre y es investigado por conducir ebrio y presuntamente intentar escapar de la Policía. Abogados penalistas explican qué delitos podría afrontar, si su condición parlamentaria lo protege y qué antecedentes registra.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/heber-lopez-expertos-senalan-que-condicion-de-diputado-no-lo-libraria-de-responder-penalmente-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/MB7JSJNLSVBHRF5NOEUDSDG3NI.jpg?auth=05792f14fe9b44e4d5d19fcf39af0b3d63613f97d8b1aa3131269823b86c3ae6&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-15T23:11:00.000Z"
+        "publishedAt": "2026-12-16T17:35:25.000Z"
       },
       {
-        "title": "Una suspensión y dos amonestaciones: ¿Cuál es el balance de Ética al cierre de la legislatura?",
-        "summary": "Grupo de trabajo, encabezado por Henry Albañil (Obras) llega al final de la legislatura con siete denuncias contra parlamentarios.",
+        "title": "“Se empezó a reír y me dijo que lo deje ir”: el testimonio del policía que intervino al diputado Heber López Letona",
+        "summary": "La defensa del parlamentario anunció que se acogerá a la terminación anticipada. En tanto, la Comisión de Ética aprobó denunciarlo de oficio y acordó iniciar el procedimiento especial de flagrancia.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/una-suspension-y-dos-amonestaciones-cual-es-el-balance-de-etica-al-cierre-de-la-legislatura-heber-lopez-julian-perez-mallqui-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/3CRNTH23NJAHNHYGUNDTX4CIBA.jpg?auth=091120ac7939ec08992d5271d32480b991a492877b117af4bc91a0452c319ae0&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-15T23:11:00.000Z"
+        "url": "https://elcomercio.pe/politica/se-empezo-a-reir-y-me-dijo-que-lo-deje-ir-el-testimonio-del-policia-que-intervino-al-diputado-heber-lopez-letona-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/E6DV35PIBNFVXK2VA6S7NK72BA.jpeg?auth=9d27e50ef754f0a5fe8055f28c74f16397052f6409a2da78dd3fadeb0bafad11&smart=true&width=1131&height=626",
+        "publishedAt": "2026-12-16T17:27:30.000Z"
+      },
+      {
+        "title": "Felipe James, presidente de la SNI: “Los gobiernos regionales han demostrado que son un fracaso”",
+        "summary": "El presidente de la Sociedad Nacional de Industrias (SNI), Felipe James Callao, conversó con El Comercio durante el foro “Acción frente a El Niño”, organizado el lunes pasado por El Comercio, América Multimedia y la SNI.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/actualidad/felipe-james-presidente-de-la-sni-los-gobiernos-regionales-han-demostrado-que-son-un-fracaso-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/7NILO6A2JNFLPEMCKNOD3KPT6M.jpg?auth=17642eb3492fb0ef1e490ca5ce888eec3071e5fbefc627e241d63caae4ec8c1c&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-16T17:27:14.000Z"
+      },
+      {
+        "title": "Lee Jae Myung: “Para nuestro país, el Perú es un socio de especial relevancia de cara al futuro”",
+        "summary": "El presidente de Corea del Sur, Lee Jae Myung, habla en exclusiva con El Comercio sobre su visita oficial al Perú, las relaciones bilaterales y las oportunidades de cooperación en comercio, infraestructura, defensa, tecnología y seguridad.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/lee-jae-myung-para-nuestro-pais-el-peru-es-un-socio-de-especial-relevancia-de-cara-al-futuro-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/JKFRSA734JGBNMNISNTLN5BK4E.jpg?auth=d28e84ace977d7673703a4707aa4cf9887e108d96f37d24f23a36e2297fb69a2&smart=true&width=1200&height=804",
+        "publishedAt": "2026-12-16T17:26:55.000Z"
       },
       {
         "title": "Gobierno advierte que Lima es la ciudad que corre mayor riesgo ante el fenómeno de El Niño",
@@ -77,73 +61,89 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/gobierno-advierte-que-lima-es-la-ciudad-que-corre-mayor-riesgo-ante-el-fenomeno-de-el-nino-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/SLMYICVUZFCWRPOG4YT5W527RU.jpg?auth=2442b0bffb465516fa3db0f4aada215bb2116e69f18bded3eca3b6c330a49a12&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-15T23:11:00.000Z"
+        "publishedAt": "2026-12-16T17:25:00.000Z"
+      },
+      {
+        "title": "Una suspensión y dos amonestaciones: ¿Cuál es el balance de Ética al cierre de la legislatura?",
+        "summary": "Grupo de trabajo, encabezado por Henry Albañil (Obras) llega al final de la legislatura con siete denuncias contra parlamentarios.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/una-suspension-y-dos-amonestaciones-cual-es-el-balance-de-etica-al-cierre-de-la-legislatura-heber-lopez-julian-perez-mallqui-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/3CRNTH23NJAHNHYGUNDTX4CIBA.jpg?auth=091120ac7939ec08992d5271d32480b991a492877b117af4bc91a0452c319ae0&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-16T15:55:00.000Z"
+      },
+      {
+        "title": "Diputada Roxana Rocha plantea que el Congreso reanude legislatura en enero debido al Fenómeno El Niño",
+        "summary": "La diputada Roxana Rocha (Renovación Popular) planteó que el Congreso de la República adelante la reapertura de la legislatura -que está previsto para febrero del 2027- y retome sus actividades en enero próximo, en medio de la emergencia por el Fenómeno El Niño.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/diputada-roxana-rocha-plantea-que-el-congreso-reanude-legislatura-en-enero-debido-al-fenomeno-el-nino-renovacion-popular-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/LISVLKBTDFHCTNJ7U7PWQC2P74.jpg?auth=c63c255fe7713d6c456714a5cb65d891d4a7f99b49aa5b1969652a5e1f89eaad&smart=true&width=2048&height=1365",
+        "publishedAt": "2026-12-16T15:50:25.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Ministro de Trabajo: Se han identificado 58 feriados en regiones",
-        "summary": "El ministro de Trabajo y Promoción del Empleo, comentó que - debido a la que legislatura terminó - el proyecto que propone mover los feriados a los lunes tendría que discutirse en la Comisión Permanente del Congreso.",
+        "title": "BIM en construcción conquista a 7 de cada 10 empresas, pero su uso aún tiene 4 desafíos",
+        "summary": "CAPECO presentó los resultados del Estudio de Macro Adopción BIM Perú 2026, que revela el avance de esta metodología en el sector construcción.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/ministro-de-trabajo-juan-sheput-se-han-identificado-58-feriados-en-regiones-noticia/",
-        "image": "https://gestion.pe/resizer/v2/KD7ZFKO7ABG7BNAWTGPPJNIRDQ.jpg?auth=67f07af95147c40c58447b2dfd03433b29cf6bb320e899f4c912a80a0fff2a6a&smart=true&width=1200&height=801",
-        "publishedAt": "2026-12-16T04:45:00.000Z"
+        "url": "https://gestion.pe/economia/bim-tecnologia-clave-en-peru-conquista-a-7-de-cada-10-empresas-de-la-construccion-pero-su-uso-aun-tiene-4-desafios-noticia/",
+        "image": "https://gestion.pe/resizer/v2/Q3H5FXARUVDUNHB4VTB3W3RLFM.webp?auth=06f27c81c85b920b47f2c22cff354644822882f1c3346576af9074bc2643a91c&smart=true&width=1800&height=1189",
+        "publishedAt": "2026-12-16T17:48:21.000Z"
       },
       {
-        "title": "Latam: el mercado aerocomercial de Lima tendría margen para crecer, ¿qué peso tiene su operación?",
-        "summary": "La aerolínea espera cerrar 2026 con un Ebitda ajustado de US$ 4,050 millones, en la parte alta de sus proyecciones. Durante su Investor Day, destacó la resiliencia de su modelo de negocio y adelantó sus planes de expansión, que incluyen cerrar 2027 con una flota cercana a las 426 aeronaves. Además, aseguró que Lima tod",
+        "title": "Tambo alcanza las 1,000 tiendas en Perú: ¿cuánto creció su red de locales en 2026?",
+        "summary": "La cadena peruana de tiendas de conveniencia Tambo alcanzó los 1,000 establecimientos a nivel nacional tras inaugurar un nuevo local en Chorrillos a puertas de terminar el 2026. La compañía, perteneciente al grupo Lindcorp, inició operaciones en 2015 y actualmente tiene presencia en siete regiones del país. ¿Cuántas ti",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/latam-airlines-proyecta-cerrar-2027-con-426-aviones-y-afirma-que-lima-tiene-espacio-para-crecer-noticia/",
-        "image": "https://gestion.pe/resizer/v2/K3OZUERHIFGDPEKFD2ITS2X4WQ.jpg?auth=ae7ae429f58dbe94723204100b4df75aa10519f58a4566f1118c20a94464fc76&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-16T04:30:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/tambo-la-cadena-de-tiendas-de-conveniencia-de-lindcorp-alcanza-las-1000-tiendas-tras-sumar-230-locales-a-su-red-noticia/",
+        "image": "https://gestion.pe/resizer/v2/QNH6DXAR2FE6BHOLJ3W5MIA7AQ.png?auth=42e278af8acbc9d4b9c5cadc67bf13caf9ddc4fafa129b79be70650ae980a39b&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-16T17:43:48.000Z"
       },
       {
-        "title": "Utilidades, licencias y feriados, los cambios laborales que podrían aprobarse el 2027",
-        "summary": "Conozca cuatro medidas laborales que podrían tener luz verde el próximo año.",
+        "title": "Mercados e indicadores – Hoy miércoles 16 de diciembre",
+        "summary": "Para tomar las decisiones más acertadas de inversión, manténgase diariamente bien informado sobre el desempeño de las acciones de la plaza bursátil, de la variación de las principales variables del mercado financiero, así como de la evolución de los precios de los commodities. La cotización en el mercado de Londres el ",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/utilidades-licencias-y-feriados-los-cambios-laborales-que-podrian-aprobarse-el-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/XGXFXE6YANA5ZGZXFLNOFKY3VA.jpeg?auth=ec257eced7983f74b8d45f2704a923c9c7180dc64ec6aa6b3017168b2e1e6bc5&smart=true&width=1600&height=900",
-        "publishedAt": "2026-12-16T04:17:00.000Z"
+        "url": "https://gestion.pe/economia/mercados/mercados-e-indicadores-miercoles-16-de-diciembre-2026-noticia/",
+        "image": "https://gestion.pe/resizer/v2/CKBJCXWQXVCTXHZN5ZAGTM66RE.jpg?auth=c935a9816683dbd514d89311dedaf60293df727aefbd90da56a9830e4813f2eb&smart=true&width=1280&height=720",
+        "publishedAt": "2026-12-16T17:08:40.000Z"
       },
       {
-        "title": "El Niño: sequía pone en riesgo a 7.6 millones de hectáreas, ¿qué cultivo “tiembla”?",
-        "summary": "Se esperan lluvias de normales a inferiores en la sierra sur que incluye la región del Lago Titicaca, sin descartar episodios lluviosos de corta duración.",
+        "title": "Ley MAPE: advierten cuellos de botella para concretar formalización minera",
+        "summary": "En tanto, el Minem adelanta que buscará reducir el plazo para la reglamentación de esa norma, aún cuando aún no fue promulgada",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-sequia-en-peru-pone-en-riesgo-a-76-millones-de-hectareas-agricolas-este-verano-que-cultivo-tiembla-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2LFTFZXHKFDMNGJ4PS4OUF6REY.jpg?auth=51a86f2ac02f00bcafe4e90e57e8bfe4d241e97cce6e4fb5d56e9e6eccbffd5a&smart=true&width=1600&height=900",
-        "publishedAt": "2026-12-16T03:58:01.000Z"
+        "url": "https://gestion.pe/economia/ley-mape-advierten-cuellos-de-botella-para-concretar-formalizacion-minera-noticia/",
+        "image": "https://gestion.pe/resizer/v2/TS62LKIH7REQZLLZSYCGGMTNNE.jpg?auth=ee7451c8af220cd3812be1953aa3cca666a039758b70e3af497fafadd3a7a41d&smart=true&width=1571&height=893",
+        "publishedAt": "2026-12-16T17:08:23.000Z"
       },
       {
-        "title": "INEI: ingreso promedio mensual en Lima Metropolitana subió a S/2,328 entre setiembre y noviembre",
-        "summary": "En el trimestre conformado por los meses de setiembre, octubre y noviembre del 2026, el ingreso promedio mensual proveniente del trabajo de la actividad principal en Lima Metropolitana alcanzó los S/2,328.4 soles, lo que representó un incremento de 3.8% (S/85.9 soles) respecto al similar periodo del año anterior, infor",
+        "title": "Precios de papa y arroz, estrellas del Perú, al alza: riesgo por El Niño preocupa en estas zonas",
+        "summary": "El fenómeno de El Niño (FEN) mantiene en vilo al agro peruano: según la última data del Instituto Nacional de Estadística e Informática (INEI), el sector cayó 1.53% a octubre de este año. Aunque la lista de productos afectados se engrosa con el pasar de los días, hay uno que ha causado preocupación en las últimas seman",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/inei-ingreso-promedio-mensual-en-lima-metropolitana-subio-a-s2328-entre-setiembre-y-noviembre-noticia/",
-        "image": "https://gestion.pe/resizer/v2/3BL2SP3IUBFMNMTUDAKNUFDYF4.jpg?auth=73076163366fb45a5e568c60c80acf1bf1966180619c83ada391542188a10221&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-16T03:48:00.000Z"
+        "url": "https://gestion.pe/economia/precios-de-papa-y-arroz-los-cultivos-estrella-del-peru-para-consumo-interno-al-alza-riesgo-por-el-nino-preocupa-en-estas-zonas-noticia/",
+        "image": "https://gestion.pe/resizer/v2/KUDEZHRDPJH3VHB32J7PYP6TMY.jpg?auth=67f596d7656dcf0356de3db1171f9b8e2188c5b47164157b484ce7cfba6013ea&smart=true&width=937&height=625",
+        "publishedAt": "2026-12-16T16:30:22.000Z"
       },
       {
-        "title": "Grupo Santa María alista el terreno para 2027: la inversión en Lima y un giro a oficinas",
-        "summary": "Grupo Santa María, inmobiliaria conocida hasta el año pasado como Grupo Octagon, cumplió 15 años en el mercado peruano con cambios en su estrategia de crecimiento. A sus proyectos de vivienda en Lima Moderna, Lima Top y Lima Sur, sumó una línea de construcción para otras inmobiliarias. Para 2027, alista nuevas compras ",
+        "title": "De drones a satélites: ¿qué negocios buscan EE.UU. y Finlandia en defensa y tecnología en Perú?",
+        "summary": "Lockheed Martin busca ampliar su presencia en Perú con proyectos de drones, manufactura local y transferencia tecnológica, mientras que la finlandesa Iceye apunta a participar en la licitación del PerúSAT-2 con una propuesta de dos o tres satélites. Ambas compañías identifican nuevas oportunidades de negocio en los sec",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/grupo-santa-maria-busca-suelo-en-lima-moderna-con-un-pie-en-oficinas-en-que-distritos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/5WIHPPBNZNBX3OPRMX6GTI6GSI.jpg?auth=c71e88a34f814abd08caae80e4355b1b8af81b86366d84abffd2f37f8d8e6437&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-16T03:45:45.000Z"
+        "url": "https://gestion.pe/economia/empresas/de-drones-a-satelites-los-negocios-que-lockheed-martin-e-iceye-buscan-desarrollar-en-peru-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4IUYSGCYOBC5XHYR7RDMXMVNR4.jpg?auth=8a6d43454b681239cffc0a07ab160e907dbcdd8fb58121a38cf8b73b98f29a64&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-16T16:16:35.000Z"
       },
       {
-        "title": "Midea alista fusión con Teka en Perú: la estrategia del gigante chino para crecer en 2027",
-        "summary": "Midea cerraría 2026 con ventas por encima de US$ 24 millones en el Perú, con un crecimiento de 15% impulsado por el calor y la demanda de aire acondicionado. Para 2027 prevé facturar 32% más: integrará su operación con Teka, lanzará nuevas categorías y llevará el aire acondicionado al retail.",
+        "title": "Tipo de cambio HOY: ¿en cuánto está el dólar en el mercado peruano?",
+        "summary": "Tipo de cambio HOY: ¿en cuánto está el dólar en el mercado peruano? Sepa el valor actualizado de la moneda estadounidense.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/marca-china-midea-superaria-us-24-millones-en-peru-y-alista-su-fusion-con-teka-lo-que-viene-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/LN5XIBQP2NFALOQMVGAEKTPMC4.png?auth=e6bf2ad4ecbec6fb08157628d094f84dad9877ac01337b4b3a1f5c6a9990abf0&smart=true&width=1111&height=720",
-        "publishedAt": "2026-12-16T03:45:01.000Z"
+        "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-hoy-en-cuanto-esta-el-precio-del-dolar-este-miercoles-16-de-diciembre-en-el-mercado-peruano-noticia/",
+        "image": "https://gestion.pe/resizer/v2/YIYI2VXAXFGU3P7GNAALAQTFLI.jpg?auth=93d4ef27c7a81fd391dc12a4750eeade544599f83e4ff45d95144b764b6ed213&smart=true&width=1200&height=627",
+        "publishedAt": "2026-12-16T16:06:01.000Z"
       },
       {
-        "title": "Grupo Centenario ‘estrena suelo’: la plaza a la que llegará por primera vez con sus lotes",
-        "summary": "Centenario Desarrollo Urbano, del Grupo Centenario, entrará a la selva con un proyecto de lotes en Tarapoto y volverá a la sierra con Huancayo en el 2027. Con S/ 200 millones en obras y 23 proyectos, apunta a vender más de 4,100 lotes. ¿Cuál es su plan para crecer en provincias?",
+        "title": "OxI Exprés para enfrentar a El Niño empieza a despegar: 96 convenios ya fueron suscritos",
+        "summary": "Tras meses desde su oficialización, el mecanismo de Obras por Impuestos (OxI) Exprés, diseñado por el Gobierno de Keiko Fujimori para enfrentar al fenómeno El Niño (FEN), ya empezó a agarrar ritmo.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/grupo-centenario-lleva-sus-lotes-a-tarapoto-sullana-y-huancayo-su-plan-de-expansion-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/FO5EANWNOVCU5O7QK3TE7QA3IM.jpg?auth=563c615efaa3cea506f44356614b4aa008a4e023b588e0ed12da397c51d8f8d9&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-16T03:44:11.000Z"
+        "url": "https://gestion.pe/economia/oxi-expres-para-enfrentar-a-el-nino-empieza-a-despegar-96-convenios-ya-fueron-suscritos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/FITMVBNSE5HJFLHS6HXER2TFEY.png?auth=d090564b1d303413d328ff0fcd271872711c4a0caa84a2435f74567f37afdf3a&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-16T16:00:50.000Z"
       }
     ],
     "sociedad": [
@@ -180,36 +180,36 @@
         "publishedAt": "2026-10-30T07:00:00.000Z"
       },
       {
+        "title": "Fujimori elogia en El Salvador la receta de seguridad de Bukele: “Es un faro de esperanza para Latinoamérica” - EL PAÍS",
+        "summary": "Fujimori elogia en El Salvador la receta de seguridad de Bukele: “Es un faro de esperanza para Latinoamérica” &nbsp;&nbsp; EL PAÍS",
+        "source": "EL PAÍS",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjRKZUZhYVpVX21qdEMtMGVCNkYxVmUxcUphdGt2X1R0czFlckZfYkc2TEdXRnAyVkh2YWYzYThoZnZzN2tZOTZpN01ua29IbWdKU1I0VVNEZlNCVVpaQVN3S21NVXVEUWozZU9xUDdEUUdHNThoa09UVGpZOHhVZ3ptVHo4cnJHRm1sRW5rTWltMGRvd1ZfSHRCRnFueGNiREx4OXRpbGdyamI2TXh0U1ByX182b2MxT19ETFR6U1JSN1NIN2ViZEx3N09FcmJlS01TZUVTN0x2eGtwT09XRjNmY9IB9wFBVV95cUxQQkoyZ1Y0LWFwcGVqR0dXZDk1V2MxU0NCSDBBMEhOcGZLeW9UM21ITXpCTGlNTVpGTzhFSmk4MzFXcWNnUjRHUElLWTc3TkxtaUQ5QTJPMFRObEprWWxrZHYyRVZoMHN2elo0Qk14THJPRTZWdEZUM1BUZlFPMDU5RU1VYUd4bzNHREdMdUx2anp3VndWX2FxSHVuMFUyVnczbDNNc3lHNzF6cVZIQnQwNGpiN0RvRzR2SWxIMjBENERjTzhMMFVBQWdRM0sxZXNxQjNnbGYwT3ptdjlXclhzLU1vdEo0ZDNTTjNLSDB2S0ozcDNXd2xz?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-29T07:00:00.000Z"
+      },
+      {
+        "title": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses - Infobae",
+        "summary": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLWhRdTBnU2N0N1hmY0E0NTgtcGRvenBtQXB3M1ZzVk5Zb3B6a055cFVWX0daNTVRN0ZZRmdrb05Wb3paV2N5U21JeEdHMjNmaXBrLVpPc0l0Y2R4UEt3bmJFNTFndExFVWRYR3dLS210ZG5mWS1TbE42dXVWazhoU0xjMXBMMHBxMEU2ZzVyY01wMUQwUjJabjc4bHlyWjdmeWMxZ0dPZEFtWlRVNGJVWTVnOEhEdEdQdVZOcWhzbEU5U2s4TVNLOWNScTM4bUtUeW5zZjFHUXZha05NRTNFa1VWdEdKaWktYWtheXdnclBVUdIBjAJBVV95cUxPTk1uWHpyU0U1S1c2Ykk4VW52Y1F0UVI0RHhZeDI3a1pXM1VQbGtnUU5nd0NOREE5TXpHenN0VlNQTFdUV1JmVGNuQVlQRGt6MlJpV3dPcFphSjhoZ2VuT05yM3AxUkZwYUFBZVFPY1lnUHFEWERvbHl3aFhMWW9vdV96cFlxYzNDdTkta18ybFEwdmhhOWN4bUZicnZuNE9wMXN1ZUNtNjRGVmRpTWF1MEVZNGhFeGdqa1ptbHJkblBXbWNmOFB4VWVWMUdEZTVSU2dRSDRDVVFLR2RBS1l0NUZ0ZkR1enVsdlktWFR0MUFpc1dIcWRRWUQyTEJaNHgyMjB0NTRldzRvUkxp?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-25T07:00:00.000Z"
+      },
+      {
+        "title": "El Minsa aprueba lineamientos para el uso seguro y ético de inteligencia artificial en sus sistemas - Infobae",
+        "summary": "El Minsa aprueba lineamientos para el uso seguro y ético de inteligencia artificial en sus sistemas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQenpfM2l5cGdQQWEtdV9OZnhzZk1BemQ2Ym1zYThvRkYzcENRak9tLS1NTFU5TXdHa2x0OTlBcHR5ZlE3QWl6cG15d0dLdzQtS2E3YzhQVDNrM1VTM0lQSVdDQnZJOU9RQ2ZuNFJXTGtvSGtfcnNZcERtWEl4Z2oxc2dmc2ExX2dlb3ZVNkt1enBIMlZzcGRPNlJPSENoUVVWdDFZdG85Q01wdFZ2Q2poa19BR19KS2pqRDhINWMwdEx0WjdWTHhNYWluWTdBTEZONzhqeWdlUdIB8gFBVV95cUxNMzAyY1RSUmpVNjBqaHBnVHFzejZELTFQYXhfMW8tLUd6dEtFODY1ZUZpWE1nd1ZfeXE2NFNzWkROcy13dWJ6cXFFT0tYeVhjaVRqYlRRbk00ZUhxTVN6Z1BOcW1TMWVXWERwNVVTSThiUEpPbDdGY1VQeVd4X2FUNlBuX2JwQldoT3kyVmEwc080YnhpRUtMN0xNR3RsWjRCaFhoYjNvb29mMzZBT1hhUTFtSk5VSEtkVkNBUWVXUTNEMjBQS05aRkwtVE1iLUsxUzg0Y2JwUmJyLTgzOFlxN1hWa21OLTdKZk5wbDQtbVNtQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-06T07:00:00.000Z"
+      },
+      {
         "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
         "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
         "image": "",
         "publishedAt": "2026-10-02T07:00:00.000Z"
-      },
-      {
-        "title": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? - Infobae",
-        "summary": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-21T07:00:00.000Z"
-      },
-      {
-        "title": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP - PuntoEdu PUCP",
-        "summary": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP &nbsp;&nbsp; PuntoEdu PUCP",
-        "source": "PuntoEdu PUCP",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXdMd3dYSHNqOVFWMzd5SURHRlVaUHVFQTFYaC1TWEItOG4wRll1Nm94eF9sbEpPcGtkTmJESnowMFB2SzNBZEpXX29LSEFPbHh6ZkdUM25oYWFRdDN3dkt1VUJhOGh4ejZqZHkwdFBTdHJyUmRuUDMtUjNKSVpTSThIRlo5QWluWEJtVi02Qi1IYXBxd1E2VUpLUnJTcjQ2MElRZV9KbkU4dDZqZFhyYS1RNWw4SVVtYW5DWlVkYUJGYjJHOGc?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-11T07:00:00.000Z"
-      },
-      {
-        "title": "Elecciones en Piura: Pedro Alama plantea destrabar obras, reforzar la salud y mejorar la seguridad - Norte Sostenible",
-        "summary": "Elecciones en Piura: Pedro Alama plantea destrabar obras, reforzar la salud y mejorar la seguridad &nbsp;&nbsp; Norte Sostenible",
-        "source": "Norte Sostenible",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kMkgyOFQ3UzgzQUo2RmJmVnl3TGpOTE45eFFOWVYySkF1NFJKcXptcWtEdXRMdlBPUkNpMFdzT29TUDlpTTdfWFk2Q2lweEowLWFPVE9oS0xuLXZmRjRVT3IyM2RaQ19qOWh6VTRTX3dTNURIOHQwY1Bpb1dmUQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -280,6 +280,14 @@
     ],
     "ideas": [
       {
+        "title": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP - Perú 21",
+        "summary": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP &nbsp;&nbsp; Perú 21",
+        "source": "Perú 21",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXlZM0xVWVdHaW0xNjIyVFlYQWlsYm9OZHlPSDh5OFhteldfVFhleEhCblplOWVrSU9pcWgxSndPZ1Q5WGpObmJNbjFpeDU2ZjM2Sk9Bcjd4SVJsckVKN05KZm1FdjMtNmUzdjRGSk1fTkJfWE1vUEI3M2lRU3hBLWE3cjExa1YweDBKQmk4S043Rldv?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-16T13:21:37.000Z"
+      },
+      {
         "title": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) - Agraria.pe",
         "summary": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) &nbsp;&nbsp; Agraria.pe",
         "source": "Agraria.pe",
@@ -334,17 +342,33 @@
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
         "image": "",
         "publishedAt": "2026-10-05T07:00:00.000Z"
-      },
-      {
-        "title": "Estudiantes de los COAR son capacitados en ciencia y tecnología en Japón - www.elperuano.com.pe",
-        "summary": "Estudiantes de los COAR son capacitados en ciencia y tecnología en Japón &nbsp;&nbsp; www.elperuano.com.pe",
-        "source": "www.elperuano.com.pe",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEVqUHRfb3AwZEw3anpRbkphVFpXWXJLYVBxenpkdE4wRUhLTURmZnJwSG5vTk5sRzhFRDhzbHBWaU1kZW0zQVJ0YjB3SlRLSE9HeGMyRlB4U3k3Nm0xYXE5SkFfVTF2a3ZXVXVMVzh4QVprUzBETmd6WjlQVTgyaUFQZVMtUF9XSW1hNWZmQzlIZnI2VGZHdnBCWFRiOU5IMDNnb0dZbkktYjFYdU9uWEZjV0ZPOUNWelBxbw?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-20T14:26:23.000Z"
       }
     ],
     "ia": [
+      {
+        "title": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas - Infobae",
+        "summary": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVXpUXzdLNzZSZEtyU3hhdUIwWEw2SnhzdmVVQmhkNXJEYUx3TWRmRE9RMUtlT3lmc3RYbUxEUTVqNzJoakEzOGZEQV9neFFWVzZfNE5TcHlrTlRGdGpxM29GR1c5RHA3azNueTdza3ZxbUhMbkNXZmtHbTZrQ3ZDVmgzNTF3WFI5VnJ5dXZoWGJwZnd5YzZ2ZUlocjJpN25iU3NXMGpQTTZPcUhqa0M2MlBQQVNxaGJHa0JMYkhrY3BKSXRQSjFtUmRvSDdsOFd6X2NCZUtDUVhIb3dN0gH3AUFVX3lxTE9YWDU5TjRlX05jQTY1OVdVTjZvNmpsOFVXTXhPejM0aHlyc3RlR05DM3J1UWwtSmxkdkhtRjBXZWVaaWJ5b1JqN2hWLTJZT2JZaS01Y1RLQ3F0LWhlVHMzaXBTNklOYVBXMTVDRHFjLU0xYzd6aURtMV9ERjhrRFRHcWd5dnpTNzVIWWNKd01tMUR5SVZoSWdNazFhVE80NVc3ZFlTN0t4Wmpud281c0gyR0psemR6dE9sS0lxcjJ3VWZKNmNibW5BY0ROM2c4S3RKenc2dUM1OEJ6U0czS0RiZTBETlNmOF82Vm5aZ0pjS29tYW9sX2c?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-16T16:35:00.000Z"
+      },
+      {
+        "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
+        "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-16T16:07:45.000Z"
+      },
+      {
+        "title": "Sectores con potencial para uso de IA - El Peruano",
+        "summary": "Sectores con potencial para uso de IA &nbsp;&nbsp; El Peruano",
+        "source": "El Peruano",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SdWZ5V2l1RVVSYk1DN3V5R2x5TFZlQmtxdWdCNkUyVU1fTGhUODJIQ1BrUGtsaDJmZVNwS1QwQzFFNVc2U1hHZmJTZnhMV0RoeEpObnB0LWJpMWVmcjJyeU1GX0lVbmdiY003TTY2bTVPT3ZrMV9WeFd3aS1Kdw?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-16T10:00:00.000Z"
+      },
       {
         "title": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos - AgroLatam",
         "summary": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos &nbsp;&nbsp; AgroLatam",
@@ -370,44 +394,20 @@
         "publishedAt": "2026-12-15T16:00:03.000Z"
       },
       {
-        "title": "IA contra el crimen y fenómeno El Niño: financian proyectos por más de 2 millones de soles - Agencia Andina",
-        "summary": "IA contra el crimen y fenómeno El Niño: financian proyectos por más de 2 millones de soles &nbsp;&nbsp; Agencia Andina",
-        "source": "Agencia Andina",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHlJNHhWbXMyVHJocUpDSDFZM2dCU3JKWTRWdVQ4empVVE4wOUw5em5HcmpDZnBQeElrSzcxYVF2ZW5TdU93R2gzVGMzQmFSa2tISHJtNjlrU19ZdDdrNXJmYzVVcXh5b2lhckFXMG5RZkxnVFNNTzhReWM2XzZpNU15Rmd3OVo5TUtfTjl6dWVNaHJYWUpXSWtJVEJTRFZ0RzAyY1RwdzVVQlhnWmVhSmZPMm1oa3loLVZ6aQ?oc=5",
+        "title": "Ray-Ban Meta lanza en Perú sus primeros lentes con IA solo audio y la Gen 3 Aviator - Serperuano",
+        "summary": "Ray-Ban Meta lanza en Perú sus primeros lentes con IA solo audio y la Gen 3 Aviator &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNE1KdU5IbVdrX0NYcUtpUUtxV1djWFN5Y3NGeXR1TFZycHluRlMwMm4wUkNqUGZJOGdYTjFSdGFNZkwzNmdOdHhfdS1IazdJUTRuOVVEOWRuZFpQeDNiMkxlM3FlM1lsT1BEWGljNWF0ZmZ1S2tZUzhhd3ZoaDJucjNzaTU4VnNfV2ZVMkVMbXI2MHA0S3p5QjhsQVFyeVluTTN3WG1DSnFPT1JJaW1SRFFDdVAyQQ?oc=5",
         "image": "",
-        "publishedAt": "2026-12-10T22:20:00.000Z"
+        "publishedAt": "2026-12-15T00:12:46.000Z"
       },
       {
-        "title": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas - La República",
-        "summary": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOa05wZ3ZnNlRtZlhBUEp3M3RrNU12SnVRNDBjYzhPNGM3Q2xqWE1yeFpDb2VPc05yY3h0ME5SSU1yNkJnakpQSG84MHZaaWdkSjNaZkoxUzVFY3ZDWk15MFBlTXh2d1RrREloUU9NdThMRldxOTJ3RmFXcVQtb2hvbXNwM0p6M2RJMEFkSzd4ZjFtNmNfQ1lzRzk1aFR5d3pyVy02TEQ5UWdMVDhXNTBwcVRaOURwUE5yTjg2OGkwdHZJdmxMQl83MXE0Y2JDRm1qME9uV2pQOVN5UHo2QWZNY1VlTGpjOXF0MWd1NXlKV041T0pkSGtpV0tNUmVZa2JzS2U2QnY5TTZybVBuRFNXZV93VC1Pbm4xdEtRN3NLOGp3WkFV?oc=5",
+        "title": "LG obtiene la certificación UL 3115 para la inteligencia artificial de sus robots - Serperuano",
+        "summary": "LG obtiene la certificación UL 3115 para la inteligencia artificial de sus robots &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzRiT0pBTDAwbjR0bnJtZjNxcmM2M2k0bGhTYUlQQ3VZYmh4WGtpOHQ4bVFzSVV0SlpjY3Z3TVFEQk1mNk9jRXN4dnk0N2lnMEQ1Vms2ZVRPYlRWbU1UTFZyMV9uUlVfYlFvYmZuZ2IwanhnUzZSYzh1NWVDRWZwaFV4cjN5UV8tWDN0cjgzU1FPeVJQdXoxSzNhRHdtYVlkeS1JWVpIdW9ZeFlwUkVaR285RQ?oc=5",
         "image": "",
-        "publishedAt": "2026-12-10T19:28:50.000Z"
-      },
-      {
-        "title": "Inteligencia artificial para resistir | Marcelo Cornejo - Perú 21",
-        "summary": "Inteligencia artificial para resistir | Marcelo Cornejo &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRMYzFIbk9JQmI5Vmktc2dDS29MVnJTZkJFdEZsLWNuaXplNUNDU3JsZ3VoUmNmNGlCbkUwOUFwMERHdzlibWIxWmExSjNfdjJ0U0dfS1piXzBWTmZ3TDQ1ZkxlOTJtQld0QmNmZ2NkbVA2bHN2TURlWFhjU2s2cldSTTJOSEHSAYwBQVVfeXFMUEpGRjBXUHBjaWE4aTdTelNMWVFibnU2Tk4yeHBxT09QWDVJSlYzejJ1WDEzMVJuNWJGQjVubWd5Z0VWQ1hvOTV3ZEFiQ0JiV2RTcXJROXg4S3VocU9MWjlkTGJwcUl2VlNiN3RPYjZKU0stanRPV1BKMm1YUURfQkpMVGN5LU43RFBGNlM?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-09T23:01:36.000Z"
-      },
-      {
-        "title": "IA peruana busca anticipar dengue con cuatro semanas - La República",
-        "summary": "IA peruana busca anticipar dengue con cuatro semanas &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRE9oekc4M0R5OEdiUnR0OUx3WDkyMmI1RENWNEMzV2tPd0p5Wk16Z1VXS3BPUzR3bzFJUGttTTNvNEJpeWpRV25sX3BjSkV5Rm9tUEZvUzA2VGFnZXBLNk1qWUdiaFkwZ1FnaHhldnlEd3dVdENNS2lOa0YxZF95Z2Z0OXAxeEplblJ0aEVpalVFMnBseHBEdC1Jd0VuRDc5emV1RC1WZUN3ZXluYm5TTjVWNDh5cHBuX1BWelcwRHV6RzJXTWNPWkZmSDZKSkdvQTh0SjBVMmhBY2NieHRQM2NyUVlidVRreTVtU3hWX1NKSzJDd3dlek03QQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-02T20:02:37.000Z"
-      },
-      {
-        "title": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago? - Perú Retail",
-        "summary": "Perú solo supera a Venezuela en adopción de IA en Latinoamérica: ¿qué explica este rezago? &nbsp;&nbsp; Perú Retail",
-        "source": "Perú Retail",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHh1bGhsR3pOaTJzRl9VNk9SRDVINXZkbWpNWDVCaXJTZUVrNXBzLXFmSjJHVDd4bU95VWtLVzZwa1ZFcmplNmdWX3A5T2Q1MEpVcTU4NFd4V3pBcWtjZE15YXRzSUUxWmlMeGJ4QUNrRFpRMFZXdW5xNGlLWDFKcU9vRVRCNUhrRFFuQU4ycDdvVlpQVzFodEdqXzVzQ29yUm42YkRIbXdRbFFDZ3V3UHlRMnRVdm1ubklaN0lzWQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-02T08:00:00.000Z"
+        "publishedAt": "2026-12-15T00:00:02.000Z"
       }
     ],
     "tendencias": [
@@ -444,10 +444,26 @@
         "publishedAt": "2026-09-29T07:00:00.000Z"
       },
       {
+        "title": "Alerta por peligroso ‘reto de las 48 horas’: adolescentes desaparecen, no contestan y ocultan su paradero a su familia por varios días - Infobae",
+        "summary": "Alerta por peligroso ‘reto de las 48 horas’: adolescentes desaparecen, no contestan y ocultan su paradero a su familia por varios días &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmIyVnNyeG5xYkNaT0VuYXNnbUZOMzkzYUQ2dkt1OHZZVFk3N2xzMWxBT0E0aHVxalZIVnMtSVpzRHZ0RXhSZjdlcmVzQnQxZUxLcmxsTTVISmlMOEhSRWhwTi02SURsdXFId2xodzNseEFySnQwSWNqRzFnVjhMdkNDOWRjVkVXLUtEa1FsMVUxNTVKbDJPcEdoczd4RDlpdWxMR09VanY3MVlMelI5Z3pESUZxenBIenJvQVVBak1yVGpOc3A4M2w2X2ZxdmZlZjZlWUp1ZlVBNFBEN3V3a1ZwZG9pd2dLdVFSczJhbXJxSVZUQXlUMXV0eGRkbzZu0gGbAkFVX3lxTE9iTmJfNHFUdGtSYWViZ3liOEQyQUNGXzJ0N3JYR0RvSnJ0NlNxVHdiMks1Z2lqOVJlR3gyOHBlZWltb0dvelRoUlcxcjYzZC1pWVNiNlRKRFhNbUo5NW1ZalVRbWF4YzdCY3hHbWJra2k3NFF1TXBhNHFiTHpaTmtnOXV0S05ROUdYTGpyWXJtazd1NWVXZ2FkREFiUkxxYWk1ZmhzUXFYNU5CcmRQNzJTNG1tVFZWTHlsa1dCcFZzVFJBczNwQzhHY2VkNVVQYWl0S083R1ItRG1fWUV4akRQZmxtUmhRY1lwRFVnTEh0MFZ2dzFpaERWOVQzcXhnc1ZSUHJmT2JUS2o1ZU1XQXZZNjJIMTFsOEpxdVU?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-27T07:00:00.000Z"
+      },
+      {
         "title": "Augusto Thorndike se burla de las críticas en su contra tras estallar en vivo contra camarógrafo: “Así que soy tendencia, jojolete” - Infobae",
         "summary": "Augusto Thorndike se burla de las críticas en su contra tras estallar en vivo contra camarógrafo: “Así que soy tendencia, jojolete” &nbsp;&nbsp; Infobae",
         "source": "Infobae",
         "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZkl0eXcxNEwyUDZrN1hILXpPcXg5NGtQOEw0OEl1bUVRdGY2Y1ZSQjNIbzY0Unk5czQ0MHRoUk9qRHhKQkJsVjVKMGVWLWx3b0wxYTMwM1ZNQ1NGSDA4dWcxTndOOTRuRW9qcU5WbndpaGpiellyQXlDNndLWU4yUkt0Y1NzX1dyNFYtM2xKRTBoTHQ2WHZzWDFBaXRwZzVKdEtIWW9sTVBTLVRWUEpJWGx1c0hUYWtyOWkxdFNkLXA2Tngya0RsUTNWV3I2Nm40LWpRTmF3TTdUX2pHNUg5NDBuUmlxOFVsNFhtUklFSXlLUFJpblMyY1drZ2bSAZcCQVVfeXFMT1o5dDZIVkxkRW9fa05iczBSeUxGUG9OaFlGaVp4ZmNNbkFpUWotS0ZScVdJNkpieG55VllmcUlscFExVHhYVHdfSjlHZm50SGJuNUp1NmFoOHRkeDR6dDdfOTVISXlodGt1MUcyaXRzNUNhc3o2cU1RVjc3amExb2kwZWl1Z3piMW1UYVNORzNZMFVwRmZneThyYW9WNktDX29SR0hGZUYzMm9JeDNWX0dGYjZCVlBKTWNBdnptSGFtZTI4Y0cxeWU4UGI4RGc3WVl5UXFKaXdyeVk3OWpZX0ZGOXZheU40NGg1b09LUksxRW1INjdLb3VtUmNZbUh2RFdQRU5mV2lCNEtEbzZJSGQ1emc1Z21v?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-24T07:00:00.000Z"
+      },
+      {
+        "title": "Memes de Chile se vuelven virales: ¿por qué todos bromean con lo “estrecho” que es el país? - DSN Noticias",
+        "summary": "Memes de Chile se vuelven virales: ¿por qué todos bromean con lo “estrecho” que es el país? &nbsp;&nbsp; DSN Noticias",
+        "source": "DSN Noticias",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1FuelJNbjJSNFk2U0F1WGljRTJDNFNmTEtXWlpvNm53U2dROFYxVUt0QS16ZFhBX0tSWkl3enhLVF8xeWx2cmxaMWpiY3VZOW1IRDlSZmYyQVZfUjFUX1k2bkJMa012cnhadXgteHpRekhrcHowUGxEc3dILUJxX3dVbUtjb1RidjN2UnFLVkVKX1JwZkxzTDdLcS12ZlZRdl9oQw?oc=5",
         "image": "",
         "publishedAt": "2026-09-24T07:00:00.000Z"
       },
@@ -458,22 +474,6 @@
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
         "image": "",
         "publishedAt": "2026-09-12T07:00:00.000Z"
-      },
-      {
-        "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
-        "summary": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
-      },
-      {
-        "title": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes - RPP Noticias",
-        "summary": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
     "farandula": [
