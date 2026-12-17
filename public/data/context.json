@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T18:23:15.066Z",
+  "generatedAt": "2026-12-17T22:46:52.759Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,20 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Keiko Fujimori y su homólogo de la República de Corea concretan acuerdos de cooperación y brindan pronunciamiento",
-        "summary": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su visita oficial al Perú.",
+        "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
+        "summary": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/HCHRO5K4P5B6PMG5BW3YGXW6VQ.jpeg?auth=d8e1eedb8284c1d502002bf68d4645ff73323e5f131322e2684b32f729821467&smart=true&width=1280&height=853",
-        "publishedAt": "2026-12-17T18:21:04.000Z"
+        "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/DMSJLIAFEJBGZFM2ARL2HYGZ4U.jpg?auth=a4202bcf94b93833d335901a7fe2c63368ef16492f50a333bebdde3a198768b8&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-17T21:33:50.000Z"
+      },
+      {
+        "title": "Heber López: Informe final de Comisión de Ética recomienda suspender 120 días a diputado",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/YHW7MKSEWFEULO33YZSIREFEMQ.jpg?auth=b77f636abd4c5b9423acabe37b29e67100576326ab93b66d53e3b45befff3f03&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-17T21:32:53.000Z"
       },
       {
         "title": "Ministro Marco Vinelli: “Siempre va a existir riesgo [de racionar agua], depende de la magnitud del evento”",
@@ -37,23 +45,7 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/entrevista-marco-vinelli-ministro-de-desarrollo-agrario-y-riego-siempre-va-a-existir-riesgo-de-racionar-agua-depende-de-la-magnitud-del-evento-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/2TYUJVKOXJDY5MQAS3B725EDTY.jpg?auth=20b4b79a240d3f7ab15eaf6f897483816d6b547421e4e2f9a6195c084593b477&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-17T17:18:17.000Z"
-      },
-      {
-        "title": "Martín Vizcarra: PJ anuncia esta tarde si confirma o no su condena a 14 años de cárcel por corrupción",
-        "summary": "La Tercera Sala Penal de Apelaciones Nacional anunció que su decisión, sobre el futuro legal del vacado exmandatario por el Caso Lomas de Ilo y Hospital de Moquegua, lo anunciará el jueves 17 de diciembre.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/5E2DXFYEXFDXNMHX6Q3ZRMSQXY.jpg?auth=39aab2bcc9b7de58f5a28c72f6ec4eac021c991435a6f26bc293e0498279b6cf&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-17T17:05:05.000Z"
-      },
-      {
-        "title": "Heber López: Informe final de Comisión de Ética recomendará suspender 120 días a diputado",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/YHW7MKSEWFEULO33YZSIREFEMQ.jpg?auth=b77f636abd4c5b9423acabe37b29e67100576326ab93b66d53e3b45befff3f03&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T16:45:08.000Z"
+        "publishedAt": "2026-12-17T21:32:35.000Z"
       },
       {
         "title": "Heber López acepta pena suspendida de cinco meses por manejar ebrio, según acuerdo de terminación anticipada",
@@ -61,15 +53,7 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/heber-lopez-acepta-pena-suspendida-de-cinco-meses-por-manejar-ebrio-segun-acuerdo-de-terminacion-anticipada-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/CXWB74GMXVG55M26AR7TOX3ZIY.jpg?auth=855ea3a5b920419de63f73ee91ad8520d9d57812c572dcd4a8475f5620629fe5&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T16:44:42.000Z"
-      },
-      {
-        "title": "Pedro Castillo: Fiscalía sostiene que copamiento policial buscaba proteger y sustraer del país a miembros de red criminal",
-        "summary": "El Ministerio Público sostiene que en el Caso Ascensos de Generales de la Policía y las Fuerzas Armadas, durante el gobierno de Pedro Castillo, lo investigados habrían cometido actividades ilícitas.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/pedro-castillo-fiscalia-sostiene-que-copamiento-policial-buscaba-proteger-y-sustraer-del-pais-a-miembros-de-organizacion-criminal-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/GPDPNF53N5BCXE46MKTTTROQLA.png?auth=1c3552b827d75a9535c4b75e9544d9899ec6263e6f769721d4e7fbe80a246f2f&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T16:44:21.000Z"
+        "publishedAt": "2026-12-17T21:32:25.000Z"
       },
       {
         "title": "Roberto Sánchez en el banquillo: PJ inicia este viernes juicio en su contra por presunta falsa declaración de aportes",
@@ -77,73 +61,89 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/roberto-sanchez-en-el-banquillo-pj-inicia-juicio-en-su-contra-por-presunta-falsa-declaracion-de-aportes-los-detalles-del-caso-audiencia-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/JFTQH4MYPFAVBCQO7TDQLZ65OU.jpg?auth=0ad4c024f6388bd1950d09b267511c0929a8ddd7da97d38bfdedf50ee355fbfc&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T16:43:31.000Z"
+        "publishedAt": "2026-12-17T21:32:03.000Z"
+      },
+      {
+        "title": "Martín Vizcarra: PJ reprograma para este viernes anuncio sobre condena a 14 años de cárcel por corrupción",
+        "summary": "La Tercera Sala Penal de Apelaciones Nacional anunció que su decisión, sobre el futuro legal del vacado exmandatario por el Caso Lomas de Ilo y Hospital de Moquegua, lo anunciará el jueves 17 de diciembre.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/5E2DXFYEXFDXNMHX6Q3ZRMSQXY.jpg?auth=39aab2bcc9b7de58f5a28c72f6ec4eac021c991435a6f26bc293e0498279b6cf&smart=true&width=1920&height=1080",
+        "publishedAt": "2026-12-17T21:22:24.000Z"
+      },
+      {
+        "title": "Keiko Fujimori y su homólogo de la República de Corea concretan 12 acuerdos de cooperación y brindan pronunciamiento",
+        "summary": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su visita oficial al Perú.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/HCHRO5K4P5B6PMG5BW3YGXW6VQ.jpeg?auth=d8e1eedb8284c1d502002bf68d4645ff73323e5f131322e2684b32f729821467&smart=true&width=1280&height=853",
+        "publishedAt": "2026-12-17T20:47:25.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Perú y Corea del Sur buscan ampliar inversiones y cooperación en industria naval",
-        "summary": "La presidenta de Perú, Keiko Fujimori, y el mandatario de Corea del Sur, Lee Jae-myung, iniciaron este jueves una reunión en Lima con el objetivo de profundizar la Asociación Estratégica Integral entre ambos países e impulsar nuevas oportunidades de cooperación en industria naval, comercio, inversiones y tecnología.",
+        "title": "Más de 252,000 personas buscan empleo en Lima: ¿qué errores pueden dificultar su contratación?",
+        "summary": "Más de 25,700 personas buscaban activamente empleo en Lima Metropolitana entre septiembre y noviembre de 2026, pese a que la tasa de desempleo descendió a 3.9%, según datos del Instituto Nacional de Estadística e Informática (INEI) citados por Trust Consulting.",
         "source": "Gestión",
-        "url": "https://gestion.pe/peru/peru-y-corea-del-sur-buscan-ampliar-inversiones-y-cooperacion-en-industria-naval-noticia/",
-        "image": "https://gestion.pe/resizer/v2/HCHRO5K4P5B6PMG5BW3YGXW6VQ.jpeg?auth=d8e1eedb8284c1d502002bf68d4645ff73323e5f131322e2684b32f729821467&smart=true&width=1280&height=853",
-        "publishedAt": "2026-12-17T18:20:57.000Z"
+        "url": "https://gestion.pe/economia/management-empleo/mas-de-252000-personas-buscan-empleo-en-lima-que-errores-pueden-dificultar-su-contratacion-noticia/",
+        "image": "https://gestion.pe/resizer/v2/7CFEHCEXMRDELMYL5ZAK22SNUU.jpg?auth=71406cfa99ea8482e25d37239941d114c894ed44826c558dda9f3e105eb20b52&smart=true&width=2000&height=1335",
+        "publishedAt": "2026-12-17T22:26:10.000Z"
       },
       {
-        "title": "El Niño le restaría velocidad a la inversión privada, ¿pero cuándo retomará impulso?",
-        "summary": "A causa del FEN, se prevé una desaceleración de la inversión privada en el cuarto trimestre de 2026 y primeros meses de 2027 debido al impacto climático. ¿Qué se espera para 2028?",
+        "title": "Tipo de cambio hoy en Perú: ¿en cuánto cerró el dólar este jueves 17 de diciembre?",
+        "summary": "El precio del dólar en Perú registró una nueva variación al cierre de la jornada de este jueves 17 de diciembre. De acuerdo con los datos del Banco Central de Reserva del Perú (BCRP), la cotización de venta del tipo de cambio cerró en S/ 3.4700, por debajo de los S/ 3.4760 registrados el miércoles 16 de diciembre.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-en-peru-le-restaria-velocidad-a-la-inversion-privada-pero-cuando-retomara-impulso-noticia/",
-        "image": "https://gestion.pe/resizer/v2/WDVQN23EA5GMTGBYB74IGTQKBM.png?auth=0b42f3807f09725fc717dd57cbbd4970a2cbe74504b8b4efb05b2f916bfcc8cc&smart=true&width=1080&height=715",
-        "publishedAt": "2026-12-17T17:25:51.000Z"
+        "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-hoy-en-peru-en-cuanto-cerro-el-dolar-este-jueves-17-de-diciembre-noticia/",
+        "image": "https://gestion.pe/resizer/v2/XZB24LCHDRFRTAHUA4PWALJSWA.png?auth=273fa6d507a42b2165c48098d541cf7a1da537c1a4bc5dfb2044d0d424e9b565&smart=true&width=1300&height=800",
+        "publishedAt": "2026-12-17T22:23:48.000Z"
       },
       {
-        "title": "Mercados e indicadores – Hoy jueves 17 de diciembre",
-        "summary": "Para tomar las decisiones más acertadas de inversión, manténgase diariamente bien informado sobre el desempeño de las acciones de la plaza bursátil, de la variación de las principales variables del mercado financiero, así como de la evolución de los precios de los commodities. La cotización en el mercado de Londres el ",
+        "title": "Proyecto 7 regiones: primeras conexiones del gas natural saldrán entre 18 a 24 meses",
+        "summary": "¿Cuánto más subirá las tarifas del combustible en Lima y Callao para que en esas regiones del interior paguen menos? Esto estima Calidda, que ejecutará el proyecto.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/mercados/mercados-e-indicadores-jueves-17-de-diciembre-2026-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CKBJCXWQXVCTXHZN5ZAGTM66RE.jpg?auth=c935a9816683dbd514d89311dedaf60293df727aefbd90da56a9830e4813f2eb&smart=true&width=1280&height=720",
-        "publishedAt": "2026-12-17T17:02:43.000Z"
+        "url": "https://gestion.pe/economia/proyecto-7-regiones-primeras-conexiones-del-gas-natural-saldran-entre-18-a-24-meses-noticia/",
+        "image": "https://gestion.pe/resizer/v2/WUKWGVYAHZDKZP4HWSDBIYQJEQ.jpg?auth=5176a421492cdc948ae87b9ab4bf21dce62adca0e776fde202eb0dd4f2fd50a0&smart=true&width=1200&height=795",
+        "publishedAt": "2026-12-17T22:08:00.000Z"
       },
       {
-        "title": "Comercio automotor crece 24.3% en Perú y supera al comercio minorista y mayorista",
-        "summary": "El comercio automotor en Perú creció 24.34% entre enero y octubre de 2026. Conoce qué impulsó su avance y las perspectivas para 2027.",
+        "title": "Solo 5 de cada 100 convocatorias laborales aceptan a profesionales sin experiencia",
+        "summary": "Solo 5 de 100 convocatorias laborales aceptan a profesionales sin experiencia, según CAPPES. Además, el 40.2% pide 3 años o más de experiencia profesional.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/comercio-automotor-crece-243-en-los-primeros-diez-meses-de-2026-noticia/",
-        "image": "https://gestion.pe/resizer/v2/3SMQQFMOJFHHLKZOJHB2ID3QDE.jpg?auth=e8c75e92b42e638b9a4eea24edd17961b19b0726fea255f31bef538bcec1a544&smart=true&width=1800&height=1200",
-        "publishedAt": "2026-12-17T16:42:31.000Z"
+        "url": "https://gestion.pe/economia/management-empleo/solo-5-de-100-convocatorias-laborales-aceptan-a-profesionales-sin-experiencia-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4QDATW7VG5AEXK6DN4DYWX4ID4.jpg?auth=8a63216d31a185400c86ec2e5b320954944bb1c4e66e359c00679e9ded7cb0e5&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-17T22:03:27.000Z"
       },
       {
-        "title": "Parque Arauco alista multifamily en MegaPlaza: el plan para su negocio de alquiler en Perú",
-        "summary": "Parque Arauco alista su segundo multifamily en el Perú: 504 departamentos junto a MegaPlaza Independencia, con apertura prevista para 2029. Será el primer edificio de vivienda en alquiler adherido a un centro comercial en el país.",
+        "title": "De drones a satélites: firmas de EE.UU. y Finlandia buscan negocios en Perú, ¿quiénes?",
+        "summary": "Lockheed Martin busca ampliar su presencia en Perú con proyectos de drones, manufactura local y transferencia tecnológica, mientras que la finlandesa Iceye apunta a participar en la licitación del PerúSAT-2 con una propuesta de dos o tres satélites. Ambas compañías identifican nuevas oportunidades de negocio en los sec",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/duena-de-megaplaza-llevara-departamentos-en-alquiler-a-un-mall-el-plan-para-lima-norte-noticia/",
-        "image": "https://gestion.pe/resizer/v2/24G7EVAKJJCLFBYXJWNTKTI2GA.jpeg?auth=c6afb94f85285242ae096a54872ff26bc3cddc0d1a47a02e5a7c3c342db804d6&smart=true&width=1600&height=882",
-        "publishedAt": "2026-12-17T16:41:28.000Z"
+        "url": "https://gestion.pe/economia/empresas/de-drones-a-satelites-los-negocios-que-lockheed-martin-e-iceye-buscan-desarrollar-en-peru-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4IUYSGCYOBC5XHYR7RDMXMVNR4.jpg?auth=8a6d43454b681239cffc0a07ab160e907dbcdd8fb58121a38cf8b73b98f29a64&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-17T21:17:03.000Z"
       },
       {
-        "title": "Sunat inicia vencimientos de último tramo para presentar declaración del beneficiario final",
-        "summary": "",
+        "title": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
+        "summary": "Las denuncias por estafas en el Perú superarían las 40 mil este año, en un contexto en el que los ciberdelincuentes recurren a herramientas de inteligencia artificial (IA) para perfeccionar sus métodos de engaño y suplantar la identidad de personas y empresas, de acuerdo con Zerodays.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/sunat-inicia-vencimientos-de-ultimo-tramo-para-presentar-declaracion-del-beneficiario-final-noticia/",
-        "image": "https://gestion.pe/resizer/v2/EQ3ZZUTB2NFVFKGVJFHUIB56LU.png?auth=465eee4d10eb4b344d59feed43e9ff61aa21e2b9b8d45ff177bc6acbb020a892&smart=true&width=1200&height=789",
-        "publishedAt": "2026-12-17T16:31:01.000Z"
+        "url": "https://gestion.pe/economia/estafas-en-peru-superarian-las-40-mil-denuncias-en-2026-como-opera-el-fraude-con-ia-noticia/",
+        "image": "https://gestion.pe/resizer/v2/JT7DMZ7EZRDI5E2GY2ZHLCGVFU.jpg?auth=97bb01f11e7a2ecb3aa69390916146916b21fd578278ada2dc709fe5727a38e1&smart=true&width=9728&height=6656",
+        "publishedAt": "2026-12-17T21:09:31.000Z"
       },
       {
-        "title": "Advierten alto riesgo de créditos en dólares a grandes empresas: ¿habrá vigilancia?",
-        "summary": "Los créditos en soles a corporaciones y grandes empresas crecieron a ritmo anual de 5.2% en octubre último, mientras que en dólares lo hicieron al triple.",
+        "title": "Clínica San Pablo, Aranwa y un nuevo mall: Surco alista inversiones por US$ 580 millones",
+        "summary": "Arturo Bobbio, alcalde electo de Surco, y Carlos Bruce, actual burgomaestre, detallan en entrevista con Gestión las inversiones previstas por cerca de US$ 580 millones, los proyectos que quedan encaminados y los cambios que marcarán el desarrollo urbano del distrito durante la nueva gestión.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/bcrp-advierte-alto-riesgo-de-creditos-en-dolares-a-grandes-empresas-habra-vigilancia-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BAPNTKSOSVA2HJKHLAYPMTF5MQ.jpg?auth=a1545d125f17b4fafd1e3de3f856482ec38288f05848fc4f2e8d0905f3fdab02&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-17T15:25:03.000Z"
+        "url": "https://gestion.pe/economia/empresas/surco-proyecta-inversiones-privadas-por-cerca-de-us-580-millones-para-2027-que-proyectos-vienen-noticia/",
+        "image": "https://gestion.pe/resizer/v2/5PR5VVJB2BHBDDL32GMZEN7DZE.JPG?auth=0056a8575dd74963f62d146a98ec50ef5e63f5032b1c7782c65249194831edcd&smart=true&width=864&height=565",
+        "publishedAt": "2026-12-17T20:47:18.000Z"
       },
       {
-        "title": "Navidad 2026: cuatro de cada 10 limeños gastarán menos de S/ 200 en regalos",
-        "summary": "Ocho de cada 10 limeños planean comprar regalos por Navidad, una proporción similar a la registrada en 2025. Sin embargo, este año aumenta el grupo que destinará menos de S/ 200 a los obsequios, según el estudio Preferencias festivas en Lima Metropolitana 2026, elaborado por el Grupo de Investigación de Mercados (GRIM)",
+        "title": "Tambo alcanza las 1,000 tiendas en Perú: ¿cuánto creció su red de locales en 2026?",
+        "summary": "La cadena peruana de tiendas de conveniencia Tambo alcanzó los 1,000 establecimientos a nivel nacional tras inaugurar un nuevo local en Chorrillos a puertas de terminar el 2026. La compañía, perteneciente al grupo Lindcorp, inició operaciones en 2015 y actualmente tiene presencia en siete regiones del país. ¿Cuántas ti",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/navidad-2026-cuatro-de-cada-10-limenos-gastaran-menos-de-s-200-en-regalos-segun-el-grim-de-la-usil-noticia/",
-        "image": "https://gestion.pe/resizer/v2/AKWS4IOURBCUTKX2AS555AXL6Q.jpg?auth=05036b7e1f25fdef2338c834a67d03bd70ab150c79581331025977143155188f&smart=true&width=1200&height=810",
-        "publishedAt": "2026-12-17T14:48:03.000Z"
+        "url": "https://gestion.pe/economia/empresas/tambo-la-cadena-de-tiendas-de-conveniencia-de-lindcorp-alcanza-las-1000-tiendas-tras-sumar-230-locales-a-su-red-noticia/",
+        "image": "https://gestion.pe/resizer/v2/QNH6DXAR2FE6BHOLJ3W5MIA7AQ.png?auth=42e278af8acbc9d4b9c5cadc67bf13caf9ddc4fafa129b79be70650ae980a39b&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-17T20:43:02.000Z"
       }
     ],
     "sociedad": [
@@ -320,18 +320,18 @@
         "publishedAt": "2026-11-17T08:00:00.000Z"
       },
       {
-        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
-        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
-      },
-      {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
         "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
+        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
+        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
+        "source": "Revista ProActivo",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
         "image": "",
         "publishedAt": "2026-10-16T07:00:00.000Z"
       },
@@ -345,14 +345,6 @@
       }
     ],
     "ia": [
-      {
-        "title": "INFORM proyecta crecer en Perú y Latinoamérica con IA para optimizar procesos en 2027 - Serperuano",
-        "summary": "INFORM proyecta crecer en Perú y Latinoamérica con IA para optimizar procesos en 2027 &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWEdOMnZUcV9lZnYzal9vTzRLVTEzVTBhMU9fSE43b1pPdnVuNFZFbUhWRElSWWdHY0JldS1HaThjR3ZLZkxSODZmYW8tXzBLc1ljXzJrd0JySnJtVk9vbWw1SWdVTmVBZk5ULTdPNFpOakd6dGlUbUJoNUVFY0lmcnh5OVlfLVBVOUJiR3pialAxN0VMOWxuQzhoTXlZd1E4TEFIR2YwMGlPa2dVRHJ4c3MwS3dTSndK?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-17T00:25:02.000Z"
-      },
       {
         "title": "Genius Mining AI: IA espacial para minería autónoma en Perú - El Ecosistema Startup",
         "summary": "Genius Mining AI: IA espacial para minería autónoma en Perú &nbsp;&nbsp; El Ecosistema Startup",
@@ -368,14 +360,6 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWlGaWcwU2c5ZHJUMHNNeHpOdnBidUJ3WHRTYTRQU0F3YUk3NjY4UWlYU1NSZlBQRXgxOGlnQ3lKQnVqaV9OTl96R0ZieUQ4TW5sR3RzYjkxMjhaWVFCclpEb3Fndk50UzQtbE1nelpVLXZJOFNtaEJBeHQ0YVJwRmVRRUEtM21jYWVpLUo3OTJ3c0Fp?oc=5",
         "image": "",
         "publishedAt": "2026-12-16T17:37:28.000Z"
-      },
-      {
-        "title": "SONDA: la demanda por servicios cloud en Perú crecerá 26% anual hasta 2029 por la IA - Serperuano",
-        "summary": "SONDA: la demanda por servicios cloud en Perú crecerá 26% anual hasta 2029 por la IA &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmM0YjAxMkJHM1dpaEI4WUxiSVVQVmlCcHRFdzE0NnhZM1VsUDB3LWc0RFdZYXlobnNYNU8zdFpSYkoxWV9HSUM1OTZOekczUUd6UUJKMkt5U0U5dHg3VFR2WXR3cTB4MkZzUTBSU2NGeEFZSjRkeURIZ0pSOG1tWXFoUzdNY0FJRjZhOW9XZFdhVTVZTVFYUm5NZmJXdG9BRTNYVm13a3oyTVRzQ0cyMUYySVQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T16:55:04.000Z"
       },
       {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
@@ -408,17 +392,25 @@
         "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT2w5MFRPejhkNjZNblFiY2ZEeElTendTMDlsS2dCWnM2X0cwT0IzZGwxbTZ2WGU0SkNnYWd4N1U1akZUZ202YWRNUVR4eWFxYUJ0a0lBVFE3UWp5V0gzQTBHOUJob3ZuakpjellxQlNSSnBubFZtVG9LRGpNSnVmV1E3dEFKUDFOZDl5RkdWcEtxNWVrYXRFMjBEYnlOQ1E4bm9QNDR2bDB6UHpORDBxTkxQT2RnYXFodFVYSHl2TThSWFNEd3ZtRm0tSmlLdFZwWTgwRTQ0R2VXdE9MN3hlVk1YQTFfOHNDQXBra3NzZERkeFZMSGh1RUdPTWNZWlhUNFh1WDhqQlJjMTA0WXBxNml1TDc4MmM?oc=5",
         "image": "",
         "publishedAt": "2026-12-15T18:01:19.000Z"
+      },
+      {
+        "title": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas - La República",
+        "summary": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOa05wZ3ZnNlRtZlhBUEp3M3RrNU12SnVRNDBjYzhPNGM3Q2xqWE1yeFpDb2VPc05yY3h0ME5SSU1yNkJnakpQSG84MHZaaWdkSjNaZkoxUzVFY3ZDWk15MFBlTXh2d1RrREloUU9NdThMRldxOTJ3RmFXcVQtb2hvbXNwM0p6M2RJMEFkSzd4ZjFtNmNfQ1lzRzk1aFR5d3pyVy02TEQ5UWdMVDhXNTBwcVRaOURwUE5yTjg2OGkwdHZJdmxMQl83MXE0Y2JDRm1qME9uV2pQOVN5UHo2QWZNY1VlTGpjOXF0MWd1NXlKV041T0pkSGtpV0tNUmVZa2JzS2U2QnY5TTZybVBuRFNXZV93VC1Pbm4xdEtRN3NLOGp3WkFV?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-10T19:28:50.000Z"
+      },
+      {
+        "title": "Inteligencia artificial para resistir | Marcelo Cornejo - Perú 21",
+        "summary": "Inteligencia artificial para resistir | Marcelo Cornejo &nbsp;&nbsp; Perú 21",
+        "source": "Perú 21",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRMYzFIbk9JQmI5Vmktc2dDS29MVnJTZkJFdEZsLWNuaXplNUNDU3JsZ3VoUmNmNGlCbkUwOUFwMERHdzlibWIxWmExSjNfdjJ0U0dfS1piXzBWTmZ3TDQ1ZkxlOTJtQld0QmNmZ2NkbVA2bHN2TURlWFhjU2s2cldSTTJOSEHSAYwBQVVfeXFMUEpGRjBXUHBjaWE4aTdTelNMWVFibnU2Tk4yeHBxT09QWDVJSlYzejJ1WDEzMVJuNWJGQjVubWd5Z0VWQ1hvOTV3ZEFiQ0JiV2RTcXJROXg4S3VocU9MWjlkTGJwcUl2VlNiN3RPYjZKU0stanRPV1BKMm1YUURfQkpMVGN5LU43RFBGNlM?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-09T23:01:36.000Z"
       }
     ],
     "tendencias": [
-      {
-        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
-        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
-        "source": "Gastrolab",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-26T07:00:00.000Z"
-      },
       {
         "title": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral - https://hbanoticias.pe/",
         "summary": "¿Por qué se regalan Hot Wheels cada 30 de septiembre? Conoce el origen de esta tendencia viral &nbsp;&nbsp; https://hbanoticias.pe/",
@@ -474,6 +466,14 @@
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
         "image": "",
         "publishedAt": "2026-09-09T07:00:00.000Z"
+      },
+      {
+        "title": "🔴🔵 Una heladera y una emolientera se unieron al viral dle momento en las redes sociales y protagonizaron una batalla de 'farmear aura' causando furor con comentarios y reacciones",
+        "summary": "🔴🔵 Una heladera y una emolientera se unieron al viral dle momento en las redes sociales y protagonizaron una batalla de 'farmear aura' causando furor con comentarios y reacciones diversos. &nbsp;&nbsp; Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDdQVXh1NTJtWjY0ZFN3dGNLclJncG1udmlobUJYT0VoQ1Jfb0lxQXJUU2tuTGZTLWtKeEY1Y2xMdXhwQ3dXX05ocHUwal8talFLdHhNUmU0STZuWXEyLTVfSnVFaUV0T3VYNk5EaHJIaTNDcV9rMUNXVzV0QUVEcXNfaDk0UjVSWEdDOC1fcHFBdjg3alJ2ckpOaFNVSkt2WWhBeUcwQUoxcnRtU2lyZVBjQXdMaUxQTnhkZXBRaWdDSjRGNWRpSEdZcVZ3WFV0Q3p0cjhqMnF5U3U4Y1E?oc=5",
+        "image": "",
+        "publishedAt": "2026-08-29T07:00:00.000Z"
       }
     ],
     "farandula": [
