@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:44:35.896Z",
+  "generatedAt": "2026-12-17T12:55:00.898Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -29,7 +29,47 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/heber-lopez-acepta-pena-suspendida-de-cinco-meses-por-manejar-ebrio-segun-acuerdo-de-terminacion-anticipada-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/CXWB74GMXVG55M26AR7TOX3ZIY.jpg?auth=855ea3a5b920419de63f73ee91ad8520d9d57812c572dcd4a8475f5620629fe5&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T05:01:00.000Z"
+        "publishedAt": "2026-12-17T12:53:46.000Z"
+      },
+      {
+        "title": "Martín Vizcarra: Poder Judicial anuncia esta tarde si confirma o no su condena a 14 años de cárcel por corrupción",
+        "summary": "La Tercera Sala Penal de Apelaciones Nacional anunció que su decisión, sobre el futuro legal del vacado exmandatario por el Caso Lomas de Ilo y Hospital de Moquegua, lo anunciará el jueves 17 de diciembre.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/E22IKM5W5ZFOBMAAV5J76WFT5Y.jpg?auth=4f866a31944e8791251a39b0a2cd9c08faf5abfd31fd405256a39dfcf56c5480&smart=true&width=5472&height=3648",
+        "publishedAt": "2026-12-17T12:49:26.000Z"
+      },
+      {
+        "title": "Presidente de la República de Corea se reúne hoy con Keiko Fujimori en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
+        "summary": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su visita oficial al Perú.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/JCVRRFSMXZDUHEUPORPR6YTGAI.jpg?auth=7949bccb2344aaa09f585011b8c55d6eb4cc005695cdda49fe5211a2a4143f7d&smart=true&width=1280&height=854",
+        "publishedAt": "2026-12-17T12:37:09.000Z"
+      },
+      {
+        "title": "Pedro Castillo: Fiscalía sostiene que copamiento policial buscaba proteger y sustraer del país a miembros de organización criminal",
+        "summary": "El Ministerio Público sostiene que en el Caso Ascensos de Generales de la Policía y las Fuerzas Armadas, durante el gobierno de Pedro Castillo, lo investigados habrían cometido actividades ilícitas.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/pedro-castillo-fiscalia-sostiene-que-copamiento-policial-buscaba-proteger-y-sustraer-del-pais-a-miembros-de-organizacion-criminal-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/GPDPNF53N5BCXE46MKTTTROQLA.png?auth=1c3552b827d75a9535c4b75e9544d9899ec6263e6f769721d4e7fbe80a246f2f&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-17T12:19:03.000Z"
+      },
+      {
+        "title": "Ministro Marco Vinelli: “Siempre va a existir riesgo [de racionar agua], depende de la magnitud del evento”",
+        "summary": "El ministro de Desarrollo Agrario y Riego, Marco Vinelli, afirmó que Lima es la ciudad de mayor riesgo ante el fenómeno de El Niño, porque una lluvia de 20 ml (20 litros por metro cuadrado) “puede ocasionar muchísimos puntos de aniego e impactaría en alrededor de 2 millones de personas”. Agregó que, si bien Sedapal ha ",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/entrevista-marco-vinelli-ministro-de-desarrollo-agrario-y-riego-siempre-va-a-existir-riesgo-de-racionar-agua-depende-de-la-magnitud-del-evento-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/2TYUJVKOXJDY5MQAS3B725EDTY.jpg?auth=20b4b79a240d3f7ab15eaf6f897483816d6b547421e4e2f9a6195c084593b477&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-17T12:18:33.000Z"
+      },
+      {
+        "title": "Roberto Sánchez en el banquillo: PJ inicia este viernes juicio en su contra por presunta falsa declaración de aportes",
+        "summary": "El Poder Judicial iniciará juicio oral contra Roberto Sánchez, por presunta falsa declaración en la información sobre aportes de campaña e información financiera partidaria ante la Onpe.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/roberto-sanchez-en-el-banquillo-pj-inicia-juicio-en-su-contra-por-presunta-falsa-declaracion-de-aportes-los-detalles-del-caso-audiencia-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/JFTQH4MYPFAVBCQO7TDQLZ65OU.jpg?auth=0ad4c024f6388bd1950d09b267511c0929a8ddd7da97d38bfdedf50ee355fbfc&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-17T11:00:00.000Z"
       },
       {
         "title": "Diputados: Comisión de Ética inicia hoy audiencia contra Heber López, detenido por manejar en estado de ebriedad",
@@ -38,112 +78,72 @@
         "url": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/YHW7MKSEWFEULO33YZSIREFEMQ.jpg?auth=b77f636abd4c5b9423acabe37b29e67100576326ab93b66d53e3b45befff3f03&smart=true&width=1200&height=647",
         "publishedAt": "2026-12-17T05:01:00.000Z"
-      },
-      {
-        "title": "Poder Judicial declara improcedente medida cautelar de Rafael López Aliaga para asumir la alcaldía de Lima",
-        "summary": "El Poder Judicial declaró improcedente la solicitud de medida cautelar presentada por Rafael López Aliaga y Fernando Sandoval Ruiz, personero legal titular de la Alianza Electoral Renovación Popular Perú, mediante la cual buscaban que el exalcalde pudiera asumir la Municipalidad Metropolitana de Lima para el periodo 20",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/elecciones/poder-judicial-declara-improcedente-medida-cautelar-de-rafael-lopez-aliaga-para-asumir-la-alcaldia-de-lima-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/WPTQNXMO3VHYZD5WCQVYIYFNDQ.jpg?auth=d55eaa159812cd2d3d43e1d2d7cd1daf3766ef7163e35cf177dc9605714d47a1&smart=true&width=1200&height=751",
-        "publishedAt": "2026-12-17T01:52:28.000Z"
-      },
-      {
-        "title": "Cámara de Diputados: Renovación Popular pide ampliar la legislatura hasta el 31 de enero del 2027 por el FEN y la inseguridad",
-        "summary": "La bancada de diputados de Renovación Popular solicitó formalmente ampliar la primera legislatura ordinaria del periodo anual de sesiones 2026-2027 hasta el 31 de enero del 2027, con el objetivo de atender la emergencia asociada al fenómeno El Niño y la crisis de inseguridad ciudadana que atraviesa el país.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/camara-de-diputados-renovacion-popular-pide-ampliar-la-legislatura-hasta-el-31-de-enero-del-2027-por-el-fen-y-la-inseguridad-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/NBGVDZWRNFET7I5N3UFDQGXPNA.jpg?auth=27c31b0fa8773a8dea708410069f29c97f7b2e982899bb4e5b5771511f492410&smart=true&width=2048&height=1365",
-        "publishedAt": "2026-12-17T00:53:53.000Z"
-      },
-      {
-        "title": "Lee Jae Myung: “Para nuestro país, el Perú es un socio de especial relevancia de cara al futuro”",
-        "summary": "El presidente de Corea del Sur, Lee Jae Myung, habla en exclusiva con El Comercio sobre su visita oficial al Perú, las relaciones bilaterales y las oportunidades de cooperación en comercio, infraestructura, defensa, tecnología y seguridad.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/lee-jae-myung-para-nuestro-pais-el-peru-es-un-socio-de-especial-relevancia-de-cara-al-futuro-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/JKFRSA734JGBNMNISNTLN5BK4E.jpg?auth=d28e84ace977d7673703a4707aa4cf9887e108d96f37d24f23a36e2297fb69a2&smart=true&width=1200&height=804",
-        "publishedAt": "2026-12-16T23:34:00.000Z"
-      },
-      {
-        "title": "Presidente de la República de Corea se reúne con Keiko Fujimori este jueves en Palacio: ¿qué actividades cumplirá durante su visita al Perú?",
-        "summary": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su visita oficial al Perú.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/JCVRRFSMXZDUHEUPORPR6YTGAI.jpg?auth=7949bccb2344aaa09f585011b8c55d6eb4cc005695cdda49fe5211a2a4143f7d&smart=true&width=1280&height=854",
-        "publishedAt": "2026-12-16T22:28:39.000Z"
-      },
-      {
-        "title": "Felipe James, presidente de la SNI: “Los gobiernos regionales han demostrado que son un fracaso”",
-        "summary": "El presidente de la Sociedad Nacional de Industrias (SNI), Felipe James Callao, conversó con El Comercio durante el foro “Acción frente a El Niño”, organizado el lunes pasado por El Comercio, América Multimedia y la SNI.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/felipe-james-presidente-de-la-sni-los-gobiernos-regionales-han-demostrado-que-son-un-fracaso-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/7NILO6A2JNFLPEMCKNOD3KPT6M.jpg?auth=17642eb3492fb0ef1e490ca5ce888eec3071e5fbefc627e241d63caae4ec8c1c&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-16T21:47:00.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Ley MAPE: advierten cuellos de botella para concretar formalización minera",
-        "summary": "En tanto, el Minem adelanta que buscará reducir el plazo para la reglamentación de esa norma, aún cuando aún no fue promulgada",
+        "title": "BIM en construcción conquista a 7 de cada 10 empresas, pero su uso aún tiene 4 desafíos",
+        "summary": "CAPECO presentó los resultados del Estudio de Macro Adopción BIM Perú 2026, que revela el avance de esta metodología en el sector construcción.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/ley-mape-advierten-cuellos-de-botella-para-concretar-formalizacion-minera-noticia/",
-        "image": "https://gestion.pe/resizer/v2/TS62LKIH7REQZLLZSYCGGMTNNE.jpg?auth=ee7451c8af220cd3812be1953aa3cca666a039758b70e3af497fafadd3a7a41d&smart=true&width=1571&height=893",
-        "publishedAt": "2026-12-17T04:15:00.000Z"
+        "url": "https://gestion.pe/economia/bim-tecnologia-clave-en-peru-conquista-a-7-de-cada-10-empresas-de-la-construccion-pero-su-uso-aun-tiene-4-desafios-noticia/",
+        "image": "https://gestion.pe/resizer/v2/Q3H5FXARUVDUNHB4VTB3W3RLFM.webp?auth=06f27c81c85b920b47f2c22cff354644822882f1c3346576af9074bc2643a91c&smart=true&width=1800&height=1189",
+        "publishedAt": "2026-12-17T12:30:00.000Z"
       },
       {
-        "title": "Precios de papa y arroz, estrellas del Perú, al alza: riesgo por El Niño preocupa en estas zonas",
-        "summary": "El fenómeno de El Niño (FEN) mantiene en vilo al agro peruano: según la última data del Instituto Nacional de Estadística e Informática (INEI), el sector cayó 1.53% a octubre de este año. Aunque la lista de productos afectados se engrosa con el pasar de los días, hay uno que ha causado preocupación en las últimas seman",
+        "title": "El Niño pone a 4 de cada 10 peruanos en riesgo alimentario, ¿subirán los precios en 2027?",
+        "summary": "El fenómeno El Niño amenaza con encarecer los alimentos durante el verano de 2027 y prolongar las presiones inflacionarias en Perú. Economistas advierten sobre el impacto en la canasta básica, el consumo privado y los hogares vulnerables en caer en inseguridad alimentaria, mientras la inflación interanual llegó a 6.27%",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/precios-de-papa-y-arroz-los-cultivos-estrella-del-peru-para-consumo-interno-al-alza-riesgo-por-el-nino-preocupa-en-estas-zonas-noticia/",
-        "image": "https://gestion.pe/resizer/v2/KUDEZHRDPJH3VHB32J7PYP6TMY.jpg?auth=67f596d7656dcf0356de3db1171f9b8e2188c5b47164157b484ce7cfba6013ea&smart=true&width=937&height=625",
-        "publishedAt": "2026-12-17T04:05:00.000Z"
+        "url": "https://gestion.pe/economia/el-nino-pone-a-4-de-cada-10-peruanos-en-riesgo-alimentario-subiran-los-precios-en-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/5RQZNEUTZFBETAJ3GLIZLATJDE.jpg?auth=056cb183b63ed7087b9133e6cad6c9a7220538cc2c8fe41557d4e0f16fb9b5bb&smart=true&width=1280&height=720",
+        "publishedAt": "2026-12-17T12:20:00.000Z"
       },
       {
-        "title": "Petroperú: se concreta acuerdo para recibir US$ 2,000 millones, ¿para qué se usarán?",
-        "summary": "Petroperú: se concreta acuerdo para recibir US$ 2,000 millones. Financiamiento se encuentran sujeto al cumplimiento de condiciones y requisitos, recordó la empresa del Estado.",
+        "title": "Gobierno envía proyecto para mover feriados a lunes, ¿qué fechas cambiarían en 2027?",
+        "summary": "Feriados pasarían a los lunes: ¿cómo cambiaría la productividad de las empresas en Perú? Según expertos, la propuesta del Ejecutivo busca reducir las interrupciones de las jornadas laborales durante la semana.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/petroperu-se-concreta-acuerdo-para-recibir-financiamiento-hasta-por-us-2000-millones-para-que-se-usaran-noticia/",
-        "image": "https://gestion.pe/resizer/v2/TFUCEAUEERHMLLEYY2ZSN2UXIY.jpg?auth=ff8b781d4ba3c9b0d111ade2664f84b49ff092aac62e8a23c031c993f0b53b8d&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-17T03:40:33.000Z"
+        "url": "https://gestion.pe/economia/management-empleo/gobierno-propone-reacomodar-algunos-feriados-a-lunes-cuales-cambiarian-de-fecha-en-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/3NO2MK3KSFFIHP5CF4R67XU66Q.jpg?auth=256f7b1f4015d6c233a4a9779d89943778b10f255fd22aa2184c76e6413a59d0&smart=true&width=1280&height=720",
+        "publishedAt": "2026-12-17T12:15:00.000Z"
       },
       {
-        "title": "Gestores de bonos se blindan ante un El Niño sin precedentes, ¿qué pasa en Perú?",
-        "summary": "El fenómeno de El Niño más intenso desde que existen registros modernos está obligando ahora a los inversores en bonos a proteger sus carteras del impacto del fenómeno meteorológico sobre la inflación, la política monetaria y el costo del crédito.",
+        "title": "BCRP advierte alto riesgo de créditos en dólares a grandes empresas: ¿habrá vigilancia?",
+        "summary": "Los créditos en soles a corporaciones y grandes empresas crecieron a ritmo anual de 5.2% en octubre último, mientras que en dólares lo hicieron al triple.",
         "source": "Gestión",
-        "url": "https://gestion.pe/mundo/internacional/gestores-de-bonos-se-blindan-ante-los-riesgos-de-un-el-nino-sin-precedentes-noticia/",
-        "image": "https://gestion.pe/resizer/v2/EJ6V7D7JHJAWXE5OY4DZ3BJSKA.jpg?auth=5e0f47223651668fba0a663120ad5bc69faeaea529174cae4ec54f83f2088be9&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-17T03:00:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/bcrp-advierte-alto-riesgo-de-creditos-en-dolares-a-grandes-empresas-habra-vigilancia-noticia/",
+        "image": "https://gestion.pe/resizer/v2/BAPNTKSOSVA2HJKHLAYPMTF5MQ.jpg?auth=a1545d125f17b4fafd1e3de3f856482ec38288f05848fc4f2e8d0905f3fdab02&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-17T12:12:00.000Z"
       },
       {
-        "title": "Se alista proyecto de ley para simplificar trámites y evitar que municipios paralicen empresas",
-        "summary": "El Ministerio de la Producción prepara una norma para reducir las atribuciones que tienen los municipios para detener operaciones y bloquear el inicio de negocios.",
+        "title": "Liderazgo fraccional en Perú: ¿en qué consiste y cuánto puede llegar a ahorrar una empresa?",
+        "summary": "Acceder a ejecutivos con experiencia representa un desafío para muchas pequeñas y medianas empresas. Contratar a un CEO, un director de operaciones o un gerente comercial a tiempo completo implica asumir remuneraciones y costos laborales que no todos los negocios pueden afrontar. Ante ello, el liderazgo fraccional prop",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/municipalidades-y-empresas-se-alista-proyecto-de-ley-para-simplificar-tramites-y-evitar-que-gobiernos-locales-paralicen-negocios-noticia/",
-        "image": "https://gestion.pe/resizer/v2/UV4H6I7JTRCDHCEUWSMEHZI5EQ.jpg?auth=ab5036ffa5ab1461896da27d1f479309d6e4df7d5b6d2be107e77a2ba785c4ca&smart=true&width=500&height=327",
-        "publishedAt": "2026-12-17T02:30:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/liderazgo-fraccional-en-peru-en-que-consiste-y-cuanto-puede-llegar-a-ahorrar-una-empresa-la-propuesta-de-latam-fractional-noticia/",
+        "image": "https://gestion.pe/resizer/v2/QNSKGR6TLNBVDMDYE6EZXL4GM4.jpg?auth=d39544c44cbe8e58fd17b12d82332c6b27ddd3fac2af80fa1e3c504c2b459a62&smart=true&width=950&height=530",
+        "publishedAt": "2026-12-17T11:57:04.000Z"
       },
       {
-        "title": "First Majestic adquirirá Endeavour por US$2,600 mlls. e incorporará mina peruana Kolpa",
-        "summary": "La canadiense First Majestic Silver Corp. firmó un acuerdo definitivo para adquirir la totalidad de las acciones de Endeavour Silver Corp. por un valor patrimonial aproximado de US$2,600 millones. La operación permitirá a la compañía incorporar tres minas productoras de plata, entre ellas Kolpa, ubicada en Huancavelica",
+        "title": "Luz del Sur sumará hasta 80 vehículos eléctricos en 2027 y proyecta alcanzar 800 en cinco años",
+        "summary": "Luz del Sur sumará hasta 80 vehículos eléctricos en 2027 y proyecta alcanzar 800 unidades en cinco años. Conoce sus planes de expansión y nuevos puntos de carga.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/minera-canadiense-first-majestic-comprara-activos-de-plata-por-us2600-millones-e-incorporara-operacion-en-peru-noticia/",
-        "image": "https://gestion.pe/resizer/v2/LOTRFI6RAJCU7G5AI3M2UOXKYI.png?auth=25eee04196856525f4aa4e3ba60ec804fa9abad67d23c1c8192a41f3411503c1&smart=true&width=892&height=677",
-        "publishedAt": "2026-12-17T02:00:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/vehiculos-electricos-en-peru-los-planes-de-luz-del-sur-para-ampliar-su-flota-y-red-de-carga-noticia/",
+        "image": "https://gestion.pe/resizer/v2/IJYRYXNHGVGMXE6KHPVTF4ZAQU.png?auth=ef07dade5e5a0e2c0ca13a2b14390c807bd84eefaec687ddbec9efd1e96af9a7&smart=true&width=3840&height=2160",
+        "publishedAt": "2026-12-17T11:00:01.000Z"
       },
       {
-        "title": "Surco proyecta inversiones por casi US$ 580 millones para 2027: lo que dice el nuevo alcalde",
-        "summary": "Arturo Bobbio, alcalde electo de Surco, y Carlos Bruce, actual burgomaestre, detallan en entrevista con Gestión las inversiones previstas por cerca de US$ 580 millones, los proyectos que quedan encaminados y los cambios que marcarán el desarrollo urbano del distrito durante la nueva gestión.",
+        "title": "Exportaciones lograrían récord este año, pero “valla” quedaría alta en 2027, lo que dice Adex",
+        "summary": "La Asociación de Exportadores del Perú (ADEX) advierten riesgos para los envíos debido al fenómeno de El Niño. Solo las agroexportaciones podrían tardar hasta 2028 en recuperarse del impacto.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/surco-proyecta-inversiones-privadas-por-cerca-de-us-580-millones-para-2027-que-proyectos-vienen-noticia/",
-        "image": "https://gestion.pe/resizer/v2/XNIFHW5GMVDC5FS4YR53ISRKEI.JPG?auth=d0b5f418d6830bf32c64a7ffcde62a065d3360cb278948236d0f21ee74aa8283&smart=true&width=1060&height=584",
-        "publishedAt": "2026-12-17T01:45:00.000Z"
+        "url": "https://gestion.pe/economia/exportaciones-de-peru-lograrian-record-este-ano-pero-valla-quedaria-alta-en-2027-lo-que-advierte-adex-noticia/",
+        "image": "https://gestion.pe/resizer/v2/TJFYBATTPFCHZCHQEMEJWTEB5M.jpg?auth=ffb2a397af8077c18d5f25fcf6630773e43184c0fe2174273828eb05c6dafef1&smart=true&width=6000&height=4000",
+        "publishedAt": "2026-12-17T10:37:00.000Z"
       },
       {
-        "title": "El 52% de las empresas en Perú prevé aumentar personal entre enero y marzo 2027, según estudio",
-        "summary": "Más de la mitad de las empresas peruanas se prepara para sumar personal al inicio de 2027, pese a un entorno desafiante marcado por El Niño costero. Según la última Encuesta de Expectativas de Empleo de ManpowerGroup (MEOS), 52% de los empleadores prevé aumentar su plantilla entre enero y marzo, mientras 32% espera man",
+        "title": "El Niño “acorrala” a Lima: lo que recibirán los nuevos alcaldes en plena emergencia",
+        "summary": "El escenario de lluvias para diciembre a febrero del Cenepred ubica a 21 de los 50 distritos de Lima y el Callao en riesgo alto o muy alto de inundación. Dos quedan en la categoría más crítica.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/el-52-de-las-empresas-en-peru-preve-aumentar-personal-entre-enero-y-marzo-2027-segun-estudio-noticia/",
-        "image": "https://gestion.pe/resizer/v2/JXSRNO66SNB67LR5ZNKKCWGVME.jpg?auth=95b117040c319b51adb4be8dadb8da7811a1d4a4627c7dcd2121e15ee139397c&smart=true&width=2000&height=1333",
-        "publishedAt": "2026-12-17T01:15:00.000Z"
+        "url": "https://gestion.pe/economia/el-nino-pone-en-jaque-a-lima-esto-es-lo-que-recibiran-los-nuevos-alcaldes-en-plena-emergencia-asi-se-ve-el-relevo-municipal-noticia/",
+        "image": "https://gestion.pe/resizer/v2/TM4BWVOWVNBH7DSRINQOR5GUS4.jpg?auth=c548f8cd0b456307240f052498da26fe9ede1729014d38738a7a49f1c5d1d026&smart=true&width=500&height=333",
+        "publishedAt": "2026-12-17T10:35:00.000Z"
       }
     ],
     "sociedad": [
@@ -172,22 +172,6 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
-        "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - La Prensa Gráfica",
-        "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; La Prensa Gráfica",
-        "source": "La Prensa Gráfica",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
-      },
-      {
-        "title": "Fujimori elogia en El Salvador la receta de seguridad de Bukele: “Es un faro de esperanza para Latinoamérica” - EL PAÍS",
-        "summary": "Fujimori elogia en El Salvador la receta de seguridad de Bukele: “Es un faro de esperanza para Latinoamérica” &nbsp;&nbsp; EL PAÍS",
-        "source": "EL PAÍS",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdjRKZUZhYVpVX21qdEMtMGVCNkYxVmUxcUphdGt2X1R0czFlckZfYkc2TEdXRnAyVkh2YWYzYThoZnZzN2tZOTZpN01ua29IbWdKU1I0VVNEZlNCVVpaQVN3S21NVXVEUWozZU9xUDdEUUdHNThoa09UVGpZOHhVZ3ptVHo4cnJHRm1sRW5rTWltMGRvd1ZfSHRCRnFueGNiREx4OXRpbGdyamI2TXh0U1ByX182b2MxT19ETFR6U1JSN1NIN2ViZEx3N09FcmJlS01TZUVTN0x2eGtwT09XRjNmY9IB9wFBVV95cUxQQkoyZ1Y0LWFwcGVqR0dXZDk1V2MxU0NCSDBBMEhOcGZLeW9UM21ITXpCTGlNTVpGTzhFSmk4MzFXcWNnUjRHUElLWTc3TkxtaUQ5QTJPMFRObEprWWxrZHYyRVZoMHN2elo0Qk14THJPRTZWdEZUM1BUZlFPMDU5RU1VYUd4bzNHREdMdUx2anp3VndWX2FxSHVuMFUyVnczbDNNc3lHNzF6cVZIQnQwNGpiN0RvRzR2SWxIMjBENERjTzhMMFVBQWdRM0sxZXNxQjNnbGYwT3ptdjlXclhzLU1vdEo0ZDNTTjNLSDB2S0ozcDNXd2xz?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-29T07:00:00.000Z"
-      },
-      {
         "title": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses - Infobae",
         "summary": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -210,9 +194,33 @@
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
         "image": "",
         "publishedAt": "2026-09-21T07:00:00.000Z"
+      },
+      {
+        "title": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP - PuntoEdu PUCP",
+        "summary": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP &nbsp;&nbsp; PuntoEdu PUCP",
+        "source": "PuntoEdu PUCP",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXdMd3dYSHNqOVFWMzd5SURHRlVaUHVFQTFYaC1TWEItOG4wRll1Nm94eF9sbEpPcGtkTmJESnowMFB2SzNBZEpXX29LSEFPbHh6ZkdUM25oYWFRdDN3dkt1VUJhOGh4ejZqZHkwdFBTdHJyUmRuUDMtUjNKSVpTSThIRlo5QWluWEJtVi02Qi1IYXBxd1E2VUpLUnJTcjQ2MElRZV9KbkU4dDZqZFhyYS1RNWw4SVVtYW5DWlVkYUJGYjJHOGc?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-11T07:00:00.000Z"
+      },
+      {
+        "title": "Elecciones en Piura: Pedro Alama plantea destrabar obras, reforzar la salud y mejorar la seguridad - Norte Sostenible",
+        "summary": "Elecciones en Piura: Pedro Alama plantea destrabar obras, reforzar la salud y mejorar la seguridad &nbsp;&nbsp; Norte Sostenible",
+        "source": "Norte Sostenible",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kMkgyOFQ3UzgzQUo2RmJmVnl3TGpOTE45eFFOWVYySkF1NFJKcXptcWtEdXRMdlBPUkNpMFdzT29TUDlpTTdfWFk2Q2lweEowLWFPVE9oS0xuLXZmRjRVT3IyM2RaQ19qOWh6VTRTX3dTNURIOHQwY1Bpb1dmUQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-10T07:00:00.000Z"
       }
     ],
     "negocios": [
+      {
+        "title": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores - Business Empresarial",
+        "summary": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores &nbsp;&nbsp; Business Empresarial",
+        "source": "Business Empresarial",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVTdWbnZoTmtYZmJyZjNsZnVRa0xaS3BXMjQ3bGZfMVZGZnd0ejBCRnBiVFRZWXFUSm5PejE4QnBSNVR2YjNtVy13bFhGeW1NWEpuOENodWhLbjY0eV9vSndYSnRfbEZnZVI4Sl8tQUtqaTBiRGV4b1BLSy15N09IUDBFVkV1TmVPOG1BdFJXQ3M5TEZRMUpZWDVUSUljNlhWZTRFRDdyUG9OM1hWcktJMkJER0NMR090S2hFMDJmeFBKREVsbE9fU1JOUGl5R1o3dFBweE9HTS1XR2s?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-17T01:48:41.000Z"
+      },
       {
         "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
         "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
@@ -220,14 +228,6 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
         "image": "",
         "publishedAt": "2026-10-30T07:00:00.000Z"
-      },
-      {
-        "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
-        "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzA2b01wR1BJaTJsN08xN2hEa3JtczFNOUlkQlZPNGZMNW41M3Q3THFJWjlyRlBwMWNna1NHZTg3UnZQTkJnMENlbEpsZkh2Z2VPR0JyWEZfN0JIYnVqLXlSR1BlX1VfeHZsVmc3NU9KN19UT3FERklkelhiOXFYaTBxZ1NTYjB5VmhIc0pmdTZXRnRuTjhfelZ3c1hKX1BqRG9zTTh2WHFBNVppSTEyWGRpZnlqY2I3VUhHR3cxa3o1a1dtMHJFeXVoRC1KaS1vSEMxdGxWQTBPTHY00gH3AUFVX3lxTE51TEhLQzhPbkVxUl9wVldwZXBISkx2aUdac2ZXbUlUUXZ0T2ZOek0tZ0l5WVdlMHgyQjZhTTZOdVFOTW1qLWpmVFVqdmplNUY1NzI4ZktTbDVmNXhzSGNqR0FaZXJOSEg1b211VlNkeThQR2Z6Uk1wcTJZaDRhZTZJckZRdUZhRWdKRjJJeHlmT2E4dUVsRTBWeGI5ajVyVzJDSzB4Ri1oWTBYQ0RGaTB6ZUdHeHJYWFRyNkdMMTdMY3hKa0xwbWFNaUxTdktGbjB4MmpzdnphaHpzelJHc2lPOFd5NXhKdjRla2pfbDh5YnpSMmlNcGM?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-28T07:00:00.000Z"
       },
       {
         "title": "Egresados de Administración de Empresas ganan en el Perú Business Fest - Universidad de Piura - UDEP",
@@ -378,14 +378,6 @@
         "publishedAt": "2026-12-16T16:55:04.000Z"
       },
       {
-        "title": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas - Infobae",
-        "summary": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVXpUXzdLNzZSZEtyU3hhdUIwWEw2SnhzdmVVQmhkNXJEYUx3TWRmRE9RMUtlT3lmc3RYbUxEUTVqNzJoakEzOGZEQV9neFFWVzZfNE5TcHlrTlRGdGpxM29GR1c5RHA3azNueTdza3ZxbUhMbkNXZmtHbTZrQ3ZDVmgzNTF3WFI5VnJ5dXZoWGJwZnd5YzZ2ZUlocjJpN25iU3NXMGpQTTZPcUhqa0M2MlBQQVNxaGJHa0JMYkhrY3BKSXRQSjFtUmRvSDdsOFd6X2NCZUtDUVhIb3dN0gH3AUFVX3lxTE9YWDU5TjRlX05jQTY1OVdVTjZvNmpsOFVXTXhPejM0aHlyc3RlR05DM3J1UWwtSmxkdkhtRjBXZWVaaWJ5b1JqN2hWLTJZT2JZaS01Y1RLQ3F0LWhlVHMzaXBTNklOYVBXMTVDRHFjLU0xYzd6aURtMV9ERjhrRFRHcWd5dnpTNzVIWWNKd01tMUR5SVZoSWdNazFhVE80NVc3ZFlTN0t4Wmpud281c0gyR0psemR6dE9sS0lxcjJ3VWZKNmNibW5BY0ROM2c4S3RKenc2dUM1OEJ6U0czS0RiZTBETlNmOF82Vm5aZ0pjS29tYW9sX2c?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T16:35:00.000Z"
-      },
-      {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
         "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
         "source": "Facebook",
@@ -408,6 +400,14 @@
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFdzOVNpeS1CcVNSeGk4ekJuSkxrX3ZUakhJbVNZX1FraUFvX0p5a1ZPV3J1NVgzX0x2c09Lc3JhLXdvNk1PVTJ6ZldzdEhORF9xcjk4NmJ1WHhheVlEeV84N0JfN2pBMTRjaVQ4cHlqYzk2MUJBakdkTU1qcTdjWjg4NUF6bExXdjlvR1NDd1BTbExoaEdHcXlQQ0RRbnZDZXZZc0hhWTZja2lMdmZFaVl3T2ctMnJxbVJ4RlBEYmlYZW5LV05hVXdBWFFFX05FZWlET3lR?oc=5",
         "image": "",
         "publishedAt": "2026-12-15T21:10:54.000Z"
+      },
+      {
+        "title": "Inteligencia artificial contra el dengue: así buscan científicos peruanos impedir que el virus se reproduzca - La República",
+        "summary": "Inteligencia artificial contra el dengue: así buscan científicos peruanos impedir que el virus se reproduzca &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT2w5MFRPejhkNjZNblFiY2ZEeElTendTMDlsS2dCWnM2X0cwT0IzZGwxbTZ2WGU0SkNnYWd4N1U1akZUZ202YWRNUVR4eWFxYUJ0a0lBVFE3UWp5V0gzQTBHOUJob3ZuakpjellxQlNSSnBubFZtVG9LRGpNSnVmV1E3dEFKUDFOZDl5RkdWcEtxNWVrYXRFMjBEYnlOQ1E4bm9QNDR2bDB6UHpORDBxTkxQT2RnYXFodFVYSHl2TThSWFNEd3ZtRm0tSmlLdFZwWTgwRTQ0R2VXdE9MN3hlVk1YQTFfOHNDQXBra3NzZERkeFZMSGh1RUdPTWNZWlhUNFh1WDhqQlJjMTA0WXBxNml1TDc4MmM?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-15T18:01:19.000Z"
       }
     ],
     "tendencias": [
@@ -452,14 +452,6 @@
         "publishedAt": "2026-09-24T07:00:00.000Z"
       },
       {
-        "title": "Memes de Chile se vuelven virales: ¿por qué todos bromean con lo “estrecho” que es el país? - DSN Noticias",
-        "summary": "Memes de Chile se vuelven virales: ¿por qué todos bromean con lo “estrecho” que es el país? &nbsp;&nbsp; DSN Noticias",
-        "source": "DSN Noticias",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd1FuelJNbjJSNFk2U0F1WGljRTJDNFNmTEtXWlpvNm53U2dROFYxVUt0QS16ZFhBX0tSWkl3enhLVF8xeWx2cmxaMWpiY3VZOW1IRDlSZmYyQVZfUjFUX1k2bkJMa012cnhadXgteHpRekhrcHowUGxEc3dILUJxX3dVbUtjb1RidjN2UnFLVkVKX1JwZkxzTDdLcS12ZlZRdl9oQw?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-24T07:00:00.000Z"
-      },
-      {
         "title": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso - El Comercio Perú",
         "summary": "Cómo replicar el trend viral que convierte una foto actual en un retrato de los años 80 |Paso a paso &nbsp;&nbsp; El Comercio Perú",
         "source": "El Comercio Perú",
@@ -474,6 +466,14 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
         "image": "",
         "publishedAt": "2026-09-10T07:00:00.000Z"
+      },
+      {
+        "title": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes - RPP Noticias",
+        "summary": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes &nbsp;&nbsp; RPP Noticias",
+        "source": "RPP Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
     "farandula": [
@@ -592,20 +592,20 @@
         "publishedAt": "2026-11-09T08:00:00.000Z"
       },
       {
+        "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
+        "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
+        "source": "tvperu.gob.pe",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-27T23:01:47.000Z"
+      },
+      {
         "title": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop - Blog Joinnus",
         "summary": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop &nbsp;&nbsp; Blog Joinnus",
         "source": "Blog Joinnus",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnVpRFk0NGJFekRIb01OR3E0ZlM3ZVFlWmcyZmdKVThzdUlSejRReF93bV9YVGtCRzVjOTMybjZCWDZCT1RkWFROUmxWZkhnbk9uRGMzajNmU2RFMFd1clJuVGpOTGFlXzctXzJ0aGxkNlc4aV83X2t0aUlMeWh3SG45c0hFVS1RWUs0YzR4aUhOS0NYcnFQdEZ5UmphZkx4SHJoYmZGanpJdkdDTVFEaUxPZFl1RTQwYW5JcFNJMmp3UGFQd3ViLVhjd1RBaXExSEFjdDNB?oc=5",
         "image": "",
         "publishedAt": "2026-10-19T07:00:00.000Z"
-      },
-      {
-        "title": "Festival ALAIRE 2027: ¡Así puedes comprar tus entradas para el evento! - Blog Joinnus",
-        "summary": "Festival ALAIRE 2027: ¡Así puedes comprar tus entradas para el evento! &nbsp;&nbsp; Blog Joinnus",
-        "source": "Blog Joinnus",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWt0a1JBTGNRUHdwTDJiR1lkeU9sa0pJSVNrLVhLSGEwZjQ0bUllVXkxdGNCV1h0SFV6b3ZIY0pPWF9wbkZ0UFI0OUJ0V18zdm9qeDB4OTZnN2p2VkIwRE03WENuMFJTdEJmVGhrdWd2eUhwTUpOeVdCSjlQVmxlejlxbEczUHlLRGFlYi1ZaDdpbWR4SGFqMQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
       }
     ]
   },
