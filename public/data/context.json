@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T19:43:52.263Z",
+  "generatedAt": "2026-12-18T23:39:37.158Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,20 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "EN VIVO: PJ anuncia si confirma o no condena a 14 años de cárcel contra Martín Vizcarra",
+        "title": "Martín Vizcarra seguirá en prisión: PJ confirma condena a 14 años tras rechazar recurso de su defensa",
         "summary": "La Tercera Sala Penal de Apelaciones Nacional anunció que su decisión, sobre el futuro legal del vacado exmandatario por el Caso Lomas de Ilo y Hospital de Moquegua, lo anunciará el jueves 17 de diciembre.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/5E2DXFYEXFDXNMHX6Q3ZRMSQXY.jpg?auth=39aab2bcc9b7de58f5a28c72f6ec4eac021c991435a6f26bc293e0498279b6cf&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-18T19:39:04.000Z"
+        "publishedAt": "2026-12-18T22:52:20.000Z"
+      },
+      {
+        "title": "Keiko Fujimori promulga la Ley MAPE y confirma el cierre definitivo del Reinfo para el 31 de diciembre",
+        "summary": "La presidenta de la República, Keiko Fujimori, promulgará la autógrafa de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) en la sede de Palacio de Gobierno. La ceremonia oficial está programada para dar inicio a las 4:00 p.m.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-promulga-autografa-de-la-nueva-ley-mape-que-pone-fin-al-reinfo-este-ano-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/U6MR7EJTHVAJHHZXN7HJHQG7AA.jpg?auth=90f3faf795ea6ddc818ce071397e7882cc0a25da86d6874bbf3dd6807497a2e9&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-18T22:13:28.000Z"
       },
       {
         "title": "Cinco testigos acusan a Heber López de darse a la fuga durante intervención policial: Los detalles que dieron a la Comisión de Ética",
@@ -37,7 +45,7 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/cinco-testigos-acusan-a-heber-lopez-de-darse-a-la-fuga-durante-intervencion-policial-los-detalles-que-dieron-a-la-comision-de-etica-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/FOI7INI32JGATGHEUPZBDFRRJM.jpg?auth=1483da43fcfe770ce6e945cb759b3c27e3d10b930b383eb4c94b23afb472e571&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-18T19:16:47.000Z"
+        "publishedAt": "2026-12-18T21:16:00.000Z"
       },
       {
         "title": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
@@ -45,7 +53,7 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/YH43U5OH4NEQ3D2RCGK4FEWM6E.jpg?auth=9b5e035d0925df425ab5d9170e37e2c281f771e778ad0d548763b2cad59a4d7d&smart=true&width=4160&height=2773",
-        "publishedAt": "2026-12-18T19:16:25.000Z"
+        "publishedAt": "2026-12-18T20:16:00.000Z"
       },
       {
         "title": "Martín Vizcarra: ¿Cuáles son los otros procesos por los que debe responder ante la justicia?",
@@ -70,24 +78,16 @@
         "url": "https://elcomercio.pe/politica/congreso/miguel-torres-sobre-heber-lopez-espero-que-la-comision-de-etica-pueda-darnos-un-informe-que-permita-una-sancion-concreta-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/IBWXXQCH2ZHF7PG36JQWNNMVZU.jpg?auth=92f578cac9f8212407e51dc64bd30388d15346e5ab05ba5ac82c32627bc56984&smart=true&width=1200&height=800",
         "publishedAt": "2026-12-18T17:27:31.000Z"
-      },
-      {
-        "title": "Keiko Fujimori sobre las organizaciones criminales: “Así como derrotamos al terrorismo, vamos a derrotar a esta nueva versión”",
-        "summary": "La presidenta de la república, Keiko Fujimori, resaltó la necesidad de llamar a las organizaciones criminales dedicadas a la extorsión y al homicidio como “terrorismo urbano”. Esto, en su discurso durante la ceremonia de clausura del año académico de la Escuela de Oficiales de la Policía Nacional del Perú (PNP) en Puen",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-hay-que-nombrar-a-las-organizaciones-criminales-como-lo-que-son-terrorismo-urbano-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/KM6PUXXXUBDULHQ2F52D43QQUQ.jpg?auth=0979249cc86f3d0be65f5a04e865d511c497e679a5c1eb9c5dc31e8a36a2dcb8&smart=true&width=1445&height=1021",
-        "publishedAt": "2026-12-18T16:25:54.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Bosques Amazónicos eleva su capital social a S/ 104.85 millones tras aprobar aumento de capital",
-        "summary": "La empresa dedicada a proyectos de reforestación y conservación en la Amazonía aprobó un aumento de capital de S/ 14.85 millones, mediante nuevos aportes en efectivo y capitalización de créditos. La operación contempla la emisión de 14.85 millones de acciones con derecho a voto.",
+        "title": "El Niño: se agilizará que concesionarias atiendan emergencia, pero solución enfrentaría riesgo",
+        "summary": "El último viernes el Gobierno de Keiko Fujimori promulgó un decreto legislativo más para “enfrentar” al fenómeno El Niño (FEN). Esta vez referido a las Asociaciones Público-Privadas (APP) y Proyectos en Activos (PA). Y aunque se valora el dispositivo legal, su fórmula ha generado dudas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/bam-aprueba-aumento-de-capital-por-s-1485-millones-y-eleva-su-capital-social-a-s-10485-millones-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BV6GK7N4HRDL5FE6QRUYEJU4F4.png?auth=2ae94eb893f0e3026d52419c49e701e9c1d7fef067656a93a20d4a44e604696e&smart=true&width=562&height=378",
-        "publishedAt": "2026-12-18T19:29:22.000Z"
+        "url": "https://gestion.pe/economia/el-nino-se-agilizara-que-concesionarias-en-peru-atiendan-emergencia-pero-solucion-enfrentaria-este-riesgo-noticia/",
+        "image": "https://gestion.pe/resizer/v2/2URKPFVBKFFDHIJEVH4XMZ7PRA.png?auth=2545cd4e9dc8be2a52dfc51c334e766c96be9259e2c9cf4a67844b6d528c5199&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-18T22:50:40.000Z"
       },
       {
         "title": "¿Más competencia para KFC y Popeyes? La marca estadounidense de pollo frito que mira al Perú",
@@ -95,15 +95,39 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/empresas/ni-kfc-ni-popeyes-la-cadena-estadounidense-de-pollo-frito-que-podria-llegar-al-peru-noticia/",
         "image": "https://gestion.pe/resizer/v2/CJFR5MLZC5HH3C6UYUCL6N5SIA.jpeg?auth=040fd56a61de2f45ac910e8f7b8db4c95b6abd30d6e7f53042640790eb9a8e95&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-18T19:18:04.000Z"
+        "publishedAt": "2026-12-18T22:18:00.000Z"
       },
       {
-        "title": "El Niño: se agilizará que concesionarias atiendan emergencia, pero solución enfrentaría riesgo",
-        "summary": "El último viernes el Gobierno de Keiko Fujimori promulgó un decreto legislativo más para “enfrentar” al fenómeno El Niño (FEN). Esta vez referido a las Asociaciones Público-Privadas (APP) y Proyectos en Activos (PA). Y aunque se valora el dispositivo legal, su fórmula ha generado dudas.",
+        "title": "Gobierno de Fujimori promulga Ley MAPE y dice “adiós” al Reinfo",
+        "summary": "El ministro del Minem, Guillermo Shinno, dijo: “A quienes insisten en operar al margen de la ley o en zonas prohibidas, le caerá todo el peso de la fiscalización y la ley penal sin escudos ni impunidad”.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-se-agilizara-que-concesionarias-en-peru-atiendan-emergencia-pero-solucion-enfrentaria-este-riesgo-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2URKPFVBKFFDHIJEVH4XMZ7PRA.png?auth=2545cd4e9dc8be2a52dfc51c334e766c96be9259e2c9cf4a67844b6d528c5199&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-18T18:52:00.000Z"
+        "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
+        "image": "https://gestion.pe/resizer/v2/GQWEAJAHKZBPXEWHAT6CO4PA7Q.jpg?auth=545461fad6f017cd4dfc7a47410da2d4b5896008d96d6a3a45b0d2f96e68bf89&smart=true&width=4954&height=3303",
+        "publishedAt": "2026-12-18T22:08:36.000Z"
+      },
+      {
+        "title": "¿Hay estrategia para facilitar la minería? Esto proponen los nuevos gobernadores regionales",
+        "summary": "Pese al peso de la minería, los planes de los nuevos gobernadores de las regiones mineras clave son limitados.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mineria-y-nuevos-gobernadores-hay-estrategia-para-facilitar-la-actividad-en-el-peru-esto-proponen-las-nuevas-autoridades-regionales-noticia/",
+        "image": "https://gestion.pe/resizer/v2/HBJV6SCCX5BX7BIC44LIF75CXM.jpg?auth=7a18e4e2f11ea7af81a77d9d30412bb803a90973f2c728c701fa1de0183a7ec5&smart=true&width=599&height=400",
+        "publishedAt": "2026-12-18T22:08:00.000Z"
+      },
+      {
+        "title": "Tipo de cambio hoy en el Perú: ¿en cuánto cerró el dólar este viernes 18 de diciembre?",
+        "summary": "El precio del dólar en el Perú registró una cotización de S/ 3,4770 al cierre de la jornada de este viernes 18 de diciembre, según los datos del Banco Central de Reserva del Perú (BCRP).",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-hoy-en-el-peru-en-cuanto-cerro-el-dolar-este-viernes-18-de-diciembre-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4TMT3KVFS5FWJEMF4HJHPFKSLI.jpg?auth=358eb9122a176b363c8ba7dc3522495689bf064b4feddc73010ebef6f81e7d2f&smart=true&width=1200&height=808",
+        "publishedAt": "2026-12-18T21:59:03.000Z"
+      },
+      {
+        "title": "Cambian al presidente del Banco de la Nación",
+        "summary": "Banco de la Nación: Erick Lahura es designado nuevo presidente, en reemplazo de Germán Boza.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/peru/politica/cambian-al-presidente-del-banco-de-la-nacion-noticia/",
+        "image": "https://gestion.pe/resizer/v2/SQ7VZSAJCBGQTCKAGEQIH33VFM.jpg?auth=38a828301cc9d7f2b51b7b82940b795f2fd3ef5253b36078c158c18642839a50&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-18T21:41:20.000Z"
       },
       {
         "title": "Diario Gestión refuerza su apuesta en YouTube: así será su parrilla completa el 2027",
@@ -111,39 +135,15 @@
         "source": "Gestión",
         "url": "https://gestion.pe/peru/diario-gestion-refuerza-su-apuesta-youtube-asi-sera-su-parrilla-completa-el-2027-horarios-y-programas-streaming-de-gestion-peru-noticia/",
         "image": "https://gestion.pe/resizer/v2/GS7HU3GLSBELXOM7KARTIX4WXY.jpg?auth=b041aee334d526b2a6359d151f194d483dca9b27411bc8ede506ddea4ee4da34&smart=true&width=2000&height=1200",
-        "publishedAt": "2026-12-18T18:32:22.000Z"
+        "publishedAt": "2026-12-18T21:26:16.000Z"
       },
       {
-        "title": "Mercados e indicadores – Hoy viernes 18 de diciembre",
-        "summary": "Para tomar las decisiones más acertadas de inversión, manténgase diariamente bien informado sobre el desempeño de las acciones de la plaza bursátil, de la variación de las principales variables del mercado financiero, así como de la evolución de los precios de los commodities. La cotización en el mercado de Londres el ",
+        "title": "Bosques Amazónicos eleva su capital a US$ 10 millones: ¿qué planes se ha trazado para 2027?",
+        "summary": "La empresa dedicada a proyectos de reforestación y conservación en la Amazonía aprobó un aumento de capital de S/ 14.85 millones, mediante nuevos aportes en efectivo y capitalización de créditos. La operación contempla la emisión de 14.85 millones de acciones con derecho a voto.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/mercados/mercados-e-indicadores-viernes-18-de-diciembre-2026-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CKBJCXWQXVCTXHZN5ZAGTM66RE.jpg?auth=c935a9816683dbd514d89311dedaf60293df727aefbd90da56a9830e4813f2eb&smart=true&width=1280&height=720",
-        "publishedAt": "2026-12-18T17:01:12.000Z"
-      },
-      {
-        "title": "Sube precio de papa y arroz: riesgo por El Niño preocupa en estas zonas",
-        "summary": "El fenómeno de El Niño (FEN) mantiene en vilo al agro peruano: según la última data del Instituto Nacional de Estadística e Informática (INEI), el sector cayó 1.53% a octubre de este año. Aunque la lista de productos afectados se engrosa con el pasar de los días, hay uno que ha causado preocupación en las últimas seman",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/precios-de-papa-y-arroz-los-cultivos-estrella-del-peru-para-consumo-interno-al-alza-riesgo-por-el-nino-preocupa-en-estas-zonas-noticia/",
-        "image": "https://gestion.pe/resizer/v2/KUDEZHRDPJH3VHB32J7PYP6TMY.jpg?auth=67f596d7656dcf0356de3db1171f9b8e2188c5b47164157b484ce7cfba6013ea&smart=true&width=937&height=625",
-        "publishedAt": "2026-12-18T16:51:00.000Z"
-      },
-      {
-        "title": "Economía peruana crecería 3% en 2026 y 2027: el golpe de El Niño en la ecuación",
-        "summary": "",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/economia-peruana-creceria-3-en-2026-y-2027-el-golpe-de-el-nino-en-la-ecuacion-noticia/",
-        "image": "https://gestion.pe/resizer/v2/TOSLPDVFFFGS5KLMLTJULXHHZM.jpg?auth=06ba3ef16db7f0655081bf0c0acdb187e9b1fe3edb5264a619e0d2ad0774a009&smart=true&width=1200&height=689",
-        "publishedAt": "2026-12-18T16:29:50.000Z"
-      },
-      {
-        "title": "Mina Arcata: Sierra Sun Group recibe aprobación ambiental para avanzar con exploraciones",
-        "summary": "La aprobación del octavo ITS de la unidad minera, ubicada en Arequipa, también contempla cambios en el sistema de despacho de concentrados, infraestructura para la contención de relaves y una nueva estación de combustible.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/sierra-sun-group-obtiene-luz-verde-para-habilitar-23-plataformas-de-perforacion-en-la-mina-arcata-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BQLWQRCHSBC4PL3D4VIFRD24EY.jpg?auth=3882663e64d29ed1766ca3ca8576b94ba7a00cecb5e6ea8657aa90b4408a1c84&smart=true&width=800&height=527",
-        "publishedAt": "2026-12-18T16:02:35.000Z"
+        "url": "https://gestion.pe/economia/empresas/bam-aprueba-aumento-de-capital-por-s-1485-millones-y-eleva-su-capital-social-a-s-10485-millones-noticia/",
+        "image": "https://gestion.pe/resizer/v2/BV6GK7N4HRDL5FE6QRUYEJU4F4.png?auth=2ae94eb893f0e3026d52419c49e701e9c1d7fef067656a93a20d4a44e604696e&smart=true&width=562&height=378",
+        "publishedAt": "2026-12-18T21:07:27.000Z"
       }
     ],
     "sociedad": [
@@ -204,12 +204,12 @@
         "publishedAt": "2026-09-20T07:00:00.000Z"
       },
       {
-        "title": "Elecciones en Piura: Pedro Alama plantea destrabar obras, reforzar la salud y mejorar la seguridad - Norte Sostenible",
-        "summary": "Elecciones en Piura: Pedro Alama plantea destrabar obras, reforzar la salud y mejorar la seguridad &nbsp;&nbsp; Norte Sostenible",
-        "source": "Norte Sostenible",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kMkgyOFQ3UzgzQUo2RmJmVnl3TGpOTE45eFFOWVYySkF1NFJKcXptcWtEdXRMdlBPUkNpMFdzT29TUDlpTTdfWFk2Q2lweEowLWFPVE9oS0xuLXZmRjRVT3IyM2RaQ19qOWh6VTRTX3dTNURIOHQwY1Bpb1dmUQ?oc=5",
+        "title": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP - PuntoEdu PUCP",
+        "summary": "Voz Universitaria abre un diálogo inédito entre jóvenes y el Congreso de la República en la PUCP &nbsp;&nbsp; PuntoEdu PUCP",
+        "source": "PuntoEdu PUCP",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXdMd3dYSHNqOVFWMzd5SURHRlVaUHVFQTFYaC1TWEItOG4wRll1Nm94eF9sbEpPcGtkTmJESnowMFB2SzNBZEpXX29LSEFPbHh6ZkdUM25oYWFRdDN3dkt1VUJhOGh4ejZqZHkwdFBTdHJyUmRuUDMtUjNKSVpTSThIRlo5QWluWEJtVi02Qi1IYXBxd1E2VUpLUnJTcjQ2MElRZV9KbkU4dDZqZFhyYS1RNWw4SVVtYW5DWlVkYUJGYjJHOGc?oc=5",
         "image": "",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
+        "publishedAt": "2026-09-11T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -351,7 +351,15 @@
         "source": "tvperu.gob.pe",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0hIX1k2b1F4RGlNMGlwR0U0UnJRTlNLRnZCRlRHeVFDM1JmUFN6X3BFN1N6cXZQSEJzRTlkc2F6NzB3MUdieHdFLWlMQm1aOHU3bnRvRDVvakpiNnZJVVJPSGlVLUx2bjJaaUplVkhZbDZocS15ODNJNEJnZ2c5UXl1bkpZdkZFY2lvSHc3Z0hoaXktaTlIdG5fT0JDOXVLMXhyTTM2Z0xERTdzSktTLU1PaDkxOVBkOG8wN0RaOWZjalk?oc=5",
         "image": "",
-        "publishedAt": "2026-12-17T23:00:00.000Z"
+        "publishedAt": "2026-12-18T22:31:00.000Z"
+      },
+      {
+        "title": "¿Por qué la IA en el Perú se queda en el piloto? - Forbes Perú",
+        "summary": "¿Por qué la IA en el Perú se queda en el piloto? &nbsp;&nbsp; Forbes Perú",
+        "source": "Forbes Perú",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM293WV9kSXg2QURycDkwMEVpWWswOFNyU1Nob0l4cUhyT1hVcnFSbEJudjFXOXVnQ1g3WGFvdVRQXzJCck11bjZlZEQ1eW5qc1FneUpsWnQxS3YtNW1BYkE2blBsTUhUaVZIclI2VFN2TXFKMmhTWmRBYzB2dEY4cGFjT1p2bGs4dUtERXVKZE0?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-18T16:33:58.000Z"
       },
       {
         "title": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) - Revista ProActivo",
@@ -360,14 +368,6 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWlGaWcwU2c5ZHJUMHNNeHpOdnBidUJ3WHRTYTRQU0F3YUk3NjY4UWlYU1NSZlBQRXgxOGlnQ3lKQnVqaV9OTl96R0ZieUQ4TW5sR3RzYjkxMjhaWVFCclpEb3Fndk50UzQtbE1nelpVLXZJOFNtaEJBeHQ0YVJwRmVRRUEtM21jYWVpLUo3OTJ3c0Fp?oc=5",
         "image": "",
         "publishedAt": "2026-12-16T17:37:28.000Z"
-      },
-      {
-        "title": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas - Infobae",
-        "summary": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVXpUXzdLNzZSZEtyU3hhdUIwWEw2SnhzdmVVQmhkNXJEYUx3TWRmRE9RMUtlT3lmc3RYbUxEUTVqNzJoakEzOGZEQV9neFFWVzZfNE5TcHlrTlRGdGpxM29GR1c5RHA3azNueTdza3ZxbUhMbkNXZmtHbTZrQ3ZDVmgzNTF3WFI5VnJ5dXZoWGJwZnd5YzZ2ZUlocjJpN25iU3NXMGpQTTZPcUhqa0M2MlBQQVNxaGJHa0JMYkhrY3BKSXRQSjFtUmRvSDdsOFd6X2NCZUtDUVhIb3dN0gH3AUFVX3lxTE9YWDU5TjRlX05jQTY1OVdVTjZvNmpsOFVXTXhPejM0aHlyc3RlR05DM3J1UWwtSmxkdkhtRjBXZWVaaWJ5b1JqN2hWLTJZT2JZaS01Y1RLQ3F0LWhlVHMzaXBTNklOYVBXMTVDRHFjLU0xYzd6aURtMV9ERjhrRFRHcWd5dnpTNzVIWWNKd01tMUR5SVZoSWdNazFhVE80NVc3ZFlTN0t4Wmpud281c0gyR0psemR6dE9sS0lxcjJ3VWZKNmNibW5BY0ROM2c4S3RKenc2dUM1OEJ6U0czS0RiZTBETlNmOF82Vm5aZ0pjS29tYW9sX2c?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T16:35:00.000Z"
       },
       {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
@@ -549,7 +549,7 @@
         "source": "Serperuano",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDhHUlpCZjdFSWJnWWNnUmI2dWx2TmtkdURrOXdYWEx5RFFlcE1CU1NLU0M5dndXQ2NxdHA5WGZRNE5VMzRsNlNOeW9CY1lDN19RUzU0SDJ1VTFyYWZUMEpBcm9TRWNMT2dvX0xqd0lfVHN4cG1hc0l2NnJ2QnJ5V0E4Nk5RZFZrejZleE1vZHhnT1ZPVTY3ZGRpaE90cnZneG5UcWN3Vjl2S3JRNFRHalRUYThUUFpx?oc=5",
         "image": "",
-        "publishedAt": "2026-12-09T23:22:53.000Z"
+        "publishedAt": "2026-12-09T08:00:00.000Z"
       },
       {
         "title": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado - RPP Noticias",
