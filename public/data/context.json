@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:46:52.759Z",
+  "generatedAt": "2026-12-18T02:15:16.800Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,12 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
-        "summary": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
+        "title": "Martha Moyano jura como ministra de Desarrollo e Inclusión Social",
+        "summary": "La senadora Martha Moyano, de Fuerza Popular, juró en el cargo de ministra de Desarrollo e Inclusión Social este jueves. Moyano sucede a Maritza Canales, quien presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori por motivos de salud.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/DMSJLIAFEJBGZFM2ARL2HYGZ4U.jpg?auth=a4202bcf94b93833d335901a7fe2c63368ef16492f50a333bebdde3a198768b8&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-17T21:33:50.000Z"
+        "url": "https://elcomercio.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/KWREE25PMNEQLCC4Q5C7B63TKI.jpg?auth=2656fdb62abc4240ea54acecc34ca3cdd9c9d75dfab57d50a01ad8b62449bc3a&smart=true&width=818&height=475",
+        "publishedAt": "2026-12-18T02:12:21.000Z"
       },
       {
         "title": "Heber López: Informe final de Comisión de Ética recomienda suspender 120 días a diputado",
@@ -37,7 +37,31 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/YHW7MKSEWFEULO33YZSIREFEMQ.jpg?auth=b77f636abd4c5b9423acabe37b29e67100576326ab93b66d53e3b45befff3f03&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T21:32:53.000Z"
+        "publishedAt": "2026-12-18T01:27:05.000Z"
+      },
+      {
+        "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
+        "summary": "La ministra de Desarrollo e Inclusión Social, Maritza Canales, presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/DMSJLIAFEJBGZFM2ARL2HYGZ4U.jpg?auth=a4202bcf94b93833d335901a7fe2c63368ef16492f50a333bebdde3a198768b8&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-17T23:33:00.000Z"
+      },
+      {
+        "title": "Roberto Sánchez en el banquillo: PJ inicia este viernes juicio en su contra por presunta falsa declaración de aportes",
+        "summary": "El Poder Judicial iniciará juicio oral contra Roberto Sánchez, por presunta falsa declaración en la información sobre aportes de campaña e información financiera partidaria ante la Onpe.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/roberto-sanchez-en-el-banquillo-pj-inicia-juicio-en-su-contra-por-presunta-falsa-declaracion-de-aportes-los-detalles-del-caso-audiencia-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/JFTQH4MYPFAVBCQO7TDQLZ65OU.jpg?auth=0ad4c024f6388bd1950d09b267511c0929a8ddd7da97d38bfdedf50ee355fbfc&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-17T23:32:00.000Z"
+      },
+      {
+        "title": "Caso María Cordero: PJ condena a tres años de prisión suspendida a extrabajador del Congreso acusado de ser su cómplice",
+        "summary": "El Poder Judicial condenó a tres años de prisión suspendida a Braden Paredes, extrabajador del Congreso de la República acusado de ser cómplice de la exparlamentaria María Cordero, quien afronta un proceso penal por el presunto recorte de sueldos a los funcionarios de su despacho, caso conocido como ‘Mochasueldos’.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/justicia/caso-maria-cordero-poder-judicial-condena-a-tres-anos-de-prision-suspendida-a-extrabajador-del-congreso-acusado-de-ser-su-complice-mochasueldos-braden-paredes-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/F56WRYWZMJFEBIWL5WGPAOKIRU.jpg?auth=4c074e775bd0308dcb603d75adc41a450df40c098da73bb42bb68f69a188ceb4&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-17T22:44:19.000Z"
       },
       {
         "title": "Ministro Marco Vinelli: “Siempre va a existir riesgo [de racionar agua], depende de la magnitud del evento”",
@@ -54,33 +78,33 @@
         "url": "https://elcomercio.pe/politica/heber-lopez-acepta-pena-suspendida-de-cinco-meses-por-manejar-ebrio-segun-acuerdo-de-terminacion-anticipada-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/CXWB74GMXVG55M26AR7TOX3ZIY.jpg?auth=855ea3a5b920419de63f73ee91ad8520d9d57812c572dcd4a8475f5620629fe5&smart=true&width=1200&height=647",
         "publishedAt": "2026-12-17T21:32:25.000Z"
-      },
-      {
-        "title": "Roberto Sánchez en el banquillo: PJ inicia este viernes juicio en su contra por presunta falsa declaración de aportes",
-        "summary": "El Poder Judicial iniciará juicio oral contra Roberto Sánchez, por presunta falsa declaración en la información sobre aportes de campaña e información financiera partidaria ante la Onpe.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/roberto-sanchez-en-el-banquillo-pj-inicia-juicio-en-su-contra-por-presunta-falsa-declaracion-de-aportes-los-detalles-del-caso-audiencia-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/JFTQH4MYPFAVBCQO7TDQLZ65OU.jpg?auth=0ad4c024f6388bd1950d09b267511c0929a8ddd7da97d38bfdedf50ee355fbfc&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T21:32:03.000Z"
-      },
-      {
-        "title": "Martín Vizcarra: PJ reprograma para este viernes anuncio sobre condena a 14 años de cárcel por corrupción",
-        "summary": "La Tercera Sala Penal de Apelaciones Nacional anunció que su decisión, sobre el futuro legal del vacado exmandatario por el Caso Lomas de Ilo y Hospital de Moquegua, lo anunciará el jueves 17 de diciembre.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/5E2DXFYEXFDXNMHX6Q3ZRMSQXY.jpg?auth=39aab2bcc9b7de58f5a28c72f6ec4eac021c991435a6f26bc293e0498279b6cf&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-17T21:22:24.000Z"
-      },
-      {
-        "title": "Keiko Fujimori y su homólogo de la República de Corea concretan 12 acuerdos de cooperación y brindan pronunciamiento",
-        "summary": "El presidente de la República de Corea, Lee Jae Myung, se reunirá este jueves 17 con la jefa del Estado, Keiko Fujimori, en Palacio de Gobierno, como parte de su visita oficial al Perú.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/presidente-de-la-republica-de-corea-se-reune-con-keiko-fujimori-en-palacio-de-gobierno-que-actividades-cumplira-durante-su-visita-al-peru-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/HCHRO5K4P5B6PMG5BW3YGXW6VQ.jpeg?auth=d8e1eedb8284c1d502002bf68d4645ff73323e5f131322e2684b32f729821467&smart=true&width=1280&height=853",
-        "publishedAt": "2026-12-17T20:47:25.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "El Niño “acorrala” a Lima: lo que recibirán los nuevos alcaldes en plena emergencia",
+        "summary": "El escenario de lluvias para diciembre a febrero del Cenepred ubica a 21 de los 50 distritos de Lima y el Callao en riesgo alto o muy alto de inundación. Dos quedan en la categoría más crítica.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-pone-en-jaque-a-lima-esto-es-lo-que-recibiran-los-nuevos-alcaldes-en-plena-emergencia-asi-se-ve-el-relevo-municipal-noticia/",
+        "image": "https://gestion.pe/resizer/v2/TM4BWVOWVNBH7DSRINQOR5GUS4.jpg?auth=c548f8cd0b456307240f052498da26fe9ede1729014d38738a7a49f1c5d1d026&smart=true&width=500&height=333",
+        "publishedAt": "2026-12-18T01:17:16.000Z"
+      },
+      {
+        "title": "Utilidades, licencias y feriados, los cambios laborales que podrían aprobarse el 2027",
+        "summary": "Conozca cuatro medidas laborales que podrían tener luz verde el próximo año.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/utilidades-licencias-y-feriados-los-cambios-laborales-que-podrian-aprobarse-el-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/XGXFXE6YANA5ZGZXFLNOFKY3VA.jpeg?auth=ec257eced7983f74b8d45f2704a923c9c7180dc64ec6aa6b3017168b2e1e6bc5&smart=true&width=1600&height=900",
+        "publishedAt": "2026-12-17T23:36:43.000Z"
+      },
+      {
+        "title": "Liderazgo fraccional en Perú: cómo funciona el modelo y cuánto puede ahorrar una empresa",
+        "summary": "Acceder a ejecutivos con experiencia representa un desafío para muchas pequeñas y medianas empresas. Contratar a un CEO, un director de operaciones o un gerente comercial a tiempo completo implica asumir remuneraciones y costos laborales que no todos los negocios pueden afrontar. Ante ello, el liderazgo fraccional prop",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/liderazgo-fraccional-en-peru-en-que-consiste-y-cuanto-puede-llegar-a-ahorrar-una-empresa-la-propuesta-de-latam-fractional-noticia/",
+        "image": "https://gestion.pe/resizer/v2/AYSHN4JA25DRLJZYQ3VWDOPJJ4.jpg?auth=a54c5dffbaa949179cd5a5b4f51889d957a1b7a543eb07bf9d52a10f7f8111e1&smart=true&width=2000&height=1335",
+        "publishedAt": "2026-12-17T23:05:00.000Z"
+      },
       {
         "title": "Más de 252,000 personas buscan empleo en Lima: ¿qué errores pueden dificultar su contratación?",
         "summary": "Más de 25,700 personas buscaban activamente empleo en Lima Metropolitana entre septiembre y noviembre de 2026, pese a que la tasa de desempleo descendió a 3.9%, según datos del Instituto Nacional de Estadística e Informática (INEI) citados por Trust Consulting.",
@@ -120,30 +144,6 @@
         "url": "https://gestion.pe/economia/empresas/de-drones-a-satelites-los-negocios-que-lockheed-martin-e-iceye-buscan-desarrollar-en-peru-noticia/",
         "image": "https://gestion.pe/resizer/v2/4IUYSGCYOBC5XHYR7RDMXMVNR4.jpg?auth=8a6d43454b681239cffc0a07ab160e907dbcdd8fb58121a38cf8b73b98f29a64&smart=true&width=1200&height=800",
         "publishedAt": "2026-12-17T21:17:03.000Z"
-      },
-      {
-        "title": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
-        "summary": "Las denuncias por estafas en el Perú superarían las 40 mil este año, en un contexto en el que los ciberdelincuentes recurren a herramientas de inteligencia artificial (IA) para perfeccionar sus métodos de engaño y suplantar la identidad de personas y empresas, de acuerdo con Zerodays.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/estafas-en-peru-superarian-las-40-mil-denuncias-en-2026-como-opera-el-fraude-con-ia-noticia/",
-        "image": "https://gestion.pe/resizer/v2/JT7DMZ7EZRDI5E2GY2ZHLCGVFU.jpg?auth=97bb01f11e7a2ecb3aa69390916146916b21fd578278ada2dc709fe5727a38e1&smart=true&width=9728&height=6656",
-        "publishedAt": "2026-12-17T21:09:31.000Z"
-      },
-      {
-        "title": "Clínica San Pablo, Aranwa y un nuevo mall: Surco alista inversiones por US$ 580 millones",
-        "summary": "Arturo Bobbio, alcalde electo de Surco, y Carlos Bruce, actual burgomaestre, detallan en entrevista con Gestión las inversiones previstas por cerca de US$ 580 millones, los proyectos que quedan encaminados y los cambios que marcarán el desarrollo urbano del distrito durante la nueva gestión.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/surco-proyecta-inversiones-privadas-por-cerca-de-us-580-millones-para-2027-que-proyectos-vienen-noticia/",
-        "image": "https://gestion.pe/resizer/v2/5PR5VVJB2BHBDDL32GMZEN7DZE.JPG?auth=0056a8575dd74963f62d146a98ec50ef5e63f5032b1c7782c65249194831edcd&smart=true&width=864&height=565",
-        "publishedAt": "2026-12-17T20:47:18.000Z"
-      },
-      {
-        "title": "Tambo alcanza las 1,000 tiendas en Perú: ¿cuánto creció su red de locales en 2026?",
-        "summary": "La cadena peruana de tiendas de conveniencia Tambo alcanzó los 1,000 establecimientos a nivel nacional tras inaugurar un nuevo local en Chorrillos a puertas de terminar el 2026. La compañía, perteneciente al grupo Lindcorp, inició operaciones en 2015 y actualmente tiene presencia en siete regiones del país. ¿Cuántas ti",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/tambo-la-cadena-de-tiendas-de-conveniencia-de-lindcorp-alcanza-las-1000-tiendas-tras-sumar-230-locales-a-su-red-noticia/",
-        "image": "https://gestion.pe/resizer/v2/QNH6DXAR2FE6BHOLJ3W5MIA7AQ.png?auth=42e278af8acbc9d4b9c5cadc67bf13caf9ddc4fafa129b79be70650ae980a39b&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-17T20:43:02.000Z"
       }
     ],
     "sociedad": [
@@ -346,22 +346,6 @@
     ],
     "ia": [
       {
-        "title": "Genius Mining AI: IA espacial para minería autónoma en Perú - El Ecosistema Startup",
-        "summary": "Genius Mining AI: IA espacial para minería autónoma en Perú &nbsp;&nbsp; El Ecosistema Startup",
-        "source": "El Ecosistema Startup",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHlHaGpHUUQ2NE5KWFRLREl5QW9NWktpc2o4NENBZEVLLWhiUk5OYzcwd01XT0ZjSVByeUtyN295MXJXOHMzdmxaeTU4TmNRemRhMzE5NnhUUERHU1JOTzdFVmI5ek5VbmRIUllaS3lKeDRNNWJLQk5BZXpIbGRiRzhpV3hiVzl6WUJpTGk0cUlUNTQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T19:21:48.000Z"
-      },
-      {
-        "title": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) - Revista ProActivo",
-        "summary": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWlGaWcwU2c5ZHJUMHNNeHpOdnBidUJ3WHRTYTRQU0F3YUk3NjY4UWlYU1NSZlBQRXgxOGlnQ3lKQnVqaV9OTl96R0ZieUQ4TW5sR3RzYjkxMjhaWVFCclpEb3Fndk50UzQtbE1nelpVLXZJOFNtaEJBeHQ0YVJwRmVRRUEtM21jYWVpLUo3OTJ3c0Fp?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T17:37:28.000Z"
-      },
-      {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
         "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
         "source": "Facebook",
@@ -408,6 +392,22 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRMYzFIbk9JQmI5Vmktc2dDS29MVnJTZkJFdEZsLWNuaXplNUNDU3JsZ3VoUmNmNGlCbkUwOUFwMERHdzlibWIxWmExSjNfdjJ0U0dfS1piXzBWTmZ3TDQ1ZkxlOTJtQld0QmNmZ2NkbVA2bHN2TURlWFhjU2s2cldSTTJOSEHSAYwBQVVfeXFMUEpGRjBXUHBjaWE4aTdTelNMWVFibnU2Tk4yeHBxT09QWDVJSlYzejJ1WDEzMVJuNWJGQjVubWd5Z0VWQ1hvOTV3ZEFiQ0JiV2RTcXJROXg4S3VocU9MWjlkTGJwcUl2VlNiN3RPYjZKU0stanRPV1BKMm1YUURfQkpMVGN5LU43RFBGNlM?oc=5",
         "image": "",
         "publishedAt": "2026-12-09T23:01:36.000Z"
+      },
+      {
+        "title": "Autoequipo implementa tecnología AI-BSD en cargadores frontales Holcim Perú - Rumbo Minero",
+        "summary": "Autoequipo implementa tecnología AI-BSD en cargadores frontales Holcim Perú &nbsp;&nbsp; Rumbo Minero",
+        "source": "Rumbo Minero",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWZON21hYXAzeGs5MWpya2JjZ3dRaEVhdkFQWmdUWlNKV0NBX1RVS2VSVFpxbnJKd21UUHAyTExJX2pPT1FmVFRjcHN2X2lhN3VJYzlVNTlMUGk1bHplbmVDb1dIYzJLeVJCZWtnMjN5Q3RzTkVlSWk1Yk9nSUJYWU4wdTJSVC15c01FdzZackx1QUxwQWVYQjdn?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-07T08:00:00.000Z"
+      },
+      {
+        "title": "IA peruana busca anticipar dengue con cuatro semanas - La República",
+        "summary": "IA peruana busca anticipar dengue con cuatro semanas &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRE9oekc4M0R5OEdiUnR0OUx3WDkyMmI1RENWNEMzV2tPd0p5Wk16Z1VXS3BPUzR3bzFJUGttTTNvNEJpeWpRV25sX3BjSkV5Rm9tUEZvUzA2VGFnZXBLNk1qWUdiaFkwZ1FnaHhldnlEd3dVdENNS2lOa0YxZF95Z2Z0OXAxeEplblJ0aEVpalVFMnBseHBEdC1Jd0VuRDc5emV1RC1WZUN3ZXluYm5TTjVWNDh5cHBuX1BWelcwRHV6RzJXTWNPWkZmSDZKSkdvQTh0SjBVMmhBY2NieHRQM2NyUVlidVRreTVtU3hWX1NKSzJDd3dlek03QQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-02T20:02:37.000Z"
       }
     ],
     "tendencias": [
