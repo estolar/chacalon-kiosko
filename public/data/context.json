@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T02:15:16.800Z",
+  "generatedAt": "2026-12-18T08:15:24.840Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,20 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
+        "title": "Cinco testigos acusan a Heber López de darse a la fuga durante intervención policial: Los detalles que dieron a la Comisión de Ética",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/cinco-testigos-acusan-a-heber-lopez-de-darse-a-la-fuga-durante-intervencion-policial-los-detalles-que-dieron-a-la-comision-de-etica-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FOI7INI32JGATGHEUPZBDFRRJM.jpg?auth=1483da43fcfe770ce6e945cb759b3c27e3d10b930b383eb4c94b23afb472e571&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-18T05:01:00.000Z"
+      },
+      {
         "title": "Martha Moyano jura como ministra de Desarrollo e Inclusión Social",
         "summary": "La senadora Martha Moyano, de Fuerza Popular, juró en el cargo de ministra de Desarrollo e Inclusión Social este jueves. Moyano sucede a Maritza Canales, quien presentó su carta de renuncia al cargo ante la presidenta Keiko Fujimori por motivos de salud.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/KWREE25PMNEQLCC4Q5C7B63TKI.jpg?auth=2656fdb62abc4240ea54acecc34ca3cdd9c9d75dfab57d50a01ad8b62449bc3a&smart=true&width=818&height=475",
-        "publishedAt": "2026-12-18T02:12:21.000Z"
+        "image": "https://elcomercio.pe/resizer/v2/RPPK4IR62BBJPKR7KQ5HGLDAQY.jpg?auth=331681bed7ced75c9a2e49c3ff55f2a424993c114cf88f41a398ae43e0dc5171&smart=true&width=799&height=533",
+        "publishedAt": "2026-12-18T02:47:09.000Z"
       },
       {
         "title": "Heber López: Informe final de Comisión de Ética recomienda suspender 120 días a diputado",
@@ -70,24 +78,24 @@
         "url": "https://elcomercio.pe/politica/entrevista-marco-vinelli-ministro-de-desarrollo-agrario-y-riego-siempre-va-a-existir-riesgo-de-racionar-agua-depende-de-la-magnitud-del-evento-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/2TYUJVKOXJDY5MQAS3B725EDTY.jpg?auth=20b4b79a240d3f7ab15eaf6f897483816d6b547421e4e2f9a6195c084593b477&smart=true&width=1600&height=1067",
         "publishedAt": "2026-12-17T21:32:35.000Z"
-      },
-      {
-        "title": "Heber López acepta pena suspendida de cinco meses por manejar ebrio, según acuerdo de terminación anticipada",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/heber-lopez-acepta-pena-suspendida-de-cinco-meses-por-manejar-ebrio-segun-acuerdo-de-terminacion-anticipada-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/CXWB74GMXVG55M26AR7TOX3ZIY.jpg?auth=855ea3a5b920419de63f73ee91ad8520d9d57812c572dcd4a8475f5620629fe5&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-17T21:32:25.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Proyecto “7 regiones” de Cálidda: primeras conexiones de gas saldrán entre 18 y 24 meses",
+        "summary": "¿Cuánto más subirá las tarifas del combustible en Lima y Callao para que en esas regiones del interior paguen menos? Esto estima Calidda, que ejecutará el proyecto.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/proyecto-7-regiones-primeras-conexiones-del-gas-natural-saldran-entre-18-a-24-meses-noticia/",
+        "image": "https://gestion.pe/resizer/v2/WUKWGVYAHZDKZP4HWSDBIYQJEQ.jpg?auth=5176a421492cdc948ae87b9ab4bf21dce62adca0e776fde202eb0dd4f2fd50a0&smart=true&width=1200&height=795",
+        "publishedAt": "2026-12-18T04:40:00.000Z"
+      },
       {
         "title": "El Niño “acorrala” a Lima: lo que recibirán los nuevos alcaldes en plena emergencia",
         "summary": "El escenario de lluvias para diciembre a febrero del Cenepred ubica a 21 de los 50 distritos de Lima y el Callao en riesgo alto o muy alto de inundación. Dos quedan en la categoría más crítica.",
         "source": "Gestión",
         "url": "https://gestion.pe/economia/el-nino-pone-en-jaque-a-lima-esto-es-lo-que-recibiran-los-nuevos-alcaldes-en-plena-emergencia-asi-se-ve-el-relevo-municipal-noticia/",
         "image": "https://gestion.pe/resizer/v2/TM4BWVOWVNBH7DSRINQOR5GUS4.jpg?auth=c548f8cd0b456307240f052498da26fe9ede1729014d38738a7a49f1c5d1d026&smart=true&width=500&height=333",
-        "publishedAt": "2026-12-18T01:17:16.000Z"
+        "publishedAt": "2026-12-18T03:17:00.000Z"
       },
       {
         "title": "Utilidades, licencias y feriados, los cambios laborales que podrían aprobarse el 2027",
@@ -120,14 +128,6 @@
         "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-hoy-en-peru-en-cuanto-cerro-el-dolar-este-jueves-17-de-diciembre-noticia/",
         "image": "https://gestion.pe/resizer/v2/XZB24LCHDRFRTAHUA4PWALJSWA.png?auth=273fa6d507a42b2165c48098d541cf7a1da537c1a4bc5dfb2044d0d424e9b565&smart=true&width=1300&height=800",
         "publishedAt": "2026-12-17T22:23:48.000Z"
-      },
-      {
-        "title": "Proyecto 7 regiones: primeras conexiones del gas natural saldrán entre 18 a 24 meses",
-        "summary": "¿Cuánto más subirá las tarifas del combustible en Lima y Callao para que en esas regiones del interior paguen menos? Esto estima Calidda, que ejecutará el proyecto.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/proyecto-7-regiones-primeras-conexiones-del-gas-natural-saldran-entre-18-a-24-meses-noticia/",
-        "image": "https://gestion.pe/resizer/v2/WUKWGVYAHZDKZP4HWSDBIYQJEQ.jpg?auth=5176a421492cdc948ae87b9ab4bf21dce62adca0e776fde202eb0dd4f2fd50a0&smart=true&width=1200&height=795",
-        "publishedAt": "2026-12-17T22:08:00.000Z"
       },
       {
         "title": "Solo 5 de cada 100 convocatorias laborales aceptan a profesionales sin experiencia",
@@ -346,6 +346,14 @@
     ],
     "ia": [
       {
+        "title": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas - Infobae",
+        "summary": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVXpUXzdLNzZSZEtyU3hhdUIwWEw2SnhzdmVVQmhkNXJEYUx3TWRmRE9RMUtlT3lmc3RYbUxEUTVqNzJoakEzOGZEQV9neFFWVzZfNE5TcHlrTlRGdGpxM29GR1c5RHA3azNueTdza3ZxbUhMbkNXZmtHbTZrQ3ZDVmgzNTF3WFI5VnJ5dXZoWGJwZnd5YzZ2ZUlocjJpN25iU3NXMGpQTTZPcUhqa0M2MlBQQVNxaGJHa0JMYkhrY3BKSXRQSjFtUmRvSDdsOFd6X2NCZUtDUVhIb3dN0gH3AUFVX3lxTE9YWDU5TjRlX05jQTY1OVdVTjZvNmpsOFVXTXhPejM0aHlyc3RlR05DM3J1UWwtSmxkdkhtRjBXZWVaaWJ5b1JqN2hWLTJZT2JZaS01Y1RLQ3F0LWhlVHMzaXBTNklOYVBXMTVDRHFjLU0xYzd6aURtMV9ERjhrRFRHcWd5dnpTNzVIWWNKd01tMUR5SVZoSWdNazFhVE80NVc3ZFlTN0t4Wmpud281c0gyR0psemR6dE9sS0lxcjJ3VWZKNmNibW5BY0ROM2c4S3RKenc2dUM1OEJ6U0czS0RiZTBETlNmOF82Vm5aZ0pjS29tYW9sX2c?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-16T16:35:00.000Z"
+      },
+      {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
         "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
         "source": "Facebook",
@@ -400,14 +408,6 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWZON21hYXAzeGs5MWpya2JjZ3dRaEVhdkFQWmdUWlNKV0NBX1RVS2VSVFpxbnJKd21UUHAyTExJX2pPT1FmVFRjcHN2X2lhN3VJYzlVNTlMUGk1bHplbmVDb1dIYzJLeVJCZWtnMjN5Q3RzTkVlSWk1Yk9nSUJYWU4wdTJSVC15c01FdzZackx1QUxwQWVYQjdn?oc=5",
         "image": "",
         "publishedAt": "2026-12-07T08:00:00.000Z"
-      },
-      {
-        "title": "IA peruana busca anticipar dengue con cuatro semanas - La República",
-        "summary": "IA peruana busca anticipar dengue con cuatro semanas &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRE9oekc4M0R5OEdiUnR0OUx3WDkyMmI1RENWNEMzV2tPd0p5Wk16Z1VXS3BPUzR3bzFJUGttTTNvNEJpeWpRV25sX3BjSkV5Rm9tUEZvUzA2VGFnZXBLNk1qWUdiaFkwZ1FnaHhldnlEd3dVdENNS2lOa0YxZF95Z2Z0OXAxeEplblJ0aEVpalVFMnBseHBEdC1Jd0VuRDc5emV1RC1WZUN3ZXluYm5TTjVWNDh5cHBuX1BWelcwRHV6RzJXTWNPWkZmSDZKSkdvQTh0SjBVMmhBY2NieHRQM2NyUVlidVRreTVtU3hWX1NKSzJDd3dlek03QQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-02T20:02:37.000Z"
       }
     ],
     "tendencias": [
