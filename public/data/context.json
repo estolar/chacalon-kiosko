@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T15:52:33.039Z",
+  "generatedAt": "2026-12-19T19:48:05.681Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,28 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Heber, frena!, una crónica de Fernando Vivas sobre el diputado detenido por manejar ebrio",
+        "title": "Heber López pide a Comisión de Ética reconsiderar suspensión de 120 días",
+        "summary": "La defensa legal del diputado Heber López presentó un recurso de reconsideración ante la Comisión de Ética Parlamentaria de la Cámara de Diputados para solicitar la revisión del informe final que recomienda su suspensión por 120 días de legislatura. El documento, suscrito por los abogados Elio Riera Garro y Juan José C",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/heber-lopez-pide-a-comision-de-etica-reconsiderar-suspension-de-120-dias-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/HCCWGODPIJH4ZAEJF4TA2ZBUEU.jpeg?auth=19949d9679707a48f1d6c8abaaffe6e7f32930f33664d353bddbb9084a6b88b2&smart=true&width=1280&height=853",
+        "publishedAt": "2026-12-19T17:19:53.000Z"
+      },
+      {
+        "title": "¡Heber, frena!, una crónica de Fernando Vivas sobre el diputado detenido por manejar ebrio",
         "summary": "El diputado de Obras, Heber López, no solo provocó un choque estando ebrio, sino una ampliación de legislatura para que la Comisión de Ética evalúe su caso y el pleno lo juzgue.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/heber-frena-una-cronica-de-fernando-vivas-sobre-el-diputado-detenido-por-manejar-y-chocar-su-vehiculo-en-estado-de-ebriedad-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/65P4X7L5AZDDTH322YSDTH7RC4.jpg?auth=5d844252057f76a1dacc51b5b5b40e1d095d0a70429f5e42441f0f28bec2c82c&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-19T15:03:00.000Z"
+        "publishedAt": "2026-12-19T16:43:42.000Z"
+      },
+      {
+        "title": "Heber López: Cámara de Diputados convoca a pleno el 21 de diciembre para debatir suspensión de 120 días",
+        "summary": "La Oficialía Mayor de la Cámara de Diputados citó a los legisladores para una sesión del Pleno programada para el lunes 21 de diciembre al mediodía. El único punto en la agenda del día será el informe final de la Comisión de Ética Parlamentaria que solicita suspender por 120 días al diputado Heber López, integrante de ",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/heber-lopez-camara-de-diputados-convoca-a-pleno-el-21-de-diciembre-para-debatir-suspension-de-120-dias-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/75L7SI7WTNHXNDAII2CESV3D3E.jpg?auth=2e6532c275f568e53909e412c43b1105c1bef886c101204f1bee6bb8ab0f94e3&smart=true&width=1250&height=735",
+        "publishedAt": "2026-12-19T16:10:44.000Z"
       },
       {
         "title": "Heber López: suspensión de 120 días pasa a manos del pleno de Diputados, ¿cuántas faltas éticas cometió?",
@@ -62,91 +78,83 @@
         "url": "https://elcomercio.pe/politica/reinfo-tribunal-constitucional-declara-inconstitucional-ley-que-ampliaba-registro-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/QPMR2U7J7JD63MSZPORMAMQIHQ.png?auth=415d0c0eab1e7d1983ea36d4d40af9dc50c6b77f718b560dfaf819fdd5795116&smart=true&width=2404&height=1370",
         "publishedAt": "2026-12-19T14:53:13.000Z"
-      },
-      {
-        "title": "¡Yo manejo!",
-        "summary": "‘Mordaga’, aclarémoslo de una vez, quiere decir borrachera, mona, tranca. Lo que pasa es que cuando se habla de un congresista local, por una cuestión de coherencia, uno se siente tentado a recurrir a un vocabulario truculento. Nuestros parlamentarios, ya se sabe, nunca abren una investigación; siempre la ‘aperturan’. ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/yo-manejo-por-mario-ghibellini-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/YYMVBJGXTRENHBXTKQNBBLSVUE.jpg?auth=d2732dd8808d7f7b47b18bdd1d958c72890816fd1b3956175625448dbffc1b9e&smart=true&width=1198&height=646",
-        "publishedAt": "2026-12-19T05:35:00.000Z"
-      },
-      {
-        "title": "Revolución en salud",
-        "summary": "El ministro Luis Dyer está llevando a cabo una reingeniería total del sector salud por etapas que, si funciona, revolucionará el servicio para la gente.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/revolucion-en-salud-por-jaime-de-althaus-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/6U5NANGXMRDXVKXJMAKMPBM25I.jpg?auth=19f010779698f224effa74055ab167e425cd9b44ff6b851cbe14dece5e59dee7&smart=true&width=1201&height=637",
-        "publishedAt": "2026-12-19T05:30:00.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Hogares peruanos moderan sus gastos con tarjeta, ¿qué compras se redujeron?",
-        "summary": "En noviembre, los hogares redujeron fuertemente su ritmo de consumo en noviembre en medio del mayor incremento de precios en 3 años.",
+        "title": "Cambian al presidente del Banco de la Nación",
+        "summary": "Banco de la Nación: Erick Lahura es designado nuevo presidente, en reemplazo de Germán Boza.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/hogares-peruanos-moderan-sus-gastos-con-tarjeta-de-credito-o-debito-en-noviembre-que-compras-se-redujeron-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CDVYN7GXRFGTFFODTRGOUC32E4.jpg?auth=739e679cd78af4631946f224c24f659d86141fe7ac6e96cdea3d52f855a2051d&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-19T15:17:00.000Z"
+        "url": "https://gestion.pe/peru/politica/cambian-al-presidente-del-banco-de-la-nacion-noticia/",
+        "image": "https://gestion.pe/resizer/v2/SQ7VZSAJCBGQTCKAGEQIH33VFM.jpg?auth=38a828301cc9d7f2b51b7b82940b795f2fd3ef5253b36078c158c18642839a50&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-19T18:52:37.000Z"
       },
       {
-        "title": "Mercados e indicadores – viernes 18 de diciembre",
-        "summary": "Para tomar las decisiones más acertadas de inversión, manténgase diariamente bien informado sobre el desempeño de las acciones de la plaza bursátil, de la variación de las principales variables del mercado financiero, así como de la evolución de los precios de los commodities. La cotización en el mercado de Londres el ",
+        "title": "Quiet ambition: 4 de cada 10 candidatos dudan antes de asumir una jefatura",
+        "summary": "La tendencia conocida como Quiet Ambition, refleja una nueva concepción del éxito laboral: crecer y alcanzar objetivos profesionales sin que ello implique necesariamente sacrificar el bienestar, la vida familiar o los proyectos personales.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/mercados/mercados-e-indicadores-viernes-18-de-diciembre-2026-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CKBJCXWQXVCTXHZN5ZAGTM66RE.jpg?auth=c935a9816683dbd514d89311dedaf60293df727aefbd90da56a9830e4813f2eb&smart=true&width=1280&height=720",
-        "publishedAt": "2026-12-19T15:00:00.000Z"
+        "url": "https://gestion.pe/economia/management-empleo/quiet-ambition-4-de-cada-10-candidatos-dudan-antes-de-asumir-una-jefatura-noticia/",
+        "image": "https://gestion.pe/resizer/v2/32UCDPK4AVFO3DJBTHW5UYMW6A.png?auth=ff51135828c5e7e28e0725a986ac24820185125abeaa6a55120970ea7850bf71&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-19T18:26:59.000Z"
       },
       {
-        "title": "Créditos: ¿las empresas afectadas por El Niño necesitarán de un nuevo ‘Reactiva’?",
-        "summary": "Se estima que El Niño alcanzará su mayor intensidad en el primer trimestre del 2027.",
+        "title": "Diario Gestión refuerza su apuesta en YouTube: así será su parrilla completa el 2027",
+        "summary": "Diario Gestión refuerza su apuesta en Youtube con programas streaming. Diálogos, Líderes sin guion, Expertos Responden, Bajo La Lupa, Ojo con Esto, Caso de Estudio, La Nota del Día y Top 5 noticias forman parte de la parrilla.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/creditos-las-empresas-afectadas-por-el-nino-necesitaran-de-un-nuevo-reactiva-noticia/",
-        "image": "https://gestion.pe/resizer/v2/IKYBSGH36FC2FAITZRRGD25ODY.jpg?auth=41b0b3dd4dd4465b3e06971397b596b8de920fe5bc1f7d0c41e1a7818231c538&smart=true&width=1174&height=668",
-        "publishedAt": "2026-12-19T14:38:33.000Z"
+        "url": "https://gestion.pe/peru/diario-gestion-refuerza-su-apuesta-youtube-asi-sera-su-parrilla-completa-el-2027-horarios-y-programas-streaming-de-gestion-peru-noticia/",
+        "image": "https://gestion.pe/resizer/v2/GS7HU3GLSBELXOM7KARTIX4WXY.jpg?auth=b041aee334d526b2a6359d151f194d483dca9b27411bc8ede506ddea4ee4da34&smart=true&width=2000&height=1200",
+        "publishedAt": "2026-12-19T17:33:46.000Z"
       },
       {
-        "title": "El Niño extraordinario le restaría 2.3 puntos al crecimiento del Perú en 2026 y 2027",
-        "summary": "En la presentación del último reporte de inflación del 2026, el Banco Central de Reserva del Perú aumentó su proyección del costo total del impacto del Fenómeno El Niño durante este año y el próximo.",
+        "title": "El Niño “acorrala” a Lima: lo que recibirán los nuevos alcaldes en plena emergencia",
+        "summary": "El escenario de lluvias para diciembre a febrero del Cenepred ubica a 21 de los 50 distritos de Lima y el Callao en riesgo alto o muy alto de inundación. Dos quedan en la categoría más crítica.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-extraordinario-le-restaria-23-puntos-al-crecimiento-del-peru-en-2026-y-2027-segun-el-bcrp-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CC3JPLDPLJA3JKZ5YWKJTIJN6I.png?auth=e60ad70494134142340a0dad86e25473fb46936987ff3096c574a8c63e9f8b09&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-19T14:35:25.000Z"
+        "url": "https://gestion.pe/economia/el-nino-pone-en-jaque-a-lima-esto-es-lo-que-recibiran-los-nuevos-alcaldes-en-plena-emergencia-asi-se-ve-el-relevo-municipal-noticia/",
+        "image": "https://gestion.pe/resizer/v2/TM4BWVOWVNBH7DSRINQOR5GUS4.jpg?auth=c548f8cd0b456307240f052498da26fe9ede1729014d38738a7a49f1c5d1d026&smart=true&width=500&height=333",
+        "publishedAt": "2026-12-19T17:23:00.000Z"
       },
       {
-        "title": "¿Más competencia para KFC y Popeyes? La marca estadounidense de pollo frito que mira al Perú",
-        "summary": "La cadena estadounidense supera los 4,150 locales y ha desarrollado un modelo de expansión en tiendas de conveniencia y gasolineras, además de haber operado en mercados como México.",
+        "title": "El Niño: se agilizará que concesionarias atiendan emergencia, pero solución enfrentaría riesgo",
+        "summary": "El último viernes el Gobierno de Keiko Fujimori promulgó un decreto legislativo más para “enfrentar” al fenómeno El Niño (FEN). Esta vez referido a las Asociaciones Público-Privadas (APP) y Proyectos en Activos (PA). Y aunque se valora el dispositivo legal, su fórmula ha generado dudas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/ni-kfc-ni-popeyes-la-cadena-estadounidense-de-pollo-frito-que-podria-llegar-al-peru-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CJFR5MLZC5HH3C6UYUCL6N5SIA.jpeg?auth=040fd56a61de2f45ac910e8f7b8db4c95b6abd30d6e7f53042640790eb9a8e95&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-19T14:28:29.000Z"
+        "url": "https://gestion.pe/economia/el-nino-se-agilizara-que-concesionarias-en-peru-atiendan-emergencia-pero-solucion-enfrentaria-este-riesgo-noticia/",
+        "image": "https://gestion.pe/resizer/v2/2URKPFVBKFFDHIJEVH4XMZ7PRA.png?auth=2545cd4e9dc8be2a52dfc51c334e766c96be9259e2c9cf4a67844b6d528c5199&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-19T17:22:00.000Z"
       },
       {
-        "title": "Prohibición a familiares de regidores y consejeros para contratar con Estado sería “limitada”",
-        "summary": "A pocos días de que asuman nuevas autoridades electas en regiones y municipalidades del país. Juntos por el Perú que busca modificar la Lay General de Contrataciones Públicas (Ley 32069), buscando limitar los impedimentos de contratación de parientes por parte de consejeros regionales y regidores.",
+        "title": "Backus invertirá US$ 425 millones en Perú: ¿a qué destinará los recursos?",
+        "summary": "El anuncio se realizó durante la visita de la presidenta Keiko Fujimori a la planta de la compañía en Ate, donde se colocó la primera piedra de una nueva línea de producción de latas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/se-podria-limitar-la-prohibicion-de-contratar-con-el-estado-a-familiares-de-regidores-y-consejeros-esto-dice-nuevo-proyecto-de-ley-del-congreso-noticia/",
-        "image": "https://gestion.pe/resizer/v2/KO4J2TXULRCRVJA2Z5TZHHEZQE.jpeg?auth=c066d3b76dd97354c49754ec8241e56520c002b0bb59563c8f1020ce475b78b9&smart=true&width=1400&height=790",
-        "publishedAt": "2026-12-19T14:17:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/backus-anuncia-inversion-de-us-425-millones-en-peru-para-los-proximos-cinco-anos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/JFCHA7X5UZAPHHIFQSKM3ZZOSU.jpg?auth=a080ee5a9bfd90c4b2f233e3f665213cf38b6dbe677f22ab96b6ae4d3aa48f2b&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-19T17:11:00.000Z"
       },
       {
-        "title": "Sunat puede fiscalizar a contribuyentes que no justifiquen sus compras, inversiones y gastos",
-        "summary": "La compra de un departamento, un vehículo o la realización de inversiones por montos que superan los ingresos declarados puede poner a un contribuyente bajo la lupa de la Superintendencia Nacional de Aduanas y de Administración Tributaria (SUNAT).",
+        "title": "De drones a satélites: firmas de EE.UU. y Finlandia buscan negocios en Perú, ¿quiénes?",
+        "summary": "Lockheed Martin busca ampliar su presencia en Perú con proyectos de drones, manufactura local y transferencia tecnológica, mientras que la finlandesa Iceye apunta a participar en la licitación del PerúSAT-2 con una propuesta de dos o tres satélites. Ambas compañías identifican nuevas oportunidades de negocio en los sec",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/sunat-puede-fiscalizar-a-contribuyentes-que-no-justifiquen-sus-compras-inversiones-y-gastos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ERHSELPGDRE3ZI3TCP55ULUJII.jpeg?auth=bfe0cfb3a958bea93515ee1645980f834178e5dc1210805d62938d527f171813&smart=true&width=777&height=518",
-        "publishedAt": "2026-12-19T13:54:05.000Z"
+        "url": "https://gestion.pe/economia/empresas/de-drones-a-satelites-los-negocios-que-lockheed-martin-e-iceye-buscan-desarrollar-en-peru-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4IUYSGCYOBC5XHYR7RDMXMVNR4.jpg?auth=8a6d43454b681239cffc0a07ab160e907dbcdd8fb58121a38cf8b73b98f29a64&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-19T17:09:57.000Z"
       },
       {
-        "title": "Perú cerraría el año con la mayor subida de precios desde el 2022",
-        "summary": "El alza de precios en la economía peruana podría llegar a 6.8% este año, en medio de los efectos del Fenómeno El Niño. La cifra es la más elevada desde el 2022, cuando dicha tasa llegó a 8.46%, en momentos de una crisis mundial de suministros y la guerra entre Rusia y Ucrania.",
+        "title": "Petrolera china invertirá US$ 400 millones para explotar el Lote 207 en Piura",
+        "summary": "Perupetro suscribió un contrato de licencia con la empresa Latin America Energy and Technology Corporation S.A.C., subsidiaria de SPT Energy Group Inc., para la explotación de hidrocarburos en el Lote 207, ubicado en la provincia de Talara, Piura.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/inflacion-en-peru-se-cerraria-el-ano-con-la-mayor-subida-de-precios-desde-el-2022-segun-el-bcrp-noticia/",
-        "image": "https://gestion.pe/resizer/v2/IAW3XQT26BEZPJKYLSC3LTBINE.jpg?auth=fbc31192b41eddc05de873340ecbb7bba616c480ac08df96b9919c6882918f82&smart=true&width=1200&height=900",
-        "publishedAt": "2026-12-19T13:31:52.000Z"
+        "url": "https://gestion.pe/economia/empresas/petrolera-china-invertira-us-400-millones-para-explotar-el-lote-207-en-piura-noticia/",
+        "image": "https://gestion.pe/resizer/v2/OLWQDS2TRNAUFNPRNP6VLO4RLE.jpg?auth=46aa0bd8f433d05cd27b300756add87fa0500dade876b7a5731c52871b76e9ef&smart=true&width=1037&height=682",
+        "publishedAt": "2026-12-19T16:44:22.000Z"
       }
     ],
     "sociedad": [
+      {
+        "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
+        "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
+        "source": "LP | Pasión por el Derecho",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUtGUDA1VU9FZzdpYWN3WXBRVEFuemtPQUhWTW5GMFBpb2F2dFhxOU95WTc0WU94VDgxSWc5S3liYV9RLUl3aWhyWGJ6eTM3V2w1TEtYNWJ2eDZEMTN6RS1iX0tKOFUzbEJhRlhKeEZSczhpeUJIdHhkVjdQSGFTc3d1MDlNZGIxaGg0MlMxcUFUUQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-19T17:55:57.000Z"
+      },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
         "summary": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social &nbsp;&nbsp; LP | Pasión por el Derecho",
@@ -194,14 +202,6 @@
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
         "image": "",
         "publishedAt": "2026-09-21T07:00:00.000Z"
-      },
-      {
-        "title": "Lista de los 13 candidatos a la alcaldía de Cusco en las Elecciones regionales 2026: perfiles y planes de gobierno - Infobae",
-        "summary": "Lista de los 13 candidatos a la alcaldía de Cusco en las Elecciones regionales 2026: perfiles y planes de gobierno &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeTRJcTk0dkpWMnZIN3R6TVczVVhLYndLeHpReVRpNFNqSEJJUDhiTURnaUNHUG81MUMzRzFFeWpDSExkZGVsYzNPMWNvMHl6VVAzYVMtVHV1TjhsWHBqSThBVTFrU0w3Q0x2OXpTZkp1YkVEQ2w4cm1QT05fcGRtUDV3NjRqVUxzSk5RYkxmcERyckxfc1N0NmVHaXd2Nk1EMDlSUXlBVWZfVy1YWFRPaFYxczVTZzViWUdHeFQ5MXJfUFNXZTRxSFlDd3dLRHFaUU9ORDY5aG14dEV5ZU02N2R0SjkwWC1PMUHSAYQCQVVfeXFMTTNiLTJPQU1NYkdka3VjWXlad1FCSHdhTzZpcmc1Vk42VHdPWXBBU3Vubm9pMXN6eVlvUHZyMTRQLU9OYWp3SldkODlfY2t3a1Q1R1I5M25LWXA5T0lKQmJVVzRqM19ES1lGREVSOVp1TUFMSnRwYWN6dnFmX1pGUldSTUU1LU9JU3BCYWV5UUYwWGhXaDhPTDQ0TGh1SFFJQW5Va1BjbUdMenVyVnl4c3d1MjVySDNIVDhmaDJQSjN3cEdQZXV4UDlpMzE0M1dMcGlfTXcyUjBrOW9maVRyS3o3VlctcGxCRUpTNUZmOEFIUWo2bnJqUXJLMTg2OFVFMjBQLVI?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-20T07:00:00.000Z"
       },
       {
         "title": "Minería ilegal: un tema de derechos humanos - ComexPerú",
@@ -412,14 +412,6 @@
     ],
     "tendencias": [
       {
-        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
-        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
-        "source": "Gastrolab",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-26T07:00:00.000Z"
-      },
-      {
         "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
         "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
         "source": "Perú 21",
@@ -474,6 +466,14 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
         "image": "",
         "publishedAt": "2026-09-10T07:00:00.000Z"
+      },
+      {
+        "title": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes - RPP Noticias",
+        "summary": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes &nbsp;&nbsp; RPP Noticias",
+        "source": "RPP Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
     "farandula": [
@@ -486,18 +486,18 @@
         "publishedAt": "2026-12-12T14:17:19.000Z"
       },
       {
-        "title": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" - El Popular",
-        "summary": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" &nbsp;&nbsp; El Popular",
-        "source": "El Popular",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVXZ1OHc2VzljWC1WMDh3eEhtdkV5U0ktOVN1R2JvZ3gxaVRCY1JkZThfZHhKZU8yN3AtX1c5Wl9jUmhjc3BjM1dONTdlZGpyb1Z5a1d1b3VueFo4Ykc1TUZmem5PX3htb0pqYk9jeXR1MGxSZmd6VXlkMUZOQ3ZHN0JvaVhZd3FfTzFlLTBQVFAxaC14YnJIQ2UwbDlPb2ZxajZKTXhSbVVMdUtWWFFWSEJLZ3AzZVNiUVRtWlB4NndNZlJFSFkzb3pKSk9sZFBUdG4xcHdVMGdJb25EV3dvUGVBVWUwYnNqd1piMHhacUZfVTNGM0HSAfsBQVVfeXFMT1BKRDJoSzByQ3JuSVZmRVpvYTB1YktFYjAweEFLeFloREUtSk45VGVwWUtuRHAzZFZTdFVPeEd0SmFYb1QzT2hJQ29RMVJtcERFekw3UUFrN3o4RU5pV0p6VmVyMW54MlpfV04yWHMxcVo5RTNxeUM4eUlyN2ZwREUxMHE4NHkyTlJkZjNPUXhxM0x3YTFpdnNmR1dYa1pnaktLeVpGZFpMWnpyeE81NEJXbHVZUXdnOGhMTlBiMUhyQ2JHU1JzbjdsVHQ4UE5zNXJPdHhzN21jVE5oSXhzcE5lTzlHQU9Yb2lVb05xYS02OTdLWU9ELVktWk0?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-10T18:49:11.000Z"
-      },
-      {
         "title": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras - Trome.com",
         "summary": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFVKR3lPUm5HSTFySUVvUmVvMzFQSktELTZFaHVSN1JBdmlreHZIeC1vX3FBNDRpSXJPTHFIaXd3UUFjOW5TdnJvYXMxTlp0azdEUElvVEdrVEJRSHZ0RFp6UW03ai1rMVlTbXlaUUhqWFJJVGxBS1VDdHRDUVA0TmotWVNlQnN2TFoySTQzU0xXYUpZRW5RMjJIeVhZcFl0bmdWeDNNNU1WWmtUalQwdTV0TmltVWpZVTBmSVdUb01BbVVwZmNFbXpEOXNsa2JLcElxTEV3MDI4bTQxNlZqQktfLVI4VWViM2RqRGFzX0Nyc1MxcTlLZHd3YXJELWNTUnJF0gGXAkFVX3lxTE9JdFE0ZnRwejZSNm9DcUMySHE0U0tNZ3ltMDE0d0RFakhHYV90aHFSUDlnbDFMcXZiM0g4T1ZEUVMxN2lyUndfUlZDOVVZVFlQdm5xQ1Z2WjlEc3ZITW9vd2pkYjdhb3RIUXhNVUc2NUk1X3MtejAtN0VvNl93UERNX1JQT3R3dlUyOW85cHFnRTItMlU2dnozTFpHYkRmWXlBWHVoRzFIUUlreHhsYnZaaE9UX01WX2tyUExtYkpYZjgzSm9wWmtuTmFqbE5TT2YzQ0F3YWpEZHVwVk80RXhsOGxQNmlrN2dUb01yTG5fWlBYcWdMY0YtbVlWalljQ09jcERWM2Q0SG9iLXNRMTdicktBV3ZsQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-10T08:00:00.000Z"
+      },
+      {
+        "title": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" - El Popular",
+        "summary": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" &nbsp;&nbsp; El Popular",
+        "source": "El Popular",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVXZ1OHc2VzljWC1WMDh3eEhtdkV5U0ktOVN1R2JvZ3gxaVRCY1JkZThfZHhKZU8yN3AtX1c5Wl9jUmhjc3BjM1dONTdlZGpyb1Z5a1d1b3VueFo4Ykc1TUZmem5PX3htb0pqYk9jeXR1MGxSZmd6VXlkMUZOQ3ZHN0JvaVhZd3FfTzFlLTBQVFAxaC14YnJIQ2UwbDlPb2ZxajZKTXhSbVVMdUtWWFFWSEJLZ3AzZVNiUVRtWlB4NndNZlJFSFkzb3pKSk9sZFBUdG4xcHdVMGdJb25EV3dvUGVBVWUwYnNqd1piMHhacUZfVTNGM0HSAfsBQVVfeXFMT1BKRDJoSzByQ3JuSVZmRVpvYTB1YktFYjAweEFLeFloREUtSk45VGVwWUtuRHAzZFZTdFVPeEd0SmFYb1QzT2hJQ29RMVJtcERFekw3UUFrN3o4RU5pV0p6VmVyMW54MlpfV04yWHMxcVo5RTNxeUM4eUlyN2ZwREUxMHE4NHkyTlJkZjNPUXhxM0x3YTFpdnNmR1dYa1pnaktLeVpGZFpMWnpyeE81NEJXbHVZUXdnOGhMTlBiMUhyQ2JHU1JzbjdsVHQ4UE5zNXJPdHhzN21jVE5oSXhzcE5lTzlHQU9Yb2lVb05xYS02OTdLWU9ELVktWk0?oc=5",
         "image": "",
         "publishedAt": "2026-12-10T08:00:00.000Z"
       },
