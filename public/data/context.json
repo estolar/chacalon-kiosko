@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:39:37.158Z",
+  "generatedAt": "2026-12-19T05:02:07.942Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,20 +24,20 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
+        "title": "Keiko Fujimori promulga ley que pone fin al Reinfo: norma fue oficializada y establece plazo de adecuación hasta 2027",
+        "summary": "La presidenta de la República, Keiko Fujimori, promulgará la autógrafa de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) en la sede de Palacio de Gobierno. La ceremonia oficial está programada para dar inicio a las 4:00 p.m.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-promulga-autografa-de-la-nueva-ley-mape-que-pone-fin-al-reinfo-este-ano-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/U6MR7EJTHVAJHHZXN7HJHQG7AA.jpg?auth=90f3faf795ea6ddc818ce071397e7882cc0a25da86d6874bbf3dd6807497a2e9&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-19T01:47:36.000Z"
+      },
+      {
         "title": "Martín Vizcarra seguirá en prisión: PJ confirma condena a 14 años tras rechazar recurso de su defensa",
         "summary": "La Tercera Sala Penal de Apelaciones Nacional anunció que su decisión, sobre el futuro legal del vacado exmandatario por el Caso Lomas de Ilo y Hospital de Moquegua, lo anunciará el jueves 17 de diciembre.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/5E2DXFYEXFDXNMHX6Q3ZRMSQXY.jpg?auth=39aab2bcc9b7de58f5a28c72f6ec4eac021c991435a6f26bc293e0498279b6cf&smart=true&width=1920&height=1080",
         "publishedAt": "2026-12-18T22:52:20.000Z"
-      },
-      {
-        "title": "Keiko Fujimori promulga la Ley MAPE y confirma el cierre definitivo del Reinfo para el 31 de diciembre",
-        "summary": "La presidenta de la República, Keiko Fujimori, promulgará la autógrafa de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) en la sede de Palacio de Gobierno. La ceremonia oficial está programada para dar inicio a las 4:00 p.m.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-promulga-autografa-de-la-nueva-ley-mape-que-pone-fin-al-reinfo-este-ano-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/U6MR7EJTHVAJHHZXN7HJHQG7AA.jpg?auth=90f3faf795ea6ddc818ce071397e7882cc0a25da86d6874bbf3dd6807497a2e9&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-18T22:13:28.000Z"
       },
       {
         "title": "Cinco testigos acusan a Heber López de darse a la fuga durante intervención policial: Los detalles que dieron a la Comisión de Ética",
@@ -82,12 +82,52 @@
     ],
     "economia": [
       {
+        "title": "Fiestas de fin de año: ¿puede una empresa terminar “pagando” por excesos de sus trabajadores?",
+        "summary": "Las fiestas de fin de año pueden generar multas, indemnizaciones y despidos. Conoce cuándo responde el empleador ante un accidente.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/fiestas-corporativas-de-fin-de-ano-los-riesgos-laborales-que-persisten-incluso-si-la-asistencia-de-los-trabajadores-es-voluntaria-noticia/",
+        "image": "https://gestion.pe/resizer/v2/PRXH2F6FG5AEHPQCXLD36BG26I.jpeg?auth=2a0ca06c571e3cdefeb6e4ef476b708395b39a81cf13781116f6c9a8f4174fec&smart=true&width=1600&height=900",
+        "publishedAt": "2026-12-19T04:11:00.000Z"
+      },
+      {
+        "title": "Backus invertirá US$ 425 millones en Perú: ¿a qué destinará los recursos?",
+        "summary": "El anuncio se realizó durante la visita de la presidenta Keiko Fujimori a la planta de la compañía en Ate, donde se colocó la primera piedra de una nueva línea de producción de latas.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/backus-anuncia-inversion-de-us-425-millones-en-peru-para-los-proximos-cinco-anos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/JFCHA7X5UZAPHHIFQSKM3ZZOSU.jpg?auth=a080ee5a9bfd90c4b2f233e3f665213cf38b6dbe677f22ab96b6ae4d3aa48f2b&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-19T03:14:42.000Z"
+      },
+      {
+        "title": "Sunat puede fiscalizar a contribuyentes que no justifiquen sus compras, inversiones y gastos",
+        "summary": "La compra de un departamento, un vehículo o la realización de inversiones por montos que superan los ingresos declarados puede poner a un contribuyente bajo la lupa de la Superintendencia Nacional de Aduanas y de Administración Tributaria (SUNAT).",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/sunat-puede-fiscalizar-a-contribuyentes-que-no-justifiquen-sus-compras-inversiones-y-gastos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/ERHSELPGDRE3ZI3TCP55ULUJII.jpeg?auth=bfe0cfb3a958bea93515ee1645980f834178e5dc1210805d62938d527f171813&smart=true&width=777&height=518",
+        "publishedAt": "2026-12-19T02:56:39.000Z"
+      },
+      {
+        "title": "El Niño: MEF autoriza transferencia de S/ 176 millones para créditos a mypes",
+        "summary": "El Ejecutivo autorizó una transferencia excepcional de S/ 176 millones para facilitar el acceso al financiamiento de las micro y pequeñas empresas (MYPE) afectadas por el fenómeno El Niño 2026-2027.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mef-autoriza-transferencia-de-s-176-millones-para-creditos-a-mype-ante-el-nino-noticia/",
+        "image": "https://gestion.pe/resizer/v2/UTLDGPZHIZEHPJEHN2PFGTOY7I.png?auth=88a8618470a64ec0e7bcf97517e03725f2c9d4a46f35cdeb0d8c20639dde4520&smart=true&width=700&height=394",
+        "publishedAt": "2026-12-19T01:39:23.000Z"
+      },
+      {
+        "title": "Diario Gestión refuerza su apuesta en YouTube: así será su parrilla completa el 2027",
+        "summary": "Diario Gestión refuerza su apuesta en Youtube con programas streaming. Diálogos, Líderes sin guion, Expertos Responden, Bajo La Lupa, Ojo con Esto, Caso de Estudio, La Nota del Día y Top 5 noticias forman parte de la parrilla.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/peru/diario-gestion-refuerza-su-apuesta-youtube-asi-sera-su-parrilla-completa-el-2027-horarios-y-programas-streaming-de-gestion-peru-noticia/",
+        "image": "https://gestion.pe/resizer/v2/GS7HU3GLSBELXOM7KARTIX4WXY.jpg?auth=b041aee334d526b2a6359d151f194d483dca9b27411bc8ede506ddea4ee4da34&smart=true&width=2000&height=1200",
+        "publishedAt": "2026-12-19T01:26:00.000Z"
+      },
+      {
         "title": "El Niño: se agilizará que concesionarias atiendan emergencia, pero solución enfrentaría riesgo",
         "summary": "El último viernes el Gobierno de Keiko Fujimori promulgó un decreto legislativo más para “enfrentar” al fenómeno El Niño (FEN). Esta vez referido a las Asociaciones Público-Privadas (APP) y Proyectos en Activos (PA). Y aunque se valora el dispositivo legal, su fórmula ha generado dudas.",
         "source": "Gestión",
         "url": "https://gestion.pe/economia/el-nino-se-agilizara-que-concesionarias-en-peru-atiendan-emergencia-pero-solucion-enfrentaria-este-riesgo-noticia/",
         "image": "https://gestion.pe/resizer/v2/2URKPFVBKFFDHIJEVH4XMZ7PRA.png?auth=2545cd4e9dc8be2a52dfc51c334e766c96be9259e2c9cf4a67844b6d528c5199&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-18T22:50:40.000Z"
+        "publishedAt": "2026-12-19T01:21:00.000Z"
       },
       {
         "title": "¿Más competencia para KFC y Popeyes? La marca estadounidense de pollo frito que mira al Perú",
@@ -104,46 +144,6 @@
         "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
         "image": "https://gestion.pe/resizer/v2/GQWEAJAHKZBPXEWHAT6CO4PA7Q.jpg?auth=545461fad6f017cd4dfc7a47410da2d4b5896008d96d6a3a45b0d2f96e68bf89&smart=true&width=4954&height=3303",
         "publishedAt": "2026-12-18T22:08:36.000Z"
-      },
-      {
-        "title": "¿Hay estrategia para facilitar la minería? Esto proponen los nuevos gobernadores regionales",
-        "summary": "Pese al peso de la minería, los planes de los nuevos gobernadores de las regiones mineras clave son limitados.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/mineria-y-nuevos-gobernadores-hay-estrategia-para-facilitar-la-actividad-en-el-peru-esto-proponen-las-nuevas-autoridades-regionales-noticia/",
-        "image": "https://gestion.pe/resizer/v2/HBJV6SCCX5BX7BIC44LIF75CXM.jpg?auth=7a18e4e2f11ea7af81a77d9d30412bb803a90973f2c728c701fa1de0183a7ec5&smart=true&width=599&height=400",
-        "publishedAt": "2026-12-18T22:08:00.000Z"
-      },
-      {
-        "title": "Tipo de cambio hoy en el Perú: ¿en cuánto cerró el dólar este viernes 18 de diciembre?",
-        "summary": "El precio del dólar en el Perú registró una cotización de S/ 3,4770 al cierre de la jornada de este viernes 18 de diciembre, según los datos del Banco Central de Reserva del Perú (BCRP).",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-hoy-en-el-peru-en-cuanto-cerro-el-dolar-este-viernes-18-de-diciembre-noticia/",
-        "image": "https://gestion.pe/resizer/v2/4TMT3KVFS5FWJEMF4HJHPFKSLI.jpg?auth=358eb9122a176b363c8ba7dc3522495689bf064b4feddc73010ebef6f81e7d2f&smart=true&width=1200&height=808",
-        "publishedAt": "2026-12-18T21:59:03.000Z"
-      },
-      {
-        "title": "Cambian al presidente del Banco de la Nación",
-        "summary": "Banco de la Nación: Erick Lahura es designado nuevo presidente, en reemplazo de Germán Boza.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/peru/politica/cambian-al-presidente-del-banco-de-la-nacion-noticia/",
-        "image": "https://gestion.pe/resizer/v2/SQ7VZSAJCBGQTCKAGEQIH33VFM.jpg?auth=38a828301cc9d7f2b51b7b82940b795f2fd3ef5253b36078c158c18642839a50&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-18T21:41:20.000Z"
-      },
-      {
-        "title": "Diario Gestión refuerza su apuesta en YouTube: así será su parrilla completa el 2027",
-        "summary": "Diario Gestión refuerza su apuesta en Youtube con programas streaming. Diálogos, Líderes sin guion, Expertos Responden, Bajo La Lupa, Ojo con Esto, Caso de Estudio, La Nota del Día y Top 5 noticias forman parte de la parrilla.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/peru/diario-gestion-refuerza-su-apuesta-youtube-asi-sera-su-parrilla-completa-el-2027-horarios-y-programas-streaming-de-gestion-peru-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GS7HU3GLSBELXOM7KARTIX4WXY.jpg?auth=b041aee334d526b2a6359d151f194d483dca9b27411bc8ede506ddea4ee4da34&smart=true&width=2000&height=1200",
-        "publishedAt": "2026-12-18T21:26:16.000Z"
-      },
-      {
-        "title": "Bosques Amazónicos eleva su capital a US$ 10 millones: ¿qué planes se ha trazado para 2027?",
-        "summary": "La empresa dedicada a proyectos de reforestación y conservación en la Amazonía aprobó un aumento de capital de S/ 14.85 millones, mediante nuevos aportes en efectivo y capitalización de créditos. La operación contempla la emisión de 14.85 millones de acciones con derecho a voto.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/bam-aprueba-aumento-de-capital-por-s-1485-millones-y-eleva-su-capital-social-a-s-10485-millones-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BV6GK7N4HRDL5FE6QRUYEJU4F4.png?auth=2ae94eb893f0e3026d52419c49e701e9c1d7fef067656a93a20d4a44e604696e&smart=true&width=562&height=378",
-        "publishedAt": "2026-12-18T21:07:27.000Z"
       }
     ],
     "sociedad": [
@@ -164,12 +164,12 @@
         "publishedAt": "2026-11-23T08:00:00.000Z"
       },
       {
-        "title": "Titular de la PCM destaca aprobación del Presupuesto 2027 antes del plazo señalado por la Constitución - El Peruano",
-        "summary": "Titular de la PCM destaca aprobación del Presupuesto 2027 antes del plazo señalado por la Constitución &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHlrWWJtaVEtdDFlNDZWRVhLM3ZNcE0tdG92RDU2OHN6SW9wMVJiczV4WGdJTWhaMEY2RTlJdmVOUHh2QnVTMWJxMWZSbGNYdTh1djhfTmJUMjNEVzhhV1NTdWNFbGx1bG15bjhRRUhjZHpudnNRQWc1RDgzS3hFM1B3N2ljaGR1M0RfWHlrbzJQZVNPRlF4RHREZG5ELXdGU3hKQU11ei1KdV9DYUVhVDY0S2ZVMmlJWm03U2VkVzZkWHZFZEt0Rks3OFFBVFZjVkQ5cg?oc=5",
+        "title": "Luis Galarreta: presupuesto 2027 prioriza seguridad ciudadana, inclusión social, educación y salud - tvperu.gob.pe",
+        "summary": "Luis Galarreta: presupuesto 2027 prioriza seguridad ciudadana, inclusión social, educación y salud &nbsp;&nbsp; tvperu.gob.pe",
+        "source": "tvperu.gob.pe",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3ZHVzJ5aVBWZWJyLV9jMm5iZHkzUC1tSGNCNVAzMGd3MkNTLUtzeWFBWGRNVWN2bzRBLVVycVQ5Vlp5UXN5ZHYtQlBhTXV6aV8tN24tZTl2Q09Sc0N2MGtOMUFzWDVibUp6cm5CX2V3VUdXejJHREQzT1dZUV9JT0dkMmFYbUwzNzZrc0h4NDdRYWZzeTJnaTBmYWtQUjN1Y05QMkRpRVNHYWtyc1RfM1NKQlo0TmRYNXpoeUVVaFo?oc=5",
         "image": "",
-        "publishedAt": "2026-11-21T08:00:00.000Z"
+        "publishedAt": "2026-11-21T22:41:52.000Z"
       },
       {
         "title": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses - Infobae",
@@ -285,7 +285,7 @@
         "source": "Perú 21",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXlZM0xVWVdHaW0xNjIyVFlYQWlsYm9OZHlPSDh5OFhteldfVFhleEhCblplOWVrSU9pcWgxSndPZ1Q5WGpObmJNbjFpeDU2ZjM2Sk9Bcjd4SVJsckVKN05KZm1FdjMtNmUzdjRGSk1fTkJfWE1vUEI3M2lRU3hBLWE3cjExa1YweDBKQmk4S043Rldv?oc=5",
         "image": "",
-        "publishedAt": "2026-12-16T13:21:37.000Z"
+        "publishedAt": "2026-12-16T13:43:26.000Z"
       },
       {
         "title": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) - Agraria.pe",
@@ -344,81 +344,8 @@
         "publishedAt": "2026-10-15T07:00:00.000Z"
       }
     ],
-    "ia": [
-      {
-        "title": "La IA no reemplaza al profesor: sin orientación, los alumnos no pueden sacarle el máximo provecho - tvperu.gob.pe",
-        "summary": "La IA no reemplaza al profesor: sin orientación, los alumnos no pueden sacarle el máximo provecho &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0hIX1k2b1F4RGlNMGlwR0U0UnJRTlNLRnZCRlRHeVFDM1JmUFN6X3BFN1N6cXZQSEJzRTlkc2F6NzB3MUdieHdFLWlMQm1aOHU3bnRvRDVvakpiNnZJVVJPSGlVLUx2bjJaaUplVkhZbDZocS15ODNJNEJnZ2c5UXl1bkpZdkZFY2lvSHc3Z0hoaXktaTlIdG5fT0JDOXVLMXhyTTM2Z0xERTdzSktTLU1PaDkxOVBkOG8wN0RaOWZjalk?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-18T22:31:00.000Z"
-      },
-      {
-        "title": "¿Por qué la IA en el Perú se queda en el piloto? - Forbes Perú",
-        "summary": "¿Por qué la IA en el Perú se queda en el piloto? &nbsp;&nbsp; Forbes Perú",
-        "source": "Forbes Perú",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM293WV9kSXg2QURycDkwMEVpWWswOFNyU1Nob0l4cUhyT1hVcnFSbEJudjFXOXVnQ1g3WGFvdVRQXzJCck11bjZlZEQ1eW5qc1FneUpsWnQxS3YtNW1BYkE2blBsTUhUaVZIclI2VFN2TXFKMmhTWmRBYzB2dEY4cGFjT1p2bGs4dUtERXVKZE0?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-18T16:33:58.000Z"
-      },
-      {
-        "title": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) - Revista ProActivo",
-        "summary": "Startup peruana desarrolla IA espacial para una minería autónoma en la Tierra (Exclusivo | Video) &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWlGaWcwU2c5ZHJUMHNNeHpOdnBidUJ3WHRTYTRQU0F3YUk3NjY4UWlYU1NSZlBQRXgxOGlnQ3lKQnVqaV9OTl96R0ZieUQ4TW5sR3RzYjkxMjhaWVFCclpEb3Fndk50UzQtbE1nelpVLXZJOFNtaEJBeHQ0YVJwRmVRRUEtM21jYWVpLUo3OTJ3c0Fp?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T17:37:28.000Z"
-      },
-      {
-        "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
-        "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T16:07:45.000Z"
-      },
-      {
-        "title": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? - El Peruano",
-        "summary": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDZjSC1DV2lIUzUzbEdwTTlJM2pKSjMxVUxsOTIxVHBPTFFrTERQVFgwUWIwUUN3aE9MTEdZQTJ0YS11SFFwZ3QtVVF3S094bEpaZ1pDS3hhbFc3R3FLR2JGTUtxVXI2eUEwQVdaZDFFanZXNlhsNUItTDc1N2Q3TlhLRVcwWEhXaHhuNEhobV9OT1JUVFcwUWplalZvejVyTDViaDdKNEdiUHJIRHNqY2RYZTNjUUZvQlpZc3NnMEh2QVBsdFlZZldmTWNZcDlq?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T10:00:00.000Z"
-      },
-      {
-        "title": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos - AgroLatam",
-        "summary": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos &nbsp;&nbsp; AgroLatam",
-        "source": "AgroLatam",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFdzOVNpeS1CcVNSeGk4ekJuSkxrX3ZUakhJbVNZX1FraUFvX0p5a1ZPV3J1NVgzX0x2c09Lc3JhLXdvNk1PVTJ6ZldzdEhORF9xcjk4NmJ1WHhheVlEeV84N0JfN2pBMTRjaVQ4cHlqYzk2MUJBakdkTU1qcTdjWjg4NUF6bExXdjlvR1NDd1BTbExoaEdHcXlQQ0RRbnZDZXZZc0hhWTZja2lMdmZFaVl3T2ctMnJxbVJ4RlBEYmlYZW5LV05hVXdBWFFFX05FZWlET3lR?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-15T21:10:54.000Z"
-      },
-      {
-        "title": "Inteligencia artificial contra el dengue: así buscan científicos peruanos impedir que el virus se reproduzca - La República",
-        "summary": "Inteligencia artificial contra el dengue: así buscan científicos peruanos impedir que el virus se reproduzca &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT2w5MFRPejhkNjZNblFiY2ZEeElTendTMDlsS2dCWnM2X0cwT0IzZGwxbTZ2WGU0SkNnYWd4N1U1akZUZ202YWRNUVR4eWFxYUJ0a0lBVFE3UWp5V0gzQTBHOUJob3ZuakpjellxQlNSSnBubFZtVG9LRGpNSnVmV1E3dEFKUDFOZDl5RkdWcEtxNWVrYXRFMjBEYnlOQ1E4bm9QNDR2bDB6UHpORDBxTkxQT2RnYXFodFVYSHl2TThSWFNEd3ZtRm0tSmlLdFZwWTgwRTQ0R2VXdE9MN3hlVk1YQTFfOHNDQXBra3NzZERkeFZMSGh1RUdPTWNZWlhUNFh1WDhqQlJjMTA0WXBxNml1TDc4MmM?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-15T18:01:19.000Z"
-      },
-      {
-        "title": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas - La República",
-        "summary": "Macron subraya que la inteligencia artificial marca un nuevo capítulo bélico y urge a Europa a modernizar sus fuerzas &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOa05wZ3ZnNlRtZlhBUEp3M3RrNU12SnVRNDBjYzhPNGM3Q2xqWE1yeFpDb2VPc05yY3h0ME5SSU1yNkJnakpQSG84MHZaaWdkSjNaZkoxUzVFY3ZDWk15MFBlTXh2d1RrREloUU9NdThMRldxOTJ3RmFXcVQtb2hvbXNwM0p6M2RJMEFkSzd4ZjFtNmNfQ1lzRzk1aFR5d3pyVy02TEQ5UWdMVDhXNTBwcVRaOURwUE5yTjg2OGkwdHZJdmxMQl83MXE0Y2JDRm1qME9uV2pQOVN5UHo2QWZNY1VlTGpjOXF0MWd1NXlKV041T0pkSGtpV0tNUmVZa2JzS2U2QnY5TTZybVBuRFNXZV93VC1Pbm4xdEtRN3NLOGp3WkFV?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-10T19:28:50.000Z"
-      }
-    ],
+    "ia": [],
     "tendencias": [
-      {
-        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
-        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
-        "source": "Gastrolab",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-26T07:00:00.000Z"
-      },
       {
         "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
         "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
@@ -474,74 +401,17 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
         "image": "",
         "publishedAt": "2026-09-10T07:00:00.000Z"
+      },
+      {
+        "title": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes - RPP Noticias",
+        "summary": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes &nbsp;&nbsp; RPP Noticias",
+        "source": "RPP Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
-    "farandula": [
-      {
-        "title": "🔴 Natalie Vértiz: \"No sé si quiero tener otro hijo\" - Facebook",
-        "summary": "🔴 Natalie Vértiz: \"No sé si quiero tener otro hijo\" &nbsp;&nbsp; Facebook",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzBSOWhIQUllVG1qdVRYbkczYXJzWHZNbjlFNGNaYTJHQnJvMHBaQU9yR3M3OEtNZEZjTzhkM1BJWU9BMXIwVmx1ck51QjRfU0NZeW04QUNNaC1mMXpFam9tV1oxY1hvYkJ6ZmxEVjJ0QW9kSmdsVGNncDU1OXdLM04ycWx1U0g3M2xoM0Jjbm0wamRnakVFR3A3dHF2dkNudk5rVmhNSnAtdjVuN1ZiaDA2bjFNbm1Iek5RVw?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-12T14:17:19.000Z"
-      },
-      {
-        "title": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" - El Popular",
-        "summary": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" &nbsp;&nbsp; El Popular",
-        "source": "El Popular",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVXZ1OHc2VzljWC1WMDh3eEhtdkV5U0ktOVN1R2JvZ3gxaVRCY1JkZThfZHhKZU8yN3AtX1c5Wl9jUmhjc3BjM1dONTdlZGpyb1Z5a1d1b3VueFo4Ykc1TUZmem5PX3htb0pqYk9jeXR1MGxSZmd6VXlkMUZOQ3ZHN0JvaVhZd3FfTzFlLTBQVFAxaC14YnJIQ2UwbDlPb2ZxajZKTXhSbVVMdUtWWFFWSEJLZ3AzZVNiUVRtWlB4NndNZlJFSFkzb3pKSk9sZFBUdG4xcHdVMGdJb25EV3dvUGVBVWUwYnNqd1piMHhacUZfVTNGM0HSAfsBQVVfeXFMT1BKRDJoSzByQ3JuSVZmRVpvYTB1YktFYjAweEFLeFloREUtSk45VGVwWUtuRHAzZFZTdFVPeEd0SmFYb1QzT2hJQ29RMVJtcERFekw3UUFrN3o4RU5pV0p6VmVyMW54MlpfV04yWHMxcVo5RTNxeUM4eUlyN2ZwREUxMHE4NHkyTlJkZjNPUXhxM0x3YTFpdnNmR1dYa1pnaktLeVpGZFpMWnpyeE81NEJXbHVZUXdnOGhMTlBiMUhyQ2JHU1JzbjdsVHQ4UE5zNXJPdHhzN21jVE5oSXhzcE5lTzlHQU9Yb2lVb05xYS02OTdLWU9ELVktWk0?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-10T18:49:11.000Z"
-      },
-      {
-        "title": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras - Trome.com",
-        "summary": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFVKR3lPUm5HSTFySUVvUmVvMzFQSktELTZFaHVSN1JBdmlreHZIeC1vX3FBNDRpSXJPTHFIaXd3UUFjOW5TdnJvYXMxTlp0azdEUElvVEdrVEJRSHZ0RFp6UW03ai1rMVlTbXlaUUhqWFJJVGxBS1VDdHRDUVA0TmotWVNlQnN2TFoySTQzU0xXYUpZRW5RMjJIeVhZcFl0bmdWeDNNNU1WWmtUalQwdTV0TmltVWpZVTBmSVdUb01BbVVwZmNFbXpEOXNsa2JLcElxTEV3MDI4bTQxNlZqQktfLVI4VWViM2RqRGFzX0Nyc1MxcTlLZHd3YXJELWNTUnJF0gGXAkFVX3lxTE9JdFE0ZnRwejZSNm9DcUMySHE0U0tNZ3ltMDE0d0RFakhHYV90aHFSUDlnbDFMcXZiM0g4T1ZEUVMxN2lyUndfUlZDOVVZVFlQdm5xQ1Z2WjlEc3ZITW9vd2pkYjdhb3RIUXhNVUc2NUk1X3MtejAtN0VvNl93UERNX1JQT3R3dlUyOW85cHFnRTItMlU2dnozTFpHYkRmWXlBWHVoRzFIUUlreHhsYnZaaE9UX01WX2tyUExtYkpYZjgzSm9wWmtuTmFqbE5TT2YzQ0F3YWpEZHVwVk80RXhsOGxQNmlrN2dUb01yTG5fWlBYcWdMY0YtbVlWalljQ09jcERWM2Q0SG9iLXNRMTdicktBV3ZsQQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-10T08:00:00.000Z"
-      },
-      {
-        "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
-        "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
-        "source": "El Men",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-08T05:06:38.000Z"
-      },
-      {
-        "title": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” - Trome.com",
-        "summary": "¡Se acabó! Sheyla Rojas confirma su ruptura con Sir Winston tras larga permanencia en Perú: “Terminamos” &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEstT2tDMnBuZDRXd01zVlZhV3JNTWh5blV3eXdVaGVDUmt4YmpFWElEVHVwQjJjcnF3LWJYMnVqenBhX3dsUzczU2xwUl83U1hxZXVsd1c1Rm5pMktCVW5vRkU4RUladzN4NXBrc2ZydjQtdW1EUm0yT2hvdE8tcHRmLUFYUEdqUHdnZGZ4WUZCV1JWMF9jb0xRdWpNX2ZiMGVYbWdxeUR3cEx6RkE1ZU0wX1BYUW9HUGp5Y0stSTFBa3dsZThjMU5TbDBLcWVlMTdmSWRTdktJZUluRFRJZEUyRGFtTDlsd1HSAf4BQVVfeXFMTVhpUFprMVd5Yi10UTBEU2FFckY4MlNTNHRCa0g1NERLSFBWMG5USlpYSUowZ2J3UERTRE5hZmNrWWJLQWRjeGhEaEJ1ZlZ4TkhaT18yY2NWSmx4M2JJUklhTXU0QVFPOF91a2lVaEhIbXJFaG9LQmFWS1U0VGtWWi0yTFdBNlFBVEZVakw3NzFiNlhaLW9MNjBYOUhRdFRVeWpnS0pESDB4YUliU2dndzVieVlKVVB6SU56LUxGaXN0TWtaQmNwMXQ0SjAtYThKdzJVanNiczY5RmkxRVdHUDA2QzctRWtPSVJMdDZXTk13ZVRwVks3d2FnZlZxSWc?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-07T08:00:00.000Z"
-      },
-      {
-        "title": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 - Trome.com",
-        "summary": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEU5bEtFdy1mSXNjajRkS1hhdkN4NjRsVkQ4dC1hZDY1alZaY3daMjBlYWZscVZvVEdvNDhuYl9VYThScFhlS2xmTTgyWFNJUjRTRFRNcFVTZ1ZLRk5fR29oVk50WmVqLTN1aVk1OEgta0NfWEN3c1NiX2l1LWdZOEJRVUdKMTBtamF3Q3U1d3UtNnhXRmlKdG4wQXM4WDRUVENXaGZFbkMxQjBlLUEwUWFnNNIBxwFBVV95cUxQeWxmMXlVMFNRYjZsTV83Uk5VbkdfTTE4NUJZcXVGcDV2T1FxTXZ4ZmIycWdxVjNRU0I1SDNVdGZWYlhzdmNCaGdhdTFmVUtxMzhKMVdldFlEeURuLVhkejlxRnZRS1lLZXVuRGh6M3NYQ2RfVkMtRFB5aWl6YVF5X3BUa2xmU2lIczNic1h4VTRNeGlYek5SNzVNX0F2bHVfRGdJNnAwakxpMEdvaHFYUzBmUHRFRUxGXzJNQWFSX1p1aW1BMjlJ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-01T08:00:00.000Z"
-      },
-      {
-        "title": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 - Infobae",
-        "summary": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWENnNXFWWWQyYUJtMllDN0YzUzRSQWIxbndhSTJieHhfeUhyRzM0RGRlXzhEcjliMF84REdIMXBwbXVEck1FRm1vS0otQWt3WjluZENSRTBSZmZCQTFFOWcxTGNXT3pDcEZUQm1JcmFqdUtweWN6NHlIbExJYnExZ3FXaUl4WHJBZ0F5VkV6SU9aam1IaVp0NGVnZ2djSHlOWEJiLWtLbE5mai1OQmphS0FBUWxYb1lwbTV4a3VtV3lkV01VMXk3MVoza3llSDNfZVBfYVVSczhmM3JVdlludXFQdUJDaTdIM3kyRDFfNzFfcmd3OEpfNEdmQUlLTGh4Vm5JeVJjUXJjOEhRSnpR0gGqAkFVX3lxTFBQM2ZCMlJEekUyNFF3dHkyVEtteFZlVVNveWtqT2NFU3phTXMwZE5HTkYwVHlvekJyanU2S3UydTRHamltX0xNVHh6SzlkZjc3ajREQmt0YjZBdkM2WFVvNGZfbXM1TFNJWkw4bWpOR2M0RmsxdTd0S3pEdU5DZHNDV1dNeUl4VVZneG9kdUpLNHhxY2RVQS1yMEdpek9TalVuWHFiVUdVelJReHBfNVdQU2k3QWVNaDM4MGd0Q2hLRFBGaklVTGYyTDNWeEdOQW5EbVRVb2tYN0VZY2ZMZWJwem9VMUhJVHZ2MzZOOVctZnFfcUY2VUpBUkw5b3pJWFVyaUk3TWhuaWtJWlMyck94eGJrZ25tLXlwZTF0Z2VpanhmRkNuQ25NNlE?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-28T08:00:00.000Z"
-      },
-      {
-        "title": "🔴 Milett Figueroa sorprende al hablar de Marcelo Tinelli: “Lo admiro hasta el día de hoy” - Facebook",
-        "summary": "🔴 Milett Figueroa sorprende al hablar de Marcelo Tinelli: “Lo admiro hasta el día de hoy” &nbsp;&nbsp; Facebook",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOWxiNGw4N1RfcmZ4ZFcxSFZYM0JOM0NBRndjYnV5bVZfejI2dktWZ1hBQ0h1MlVTLVE5bnNjMWZDdG44LVpMd3RueDdBYlFZb3c0SkYtTnFGU2U1YmdMUzNyeXRTUi1WX2xDR0gwdnc1bWhPeW41ZERuX09QakVjRVlnLS16YmliU2Z6NEZxYk41NTJJYlA3UDR1N0tnaGEtZzdmS0dZYlkxYl9sc0REOVNhV0plWTVPTXV5aVg2Q2VZS2ZGejBKOFJJdUU5X1pJRC1vYXBsZjN0dUZEWVYwRFpmRQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-20T08:00:00.000Z"
-      }
-    ],
+    "farandula": [],
     "cultura": [
       {
         "title": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional - Serperuano",
@@ -644,8 +514,8 @@
     {
       "id": "ia",
       "label": "Inteligencia artificial y tecnología",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "tendencias",
@@ -656,8 +526,8 @@
     {
       "id": "farandula",
       "label": "Farándula y espectáculos",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "cultura",
