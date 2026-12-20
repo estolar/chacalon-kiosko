@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T14:28:09.459Z",
+  "generatedAt": "2026-12-20T19:17:21.644Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,28 +24,12 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Iber Maraví: testigo clave que lo acusó, fingió estar muerto y ahora tiene otra identidad",
-        "summary": "En julio de 1981, agentes de la entonces Policía de Investigaciones del Perú (PIP) detuvieron en Ayacucho a Juan Alarcón Gutiérrez, un estudiante universitario de 24 años. Durante los interrogatorios, el joven confesó su militancia en Sendero Luminoso y detalló la estructura subversiva en la región, señalando como uno ",
+        "title": "La ficción vizcarrista",
+        "summary": "De todos los falsos valores que han desfilado por la política peruana en los últimos años, Martín Vizcarra ocupa un lugar especial. Durante su gobierno, siempre era el primero en señalar la corrupción ajena. “Que los corruptos se cuiden porque donde los veamos les vamos a caer con todo el peso de la ley, con toda segur",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/iber-maravi-testigo-clave-juan-alarcon-doble-identidad-reniec-pnp-juntos-por-el-peru-terrorismo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/RVDNAJTKO5ACZOOGJW43LDGQ6U.png?auth=52524976efc84e4248e36cd9a238c64d133f249051ee5cfc2bdc96b1b08937b6&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-20T14:18:09.000Z"
-      },
-      {
-        "title": "Reynaldo Hilbck Guzmán: “Hoy estamos abandonados por la autoridad regional”",
-        "summary": "El gobernador electo plantea que se entregue dinero de forma directa a los alcaldes distritales para aligerar trabajos comunales durante la crisis climática por El Niño. Remarca que hoy se percibe un abandono de la actual autoridad regional y denuncia que por culpa de una negligencia se carece de agua potable en Piura ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/reynaldo-hilbck-guzman-hoy-estamos-abandonados-por-la-autoridad-regional-fenomeno-el-nino-piura-entrevista-gobiero-regional-de-piura-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/62N3I4B52JAYXAN4WHF77UZ4ZI.jpg?auth=b4c8d53a3baedd0c464c8cb26538c8741fbc871cd4e3f0bf338d0b399ca7b853&smart=true&width=1200&height=809",
-        "publishedAt": "2026-12-20T14:17:15.000Z"
-      },
-      {
-        "title": "Al menos 14 congresistas desaprobaron evaluaciones como docentes",
-        "summary": "El presidente y el vicepresidente de la Comisión de Educación no superaron los exámenes de ascenso. Algunos jalados han presentado iniciativas relacionadas a las evaluaciones docentes.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso-al-menos-14-congresistas-desaprobaron-evaluaciones-como-docentes-educacion-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/AO75UAZJLNGAVIF7KHCRSWB5BQ.png?auth=d272daa0d77821a8c349385dd1cc57d52f64dc1eb2fabaf553db10b275bdd96e&smart=true&width=800&height=450",
-        "publishedAt": "2026-12-20T12:03:22.000Z"
+        "url": "https://elcomercio.pe/opinion/columnistas/la-ficcion-vizcarrista-por-hector-villalobos-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/WRZBWFJGBFAFPCWWIZZDK3EAGY.jpg?auth=72a2e2d3cc7892a9c5ca3d733a14b393d0ba9cbad820d35bf75f61bcebc4dcb5&smart=true&width=2205&height=1469",
+        "publishedAt": "2026-12-20T16:30:00.000Z"
       },
       {
         "title": "El Niño nos dejó mudos, una crónica de Fernando Vivas sobre la estrategia comunical del Gobierno",
@@ -53,7 +37,31 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/el-nino-nos-dejo-mudos-una-cronica-de-fernando-vivas-sobre-la-estrategia-comunical-del-gobierno-de-keiko-fujimori-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/WGI5CET77FBMXGF22SWCY7R5SM.jpg?auth=155d3e96ffd39d06800040f659fbcba67d21491a6113028cc1bdf82b3c4bd1bd&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-20T11:00:01.000Z"
+        "publishedAt": "2026-12-20T16:10:00.000Z"
+      },
+      {
+        "title": "Al menos 14 congresistas desaprobaron evaluaciones como docentes",
+        "summary": "El presidente y el vicepresidente de la Comisión de Educación no superaron los exámenes de ascenso. Algunos jalados han presentado iniciativas relacionadas a las evaluaciones docentes.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso-al-menos-14-congresistas-desaprobaron-evaluaciones-como-docentes-educacion-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/AO75UAZJLNGAVIF7KHCRSWB5BQ.png?auth=d272daa0d77821a8c349385dd1cc57d52f64dc1eb2fabaf553db10b275bdd96e&smart=true&width=800&height=450",
+        "publishedAt": "2026-12-20T15:45:00.000Z"
+      },
+      {
+        "title": "Iber Maraví: testigo clave que lo acusó, fingió estar muerto y ahora tiene otra identidad",
+        "summary": "En julio de 1981, agentes de la entonces Policía de Investigaciones del Perú (PIP) detuvieron en Ayacucho a Juan Alarcón Gutiérrez, un estudiante universitario de 24 años. Durante los interrogatorios, el joven confesó su militancia en Sendero Luminoso y detalló la estructura subversiva en la región, señalando como uno ",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/iber-maravi-testigo-clave-juan-alarcon-doble-identidad-reniec-pnp-juntos-por-el-peru-terrorismo-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/RVDNAJTKO5ACZOOGJW43LDGQ6U.png?auth=52524976efc84e4248e36cd9a238c64d133f249051ee5cfc2bdc96b1b08937b6&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-20T15:17:00.000Z"
+      },
+      {
+        "title": "Reynaldo Hilbck Guzmán: “Hoy estamos abandonados por la autoridad regional”",
+        "summary": "El gobernador electo plantea que se entregue dinero de forma directa a los alcaldes distritales para aligerar trabajos comunales durante la crisis climática por El Niño. Remarca que hoy se percibe un abandono de la actual autoridad regional y denuncia que por culpa de una negligencia se carece de agua potable en Piura ",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/reynaldo-hilbck-guzman-hoy-estamos-abandonados-por-la-autoridad-regional-fenomeno-el-nino-piura-entrevista-gobiero-regional-de-piura-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/62N3I4B52JAYXAN4WHF77UZ4ZI.jpg?auth=b4c8d53a3baedd0c464c8cb26538c8741fbc871cd4e3f0bf338d0b399ca7b853&smart=true&width=1200&height=809",
+        "publishedAt": "2026-12-20T15:00:00.000Z"
       },
       {
         "title": "Crítica de dos megacasos",
@@ -61,14 +69,6 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/opinion/columnistas/critica-de-dos-megacasos-por-ricardo-uceda-noticia/",
         "image": "",
-        "publishedAt": "2026-12-20T11:00:01.000Z"
-      },
-      {
-        "title": "La ficción vizcarrista",
-        "summary": "De todos los falsos valores que han desfilado por la política peruana en los últimos años, Martín Vizcarra ocupa un lugar especial. Durante su gobierno, siempre era el primero en señalar la corrupción ajena. “Que los corruptos se cuiden porque donde los veamos les vamos a caer con todo el peso de la ley, con toda segur",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/la-ficcion-vizcarrista-por-hector-villalobos-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/WRZBWFJGBFAFPCWWIZZDK3EAGY.jpg?auth=72a2e2d3cc7892a9c5ca3d733a14b393d0ba9cbad820d35bf75f61bcebc4dcb5&smart=true&width=2205&height=1469",
         "publishedAt": "2026-12-20T11:00:01.000Z"
       },
       {
@@ -82,28 +82,52 @@
     ],
     "economia": [
       {
-        "title": "Diario Gestión refuerza su apuesta en YouTube: así será su parrilla completa el 2027",
-        "summary": "Diario Gestión refuerza su apuesta en Youtube con programas streaming. Diálogos, Líderes sin guion, Expertos Responden, Bajo La Lupa, Ojo con Esto, Caso de Estudio, La Nota del Día y Top 5 noticias forman parte de la parrilla.",
+        "title": "Chavimochic III: Presa Palo Redondo iniciará obras en febrero de 2027 tras 10 años paralizada",
+        "summary": "Tras permanecer paralizada desde diciembre de 2016, la presa Palo Redondo comenzará a construirse en febrero de 2027.",
         "source": "Gestión",
-        "url": "https://gestion.pe/peru/diario-gestion-refuerza-su-apuesta-youtube-asi-sera-su-parrilla-completa-el-2027-horarios-y-programas-streaming-de-gestion-peru-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GS7HU3GLSBELXOM7KARTIX4WXY.jpg?auth=b041aee334d526b2a6359d151f194d483dca9b27411bc8ede506ddea4ee4da34&smart=true&width=2000&height=1200",
-        "publishedAt": "2026-12-20T13:12:25.000Z"
+        "url": "https://gestion.pe/economia/chavimochic-tercera-etapa-presa-palo-redondo-iniciara-obras-en-febrero-de-2027-tras-10-anos-paralizada-noticia/",
+        "image": "https://gestion.pe/resizer/v2/F2YMAGRQXNA7PC37LONGJP4W3Q.jpg?auth=03454f1ec8077b106c5aa988eb9bc93f80e8648017bc0331a18540543b2686d2&smart=true&width=2000&height=1500",
+        "publishedAt": "2026-12-20T19:04:11.000Z"
       },
       {
-        "title": "Toyota proyecta vender más de 5,400 electrificados y alista hub logístico",
-        "summary": "Toyota elevó sus ventas de vehículos electrificados en Perú y proyecta comercializar 5,423 unidades en 2026. Conoce sus planes de expansión, infraestructura de carga e inversión en Lurín.",
+        "title": "El Niño: estos corredores de transporte en Lima tendrán desvíos ante posibles fuertes lluvias",
+        "summary": "A consecuencia de las posibles lluvias que generaría el Fenómeno de El Niño en Lima, la ATU estableció desvíos para los corredores complementarios.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/toyota-proyecta-vender-mas-de-5400-electrificados-y-alista-hub-logistico-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ZKONPZURXRC3NKZ7CVXRD3SE74.jpeg?auth=70a052a3f9fcce53b47c6a71b81fc6baf049be8f68d9b0657536b3cc6fd29ae1&smart=true&width=6000&height=4000",
-        "publishedAt": "2026-12-20T12:30:00.000Z"
+        "url": "https://gestion.pe/economia/el-nino-estos-corredores-de-transporte-en-lima-tendran-desvios-ante-posibles-fuertes-lluvias-noticia/",
+        "image": "https://gestion.pe/resizer/v2/R7J5XVIAKVBBPD7TFNR2G63JDQ.jpg?auth=22e90bac7e4ed9aa0f6d497b730d105b7250ad688bc192fc456eacd3d2fe9186&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-20T18:29:34.000Z"
       },
       {
-        "title": "Negocios entre familiares: ¿Sunat puede “utilizar” el parentesco en una fiscalización?",
-        "summary": "El Tribunal Fiscal analizó cómo el parentesco entre representantes de empresas puede influir en la pérdida del crédito fiscal del IGV ante Sunat.",
+        "title": "Ventas de ventiladores y aire acondicionado crecerían cerca de 200% ante altas temperaturas",
+        "summary": "El calor impulsa la venta de ventiladores, que cerraría el año con 500,000 unidades comercializadas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/negocios-entre-familiares-hasta-donde-puede-sunat-utilizar-el-parentesco-en-una-fiscalizacion-noticia/",
-        "image": "https://gestion.pe/resizer/v2/EQ3ZZUTB2NFVFKGVJFHUIB56LU.png?auth=465eee4d10eb4b344d59feed43e9ff61aa21e2b9b8d45ff177bc6acbb020a892&smart=true&width=1200&height=789",
-        "publishedAt": "2026-12-20T11:00:00.000Z"
+        "url": "https://gestion.pe/economia/ventas-de-ventiladores-y-aire-acondicionado-crecerian-200-ante-altas-temperaturas-lo-que-dice-la-ccl-noticia/",
+        "image": "https://gestion.pe/resizer/v2/DSYBN54YKRFRLMEAPUYJ7VVF64.jpg?auth=a4263c652c6482b840f1a920837c8bd1137652914663446c79ab0922d9b298a9&smart=true&width=678&height=452",
+        "publishedAt": "2026-12-20T18:06:15.000Z"
+      },
+      {
+        "title": "Prohibición a familiares de regidores y consejeros para contratar con Estado sería “limitada”",
+        "summary": "A pocos días de que asuman nuevas autoridades electas en regiones y municipalidades del país. Juntos por el Perú que busca modificar la Lay General de Contrataciones Públicas (Ley 32069), buscando limitar los impedimentos de contratación de parientes por parte de consejeros regionales y regidores.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/se-podria-limitar-la-prohibicion-de-contratar-con-el-estado-a-familiares-de-regidores-y-consejeros-esto-dice-nuevo-proyecto-de-ley-del-congreso-noticia/",
+        "image": "https://gestion.pe/resizer/v2/KO4J2TXULRCRVJA2Z5TZHHEZQE.jpeg?auth=c066d3b76dd97354c49754ec8241e56520c002b0bb59563c8f1020ce475b78b9&smart=true&width=1400&height=790",
+        "publishedAt": "2026-12-20T17:47:14.000Z"
+      },
+      {
+        "title": "El Niño: Gobierno de Perú dará 284 bonos de alquiler para damnificados, ¿cómo acceder?",
+        "summary": "El Ministerio de Vivienda, Construcción y Saneamiento aprobó dos nuevas convocatorias del Bono de Arrendamiento de Vivienda para Emergencias.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-gobierno-de-peru-dara-284-bonos-de-alquiler-para-damnificados-en-nueve-regiones-como-acceder-noticia/",
+        "image": "https://gestion.pe/resizer/v2/JAHKMU7GXFFB5GJPSJPCWWCVFM.jpg?auth=47e8f132162ff30455b52551826f6f77af8e304ccf47124c7dd0ee6ef1f8c5d3&smart=true&width=1800&height=1200",
+        "publishedAt": "2026-12-20T16:59:37.000Z"
+      },
+      {
+        "title": "Agroexportación peruana “en rojo”: estos dos cultivos generan la caída",
+        "summary": "Las agroexportaciones peruanas cayeron 5% entre enero y diciembre debido a reducción de envíos de dos productos clave, advierte Fresh Fruit.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/agroexportacion-peruana-en-rojo-en-2026-estos-dos-cultivos-generan-la-caida-hasta-ahora-noticia/",
+        "image": "https://gestion.pe/resizer/v2/LPYMH4SZJZGMHOCGV327QSP76I.webp?auth=e6724b009639e63d7837f81dd91779ccc2f2088a0801730d17f1b84638af92b5&smart=true&width=1800&height=1257",
+        "publishedAt": "2026-12-20T16:56:54.000Z"
       },
       {
         "title": "Sector agro exportará menos en 2026: ¿cómo quedará la “competencia” con Chile?",
@@ -111,15 +135,7 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/agro-de-peru-exportara-menos-toneladas-en-2026-como-quedara-la-competencia-con-chile-noticia/",
         "image": "https://gestion.pe/resizer/v2/OCHORNHPCJFQXLZKQRLA4HZJNA.png?auth=69c995e717fa5393b17a97e88eae2192b31e978054667446746a02c130e6274c&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-20T10:36:00.000Z"
-      },
-      {
-        "title": "Marcas de maquillaje apuestan por sets y ediciones limitadas para impulsar ventas",
-        "summary": "Los calendarios de Adviento y sets de regalo lideran la estrategia de las marcas, mientras el mercado de cosméticos proyecta crecer 8% en 2026.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/marcas-de-maquillaje-apuestan-por-sets-y-ediciones-limitadas-para-impulsar-ventas-en-navidad-noticia/",
-        "image": "https://gestion.pe/resizer/v2/NJ3ESOES3BEBVK65UJB65673F4.jpg?auth=a32de6706a214d1993806640e1dc31cc42ec054a8f848c992ed06d20d2694f81&smart=true&width=1408&height=768",
-        "publishedAt": "2026-12-20T10:16:00.000Z"
+        "publishedAt": "2026-12-20T16:20:08.000Z"
       },
       {
         "title": "Compras por Navidad: ¿cuánto pueden perder los negocios por fallas en sus sistemas de pago?",
@@ -127,23 +143,7 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/empresas/compras-navidenas-cuanto-pueden-perder-los-negocios-por-fallas-en-sus-sistemas-de-pago-noticia/",
         "image": "https://gestion.pe/resizer/v2/BELO5G4ZE5FM7M5A5LN2NJU77A.jpg?auth=2becaabb8f8436c87c3d1df2e1094a6988749e68a12d387811d5cabf5dc29e2a&smart=true&width=1408&height=768",
-        "publishedAt": "2026-12-20T09:58:00.000Z"
-      },
-      {
-        "title": "El Niño extraordinario le restaría 2.3 puntos al crecimiento del Perú en 2026 y 2027",
-        "summary": "En la presentación del último reporte de inflación del 2026, el Banco Central de Reserva del Perú aumentó su proyección del costo total del impacto del Fenómeno El Niño durante este año y el próximo.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-extraordinario-le-restaria-23-puntos-al-crecimiento-del-peru-en-2026-y-2027-segun-el-bcrp-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CC3JPLDPLJA3JKZ5YWKJTIJN6I.png?auth=e60ad70494134142340a0dad86e25473fb46936987ff3096c574a8c63e9f8b09&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-20T03:52:00.000Z"
-      },
-      {
-        "title": "Cobre y oro: tras vaivenes en los precios, ¿qué se espera para el 2027? Esto dice el BCRP",
-        "summary": "El Banco Central de Reserva del Perú advirtió en su Reporte de Inflación (RI) de diciembre que los índices de precios de los principales commodities disminuyeron fuertemente desde su informe de setiembre.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/mercados/cobre-y-oro-tras-vaivenes-en-los-precios-internacionales-que-se-espera-para-el-2027-esto-dice-el-bcrp-noticia/",
-        "image": "https://gestion.pe/resizer/v2/LUSILSYO6JHL7GWZDRAPT7JOWE.jpeg?auth=db3938a59400d9414424c0eaed015f93c2a3fe38a6e3406b2b8b3cb0ca42fb18&smart=true&width=1800&height=1200",
-        "publishedAt": "2026-12-20T02:51:00.000Z"
+        "publishedAt": "2026-12-20T15:51:45.000Z"
       }
     ],
     "sociedad": [
@@ -196,20 +196,20 @@
         "publishedAt": "2026-11-12T16:22:08.000Z"
       },
       {
-        "title": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses - Infobae",
-        "summary": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLWhRdTBnU2N0N1hmY0E0NTgtcGRvenBtQXB3M1ZzVk5Zb3B6a055cFVWX0daNTVRN0ZZRmdrb05Wb3paV2N5U21JeEdHMjNmaXBrLVpPc0l0Y2R4UEt3bmJFNTFndExFVWRYR3dLS210ZG5mWS1TbE42dXVWazhoU0xjMXBMMHBxMEU2ZzVyY01wMUQwUjJabjc4bHlyWjdmeWMxZ0dPZEFtWlRVNGJVWTVnOEhEdEdQdVZOcWhzbEU5U2s4TVNLOWNScTM4bUtUeW5zZjFHUXZha05NRTNFa1VWdEdKaWktYWtheXdnclBVUdIBjAJBVV95cUxPTk1uWHpyU0U1S1c2Ykk4VW52Y1F0UVI0RHhZeDI3a1pXM1VQbGtnUU5nd0NOREE5TXpHenN0VlNQTFdUV1JmVGNuQVlQRGt6MlJpV3dPcFphSjhoZ2VuT05yM3AxUkZwYUFBZVFPY1lnUHFEWERvbHl3aFhMWW9vdV96cFlxYzNDdTkta18ybFEwdmhhOWN4bUZicnZuNE9wMXN1ZUNtNjRGVmRpTWF1MEVZNGhFeGdqa1ptbHJkblBXbWNmOFB4VWVWMUdEZTVSU2dRSDRDVVFLR2RBS1l0NUZ0ZkR1enVsdlktWFR0MUFpc1dIcWRRWUQyTEJaNHgyMjB0NTRldzRvUkxp?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-25T07:00:00.000Z"
-      },
-      {
         "title": "Trabajo Social: nuevas reglas definen funciones y requisitos para ejercer esta profesión en el Perú - El Peruano",
         "summary": "Trabajo Social: nuevas reglas definen funciones y requisitos para ejercer esta profesión en el Perú &nbsp;&nbsp; El Peruano",
         "source": "El Peruano",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQjR6NXg1U2JOMGdQSkp6N3kyTVNYcFRtVzhudnVuRFYwM2k1eDFwb0ROMElwbkMteWN0N2JOX0FTZ0xzSFphMmxPNl9VbTJoVnl0SGt3dGo0MTJhTnBULUFpOHpDcUdGOWlqUnI2bVVGbGRXaTVJbUdvNEdITjluNGdCamVaMFhUNVpXaE1rM0YwYm9uVHpWVngwVzN1TjZvUmQtLUhwNFJ1OGxRc19iRGZlMjg0eXpLNU50Ry0zNlFnc2MyLTZzbjFINzJOU1paNUhyVw?oc=5",
         "image": "",
         "publishedAt": "2026-09-30T07:00:00.000Z"
+      },
+      {
+        "title": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? - Infobae",
+        "summary": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-21T07:00:00.000Z"
       }
     ],
     "negocios": [
