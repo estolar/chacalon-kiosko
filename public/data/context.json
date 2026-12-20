@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T01:52:37.038Z",
+  "generatedAt": "2026-12-20T08:01:05.819Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -82,12 +82,36 @@
     ],
     "economia": [
       {
+        "title": "El Niño extraordinario le restaría 2.3 puntos al crecimiento del Perú en 2026 y 2027",
+        "summary": "En la presentación del último reporte de inflación del 2026, el Banco Central de Reserva del Perú aumentó su proyección del costo total del impacto del Fenómeno El Niño durante este año y el próximo.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-extraordinario-le-restaria-23-puntos-al-crecimiento-del-peru-en-2026-y-2027-segun-el-bcrp-noticia/",
+        "image": "https://gestion.pe/resizer/v2/CC3JPLDPLJA3JKZ5YWKJTIJN6I.png?auth=e60ad70494134142340a0dad86e25473fb46936987ff3096c574a8c63e9f8b09&smart=true&width=1536&height=1024",
+        "publishedAt": "2026-12-20T03:52:00.000Z"
+      },
+      {
+        "title": "Cobre y oro: tras vaivenes en los precios, ¿qué se espera para el 2027? Esto dice el BCRP",
+        "summary": "El Banco Central de Reserva del Perú advirtió en su Reporte de Inflación (RI) de diciembre que los índices de precios de los principales commodities disminuyeron fuertemente desde su informe de setiembre.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mercados/cobre-y-oro-tras-vaivenes-en-los-precios-internacionales-que-se-espera-para-el-2027-esto-dice-el-bcrp-noticia/",
+        "image": "https://gestion.pe/resizer/v2/LUSILSYO6JHL7GWZDRAPT7JOWE.jpeg?auth=db3938a59400d9414424c0eaed015f93c2a3fe38a6e3406b2b8b3cb0ca42fb18&smart=true&width=1800&height=1200",
+        "publishedAt": "2026-12-20T02:51:00.000Z"
+      },
+      {
         "title": "Solo 5 de cada 100 convocatorias laborales aceptan a profesionales sin experiencia",
         "summary": "Solo 5 de 100 convocatorias laborales aceptan a profesionales sin experiencia, según CAPPES. Además, el 40.2% pide 3 años o más de experiencia profesional.",
         "source": "Gestión",
         "url": "https://gestion.pe/economia/management-empleo/solo-5-de-100-convocatorias-laborales-aceptan-a-profesionales-sin-experiencia-noticia/",
         "image": "https://gestion.pe/resizer/v2/4QDATW7VG5AEXK6DN4DYWX4ID4.jpg?auth=8a63216d31a185400c86ec2e5b320954944bb1c4e66e359c00679e9ded7cb0e5&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-20T01:15:49.000Z"
+        "publishedAt": "2026-12-20T02:08:00.000Z"
+      },
+      {
+        "title": "Fiestas de fin de año: ¿puede una empresa terminar “pagando” por excesos de sus trabajadores?",
+        "summary": "Las fiestas de fin de año pueden generar multas, indemnizaciones y despidos. Conoce cuándo responde el empleador ante un accidente.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/fiestas-corporativas-de-fin-de-ano-los-riesgos-laborales-que-persisten-incluso-si-la-asistencia-de-los-trabajadores-es-voluntaria-noticia/",
+        "image": "https://gestion.pe/resizer/v2/PRXH2F6FG5AEHPQCXLD36BG26I.jpeg?auth=2a0ca06c571e3cdefeb6e4ef476b708395b39a81cf13781116f6c9a8f4174fec&smart=true&width=1600&height=900",
+        "publishedAt": "2026-12-20T01:50:00.000Z"
       },
       {
         "title": "Ladrillos Pirámide prepara planta ante El Niño y sienta bases para internacionalización",
@@ -120,98 +144,9 @@
         "url": "https://gestion.pe/economia/management-empleo/quiet-ambition-4-de-cada-10-candidatos-dudan-antes-de-asumir-una-jefatura-noticia/",
         "image": "https://gestion.pe/resizer/v2/32UCDPK4AVFO3DJBTHW5UYMW6A.png?auth=ff51135828c5e7e28e0725a986ac24820185125abeaa6a55120970ea7850bf71&smart=true&width=1200&height=800",
         "publishedAt": "2026-12-19T21:26:00.000Z"
-      },
-      {
-        "title": "Centro Comercial Risso sumará nuevos m²: ¿qué cambios tendrá el emblemático mall de Lince?",
-        "summary": "El Centro Comercial Risso alista una ampliación de US$ 8 millones que sumará 3,800 m² de área arrendable, nuevos espacios comerciales y cinco niveles. Conoce cómo cambiará el emblemático mall de Lince.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/centro-comercial-risso-invertira-us-8-millones-en-ampliacion-y-sumara-nuevas-marcas-en-lince-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2KIPPSYFUJAOXCAJNRQ4TL7YRI.jpeg?auth=9a8473fc850a878c5ce905a53d2c9cbba74d81d9b8bb1d810c24e43ab750d33e&smart=true&width=1600&height=780",
-        "publishedAt": "2026-12-19T20:54:47.000Z"
-      },
-      {
-        "title": "Zinc peruano para Corea: Simsa renueva contrato de diez años con Korea Zinc",
-        "summary": "Simsa firmó un contrato de diez años con Korea Zinc para venderle su concentrado de zinc. Con él renueva un acuerdo del 2012, en el año en que reactivó su mina San Vicente.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/simsa-firma-contrato-por-diez-anos-con-korea-zinc-tras-reactivar-la-mina-san-vicente-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GAETKRW7WFF63A577MDJC6NJKM.jpeg?auth=58acaab409125ccdc432409ab446d105a1b6d611c2694734f63c2f026ed559b0&smart=true&width=1600&height=1198",
-        "publishedAt": "2026-12-19T20:28:05.000Z"
-      },
-      {
-        "title": "Sandvik acuerda compra de empresa peruana de software minero y reforzará su operación",
-        "summary": "El grupo sueco Sandvik, que fabrica equipos, herramientas y soluciones digitales para la minería y el mecanizado, firmó un acuerdo para adquirir MS4M, empresa peruana que desarrolla hardware y software para sistemas de gestión de flotas (FMS, por sus siglas en inglés) y guiado de maquinaria en operaciones mineras. Con ",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/grupo-sueco-sandvik-acuerda-compra-de-empresa-peruana-ms4m-de-software-para-la-mineria-noticia/",
-        "image": "https://gestion.pe/resizer/v2/RDQO3BR3QVHS3MOXYU4PD74XOQ.jpg?auth=24fb7ab06b7f928fef24afccbcbc1b7f3eb996beb009e0e2508dcfbd0ac519d6&smart=true&width=1000&height=532",
-        "publishedAt": "2026-12-19T20:27:45.000Z"
       }
     ],
-    "sociedad": [
-      {
-        "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
-        "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
-        "source": "LP | Pasión por el Derecho",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUtGUDA1VU9FZzdpYWN3WXBRVEFuemtPQUhWTW5GMFBpb2F2dFhxOU95WTc0WU94VDgxSWc5S3liYV9RLUl3aWhyWGJ6eTM3V2w1TEtYNWJ2eDZEMTN6RS1iX0tKOFUzbEJhRlhKeEZSczhpeUJIdHhkVjdQSGFTc3d1MDlNZGIxaGg0MlMxcUFUUQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-19T17:55:57.000Z"
-      },
-      {
-        "title": "Latinoamérica y la seguridad social - Rebelion",
-        "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelion",
-        "source": "Rebelion",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
-        "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
-        "summary": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social &nbsp;&nbsp; LP | Pasión por el Derecho",
-        "source": "LP | Pasión por el Derecho",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2xPQzhVSy12MUlGczhQMkM0aXBjbVR6TWpxWkZBQ0l6OUxSRUpfajZQY0xnWWdpU0sySUxJNnhNeGRKRmpBcTFRNWRXYUMtRFhoLTUxcnpOYU0yb01tcFAwMV8zdHEtV2RCaUxlUU9NMElRekMzMXRHMW03aFF6YUJJVXVCWFlrRWhlTnFtT0hNamliZnRXMlhkZlBqXzdRREx5S3RxTE1ISUduWEFQSnNVX254bS1ybjlmN0pUejQ3dFQ0NEFYTUxQREtTSGluclYzNHlfMzY?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-25T08:00:00.000Z"
-      },
-      {
-        "title": "Los coleros | Diego Macera - Instituto Peruano de Economía",
-        "summary": "Los coleros | Diego Macera &nbsp;&nbsp; Instituto Peruano de Economía",
-        "source": "Instituto Peruano de Economía",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DSGVsUjlWM2RzNVpkblQyMHhBS3ZVSUxZRkNadFM1UXc0d0d4VXhZbDJWWVU1bFBlSE00dmQ5VVFKY1MwR0E?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-23T08:00:00.000Z"
-      },
-      {
-        "title": "Titular de la PCM destaca aprobación del Presupuesto 2027 antes del plazo señalado por la Constitución - El Peruano",
-        "summary": "Titular de la PCM destaca aprobación del Presupuesto 2027 antes del plazo señalado por la Constitución &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHlrWWJtaVEtdDFlNDZWRVhLM3ZNcE0tdG92RDU2OHN6SW9wMVJiczV4WGdJTWhaMEY2RTlJdmVOUHh2QnVTMWJxMWZSbGNYdTh1djhfTmJUMjNEVzhhV1NTdWNFbGx1bG15bjhRRUhjZHpudnNRQWc1RDgzS3hFM1B3N2ljaGR1M0RfWHlrbzJQZVNPRlF4RHREZG5ELXdGU3hKQU11ei1KdV9DYUVhVDY0S2ZVMmlJWm03U2VkVzZkWHZFZEt0Rks3OFFBVFZjVkQ5cg?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-21T08:00:00.000Z"
-      },
-      {
-        "title": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses - Infobae",
-        "summary": "Ministro Rafael Belaúnde anuncia una megacárcel modelo Bukele en Perú y asegura que puede estar lista en 10 meses &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLWhRdTBnU2N0N1hmY0E0NTgtcGRvenBtQXB3M1ZzVk5Zb3B6a055cFVWX0daNTVRN0ZZRmdrb05Wb3paV2N5U21JeEdHMjNmaXBrLVpPc0l0Y2R4UEt3bmJFNTFndExFVWRYR3dLS210ZG5mWS1TbE42dXVWazhoU0xjMXBMMHBxMEU2ZzVyY01wMUQwUjJabjc4bHlyWjdmeWMxZ0dPZEFtWlRVNGJVWTVnOEhEdEdQdVZOcWhzbEU5U2s4TVNLOWNScTM4bUtUeW5zZjFHUXZha05NRTNFa1VWdEdKaWktYWtheXdnclBVUdIBjAJBVV95cUxPTk1uWHpyU0U1S1c2Ykk4VW52Y1F0UVI0RHhZeDI3a1pXM1VQbGtnUU5nd0NOREE5TXpHenN0VlNQTFdUV1JmVGNuQVlQRGt6MlJpV3dPcFphSjhoZ2VuT05yM3AxUkZwYUFBZVFPY1lnUHFEWERvbHl3aFhMWW9vdV96cFlxYzNDdTkta18ybFEwdmhhOWN4bUZicnZuNE9wMXN1ZUNtNjRGVmRpTWF1MEVZNGhFeGdqa1ptbHJkblBXbWNmOFB4VWVWMUdEZTVSU2dRSDRDVVFLR2RBS1l0NUZ0ZkR1enVsdlktWFR0MUFpc1dIcWRRWUQyTEJaNHgyMjB0NTRldzRvUkxp?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-25T07:00:00.000Z"
-      },
-      {
-        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
-        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-02T07:00:00.000Z"
-      },
-      {
-        "title": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? - Infobae",
-        "summary": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-21T07:00:00.000Z"
-      }
-    ],
+    "sociedad": [],
     "negocios": [
       {
         "title": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores - Business Empresarial",
@@ -278,72 +213,7 @@
         "publishedAt": "2026-09-30T07:00:00.000Z"
       }
     ],
-    "ideas": [
-      {
-        "title": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP - Perú 21",
-        "summary": "Innovaciones tecnológicas y bioeconomía para la Amazonía de la UTP &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaXlZM0xVWVdHaW0xNjIyVFlYQWlsYm9OZHlPSDh5OFhteldfVFhleEhCblplOWVrSU9pcWgxSndPZ1Q5WGpObmJNbjFpeDU2ZjM2Sk9Bcjd4SVJsckVKN05KZm1FdjMtNmUzdjRGSk1fTkJfWE1vUEI3M2lRU3hBLWE3cjExa1YweDBKQmk4S043Rldv?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T13:43:26.000Z"
-      },
-      {
-        "title": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) - Agraria.pe",
-        "summary": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) &nbsp;&nbsp; Agraria.pe",
-        "source": "Agraria.pe",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYV9fTnZaM3lMT3dkYUNJdl8yVFNIeWZfZjdaQVhfS0Yxb1I3ZnJmVFZsOHpLLTA0T29FQjlzUlM2Mlg0Yk9ORW5iYXpNSmhsNGhlMk92YUR2NjlxVGhTQ1lfNkxDME5TUG5JOE9BazZOeGhPS0tLaUNNSXNXc0xVVHFTZkxYNnZabFlWSDFnd2hSMHEtZ3loLVVR?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-14T15:48:00.000Z"
-      },
-      {
-        "title": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica - La República",
-        "summary": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXN3ck5mcUg4Q1d0bzMxX1I3Q3R6emRfeV9ZWE1GQjhsVEdwOTdCV1FQV0dER0RqXzJVdVFudzgzbHVGeUVHc1hiSm81blgzSjZYdnFoa0VhbktPVnNjZGtMcXh1akpqdElMRWIzMS1HLWZ0Ykt0UkJEZUNBXzAyYURxelJNOEo3UHN5dV93YTZmVzI4WDlWcV9jU09NY3ozdXF5QVhIVFcwcXRGN2ZGRTRmX3Z2MWpGaThMcdIBwgFBVV95cUxNYUhIQzdfN250Z09tMVhLVExueVA4RXlZZFlMR2hrLU5jSUlSZXZNMW8zRy1zOFZQYUVEMS1GVVhuT3Brdl9OTEE5cU91QjVDQm5lUEozeS00b3k1SkdBeDdQMkpDc1dOUkQyWXU3NHVKZUhwZVVWdWVTQm9kVlZQQXhZOXRkcktDSC03Ni1KaG1BRGx6NmtLRmhPSFpodUV3Xy1vTktiS3lURC1tclRubGN2TUR3Ti1IRlhxRUdpOHI1dw?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-09T08:00:00.000Z"
-      },
-      {
-        "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
-        "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
-        "source": "Business Empresarial",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZYN0VSSFNlOXpOUHB1VGpEZ3FXd1B5NDlJRUlxYWpwT3Rpd0Q2dEJHTGhLa2JLZExjVmVfWWdyV3c0N0ZncWJzVmM2LUVPRC1ZRGtBQ2VYb1NvN3Z2dE4xenVzV29Mc1FaNVpJczdBbGJPaFE3VktPQXA1eDA2ZmJCSXNWTEpObXZsVzhSb2ljMjNnU2RLNTExbHBudy1lcEhmZkZMWm01Ri00SjYxdzAyaERKYXlJMXpfSWlFaw?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-18T08:00:00.000Z"
-      },
-      {
-        "title": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú - Diario Correo",
-        "summary": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú &nbsp;&nbsp; Diario Correo",
-        "source": "Diario Correo",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0poQURJU3pFU1hEWkgyeWljNzJrZGJvNXRZaExvaDZtbHVJdi0zRnJSSFBVV0tIakRhdWkxbWdBTTRWZklrVzRDd2x4VjR4MjRPb2xPVDExNGhCYmhKSWYyQzRERV9PR0h5UlM0X0k4YXhtYUFLMTYzbC1EX3lCUUtiTnN1c2xiMXBmVU93ZHZRSkZvN2NFUHcyU1E0TFAyUXZ3R1lrWk5lTkk4TWs4REhhdFFyNlNEZEJ2MEFDQl_SAdQBQVVfeXFMTkpZTkpPS1J5VkZXRW1MMHpxZFNfSXBfZ3RHM01Ld242bE9ZQnZiQ2FmTVVnVmtQcF9haG42R2dhM011a0tpVlFiUnYzcVpLa0FManVDOVhXd0VrUVdDMnFHZXpuamJQcUNKMUxFVmVxUkpycEx5YzlXX0FSLWJUSXVYakpCMjBWQVMyZXVOaU5BYlpvTF9TajB0MFBySTE1UmVmMFpvUEtxOWQ4MnZuQjd1U2lhZTdUbFVTbVJvaWhHclNmMkhrbGhnVlpReGpjTG9NcE4?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-17T08:00:00.000Z"
-      },
-      {
-        "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
-        "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
-      },
-      {
-        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
-        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
-      },
-      {
-        "title": "Ruth Escobar, Cerro Verde: la innovación tecnológica debe pasar tres filtros antes de ser adoptada - desdeadentro.pe",
-        "summary": "Ruth Escobar, Cerro Verde: la innovación tecnológica debe pasar tres filtros antes de ser adoptada &nbsp;&nbsp; desdeadentro.pe",
-        "source": "desdeadentro.pe",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQnNuSHpJYVRQODAwb1V3YnlZbXJjY1RuTkdxVXIwWWVZUHN6LXlRZUNIeTduSEZoZXBiNW16V2t3YkQyNmlmbjVLRWJTQk9tQzBGRzk0ZGRpT1QxZ2E5UC1FZi1KNjJhRHFsbmhua3pjY0R5VnpYUnVkbmJ3MlVsQWFxQWhFNUhUY3NFc2JZMml4SnZKNllqaFRwd2dBYjUyX2dNbEhMa19lYkU1X1hDRUNtMVR0bTNBT0pmeGsteHBCcU5rb3hwQWhvaDNjZw?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-15T07:00:00.000Z"
-      }
-    ],
+    "ideas": [],
     "ia": [
       {
         "title": "¿Por qué la IA en el Perú se queda en el piloto? - Forbes Perú",
@@ -360,6 +230,14 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0hIX1k2b1F4RGlNMGlwR0U0UnJRTlNLRnZCRlRHeVFDM1JmUFN6X3BFN1N6cXZQSEJzRTlkc2F6NzB3MUdieHdFLWlMQm1aOHU3bnRvRDVvakpiNnZJVVJPSGlVLUx2bjJaaUplVkhZbDZocS15ODNJNEJnZ2c5UXl1bkpZdkZFY2lvSHc3Z0hoaXktaTlIdG5fT0JDOXVLMXhyTTM2Z0xERTdzSktTLU1PaDkxOVBkOG8wN0RaOWZjalk?oc=5",
         "image": "",
         "publishedAt": "2026-12-17T23:00:00.000Z"
+      },
+      {
+        "title": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas - Infobae",
+        "summary": "La ingeniera peruana que ganó dos premios mundiales de tecnología con una IA que enseña lengua de señas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVXpUXzdLNzZSZEtyU3hhdUIwWEw2SnhzdmVVQmhkNXJEYUx3TWRmRE9RMUtlT3lmc3RYbUxEUTVqNzJoakEzOGZEQV9neFFWVzZfNE5TcHlrTlRGdGpxM29GR1c5RHA3azNueTdza3ZxbUhMbkNXZmtHbTZrQ3ZDVmgzNTF3WFI5VnJ5dXZoWGJwZnd5YzZ2ZUlocjJpN25iU3NXMGpQTTZPcUhqa0M2MlBQQVNxaGJHa0JMYkhrY3BKSXRQSjFtUmRvSDdsOFd6X2NCZUtDUVhIb3dN0gH3AUFVX3lxTE9YWDU5TjRlX05jQTY1OVdVTjZvNmpsOFVXTXhPejM0aHlyc3RlR05DM3J1UWwtSmxkdkhtRjBXZWVaaWJ5b1JqN2hWLTJZT2JZaS01Y1RLQ3F0LWhlVHMzaXBTNklOYVBXMTVDRHFjLU0xYzd6aURtMV9ERjhrRFRHcWd5dnpTNzVIWWNKd01tMUR5SVZoSWdNazFhVE80NVc3ZFlTN0t4Wmpud281c0gyR0psemR6dE9sS0lxcjJ3VWZKNmNibW5BY0ROM2c4S3RKenc2dUM1OEJ6U0czS0RiZTBETlNmOF82Vm5aZ0pjS29tYW9sX2c?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-16T16:35:00.000Z"
       },
       {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
@@ -400,17 +278,17 @@
         "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOa05wZ3ZnNlRtZlhBUEp3M3RrNU12SnVRNDBjYzhPNGM3Q2xqWE1yeFpDb2VPc05yY3h0ME5SSU1yNkJnakpQSG84MHZaaWdkSjNaZkoxUzVFY3ZDWk15MFBlTXh2d1RrREloUU9NdThMRldxOTJ3RmFXcVQtb2hvbXNwM0p6M2RJMEFkSzd4ZjFtNmNfQ1lzRzk1aFR5d3pyVy02TEQ5UWdMVDhXNTBwcVRaOURwUE5yTjg2OGkwdHZJdmxMQl83MXE0Y2JDRm1qME9uV2pQOVN5UHo2QWZNY1VlTGpjOXF0MWd1NXlKV041T0pkSGtpV0tNUmVZa2JzS2U2QnY5TTZybVBuRFNXZV93VC1Pbm4xdEtRN3NLOGp3WkFV?oc=5",
         "image": "",
         "publishedAt": "2026-12-10T19:28:50.000Z"
-      },
-      {
-        "title": "Inteligencia artificial para resistir | Marcelo Cornejo - Perú 21",
-        "summary": "Inteligencia artificial para resistir | Marcelo Cornejo &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRMYzFIbk9JQmI5Vmktc2dDS29MVnJTZkJFdEZsLWNuaXplNUNDU3JsZ3VoUmNmNGlCbkUwOUFwMERHdzlibWIxWmExSjNfdjJ0U0dfS1piXzBWTmZ3TDQ1ZkxlOTJtQld0QmNmZ2NkbVA2bHN2TURlWFhjU2s2cldSTTJOSEHSAYwBQVVfeXFMUEpGRjBXUHBjaWE4aTdTelNMWVFibnU2Tk4yeHBxT09QWDVJSlYzejJ1WDEzMVJuNWJGQjVubWd5Z0VWQ1hvOTV3ZEFiQ0JiV2RTcXJROXg4S3VocU9MWjlkTGJwcUl2VlNiN3RPYjZKU0stanRPV1BKMm1YUURfQkpMVGN5LU43RFBGNlM?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-09T23:01:36.000Z"
       }
     ],
     "tendencias": [
+      {
+        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
+        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
+        "source": "Gastrolab",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-26T07:00:00.000Z"
+      },
       {
         "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
         "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
@@ -466,14 +344,6 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
         "image": "",
         "publishedAt": "2026-09-10T07:00:00.000Z"
-      },
-      {
-        "title": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes - RPP Noticias",
-        "summary": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
     "farandula": [
@@ -626,8 +496,8 @@
     {
       "id": "sociedad",
       "label": "Sociedad",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "negocios",
@@ -638,8 +508,8 @@
     {
       "id": "ideas",
       "label": "Ideas e innovación",
-      "ok": true,
-      "items": 8
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "id": "ia",
