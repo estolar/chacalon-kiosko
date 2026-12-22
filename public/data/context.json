@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:53:01.835Z",
+  "generatedAt": "2026-12-22T11:28:49.189Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -22,6 +22,38 @@
         "url": "https://www.hildebrandtensustrece.com/reportaje/articulo/3053",
         "image": "https://www.hildebrandtensustrece.com/storage/reportaje/hVBeDlrEzIryyBCXiTEGcV4X7SxvFjgV1gMCGvCm.jpg",
         "publishedAt": "2026-09-01T00:00:00.000Z"
+      },
+      {
+        "title": "El eslabón perdido del poder estatal",
+        "summary": "Llevamos un cuarto de siglo sin poder recuperar el poder regional, fragmentado en 26 gobernaciones en lugar de siete u ocho, y por las que votamos cada cuatro años, extendiéndoles un presupuesto total anual de 60.000 millones de soles que se invierten más en burocracia que en obras.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/opinion/columnistas/el-eslabon-perdido-del-poder-estatal-por-juan-paredes-castro-noticia/",
+        "image": "",
+        "publishedAt": "2026-12-22T11:00:01.000Z"
+      },
+      {
+        "title": "2026 – 2027",
+        "summary": "Llegando al final del año, cabe hacer un balance de lo que preveíamos, a finales del 2025, que podría ocurrir este año que se va, y confrontar esas previsiones con lo que terminó ocurriendo; así como especular un poco sobre lo que podría ocurrir en el 2027.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/opinion/columnistas/2026-2027-por-martin-tanaka-elecciones-2026-congreso-de-la-republica-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/TL3NLTPBNREFBA7KEBUQEMIWN4.jpg?auth=cdfebfe60b36ecb66b40b4261105cc8bede6543edcc9ef678dc631eb432bd3bc&smart=true&width=1200&height=643",
+        "publishedAt": "2026-12-22T10:30:00.000Z"
+      },
+      {
+        "title": "Heber López suspendido por 120 días: ¿qué diputados se abstuvieron o votaron en contra de sancionarlo?",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/heber-lopez-suspendido-por-120-dias-que-diputados-se-abstuvieron-o-votaron-en-contra-de-sancionarlo-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/HQMOQ4IVOFBNPDY4KGI6UGZJHU.jpeg?auth=1409d75a90dd9cfaa9a6af369717ec177dca5f27c9a65f1971e913b947f8ccc8&smart=true&width=1280&height=853",
+        "publishedAt": "2026-12-22T05:01:00.000Z"
+      },
+      {
+        "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
+        "summary": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que había una sobre expectativa de la ciudadanía con la presidenta Keiko Fujimori, en el sentido, “de que podría controlar el crimen organizado en pocos meses, y eso era irreal”. Agregó que los resultados de las políticas que está aplicando el Ejecutiv",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/ACWIP5JHLNFCBFATP67CTH7BO4.jpg?auth=a87409b33d5f6750e8f6b61a94a0622559b9c960dd87a4ef72d9121eb5797ad2&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-22T05:01:00.000Z"
       },
       {
         "title": "El 80% considera que la minería ilegal representa un grave riesgo para el país, según encuesta de Datum",
@@ -46,104 +78,72 @@
         "url": "https://elcomercio.pe/politica/alvaro-vargas-llosa-entrega-copias-de-sus-cartas-credenciales-como-embajador-del-peru-en-eeuu-y-anuncia-prioridades-de-su-gestion-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/P33XPDMKHVBPJCB6IZL2S3PP5U.jpg?auth=023b78cadf45ef2b626d4b98a355fd74e2f5561491ff116f169833b4b0e3ee98&smart=true&width=1200&height=800",
         "publishedAt": "2026-12-22T01:46:50.000Z"
-      },
-      {
-        "title": "Ministro de Transportes y Comunicaciones: “Esperamos hacía finales de 2027 salir a concursar las líneas 3 y 4 del Metro de Lima”",
-        "summary": "El ministro de Transportes y Comunicaciones, Angello Tangherlini, cuestionó que los gobiernos anteriores no hayan descolmatado “ni un solo milímetro de material en los ríos” como preparación para el fenómeno de El Niño. También refirió que la instalación de un puente modular, ante el escenario de la caída de un puente ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/ministro-de-transportes-y-comunicaciones-esperamos-hacia-finales-de-2027-salir-a-concursar-las-lineas-3-y-4-del-metro-de-lima-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/IXYI7YTO4NEVRGBWVJBTJJKFYI.jpg?auth=ae366cad356086c1488b4174ac587c7f1cc6db83a3bb98604fb264eb7a6e347d&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-21T23:55:00.000Z"
-      },
-      {
-        "title": "Canciller tras rechazo a censura en el Congreso: “Ya pasamos la página política (…) quiero invocar a mantener ese espíritu de unidad”",
-        "summary": "El ministro de Relaciones Exteriores, Carlos Espá, afirmó que luego de rechazarse la moción de censura en su contra y de “pasar la página política”, lo que continúa es mantener el espíritu de alegría y de unidad que caracterizó a nuestro país durante la visita del papa León XIV.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-tras-rechazo-a-censura-ya-pasamos-la-pagina-politica-quiero-invocar-a-mantener-ese-espiritu-de-alegria-y-de-unidad-papa-leon-xiv-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/WCGDRWAZR5BCBGWALUUOVMFZUY.jpg?auth=10054cfaa10b58166e80c43778b4ed8a47896727cc018761d88a339f2f4ba5dc&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-21T23:16:26.000Z"
-      },
-      {
-        "title": "Keiko Fujimori agradece cooperación de cinco países en la prevención y respuesta frente al Fenómeno El Niño",
-        "summary": "La presidenta Keiko Fujimori agradeció la cooperación de diversos países en la prevención y respuesta frente al Fenómeno El Niño y dijo que ese apoyo se logró gracias a las gestiones del Ministerio de Relaciones Exteriores.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/keiko-fujimori-agradece-cooperacion-de-paises-en-la-prevencion-y-respuesta-frente-al-fenomeno-el-nino-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/3TCSBKRKBNAJ3AB5IADQGOOPIA.jpg?auth=71ed02ef0254869433a411f351b5ce7066434ee57f7c04eb7e4a83d6b38f4d92&smart=true&width=2048&height=1365",
-        "publishedAt": "2026-12-21T21:54:37.000Z"
-      },
-      {
-        "title": "Cámara de Diputados suspende por 120 días a Heber López, quien fue detenido por manejar en estado de ebriedad",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/heber-lopez-en-vivo-pleno-de-la-camara-de-diputados-suspende-por-120-dias-a-legislador-del-obras-detenido-por-manejar-ebrio-votacion-debate-detalles-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/UA2TQWKYNFGMPGFYJL6S223C2I.jpg?auth=23f3b09ef279a8212347be65a62a1f0d8ca5129179d1adf584c7e026da37a157&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-21T18:57:43.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Visita del papa León XIV a Perú generó impacto económico de US$ 196 millones",
-        "summary": "La visita del papa León XIV al Perú, realizada entre el 11 y el 16 de noviembre pasado, generó un impacto económico de S/ 680 millones (US$ 196 millones), cifra que superó en más del doble las proyecciones iniciales, según informó este lunes el canciller Carlos Espá.",
+        "title": "El Niño: mayor riesgo de plagas amenaza principales cultivos hasta febrero 2027",
+        "summary": "Sin embargo, en el Congreso JP busca restringir la importación de plaguicidas de uso agrícola. CCL y expertos advierten que ello trae riesgos para la operación agrícola y la agroexportación.",
         "source": "Gestión",
-        "url": "https://gestion.pe/peru/visita-del-papa-leon-xiv-a-peru-genero-impacto-economico-de-us-196-millones-noticia/",
-        "image": "https://gestion.pe/resizer/v2/M7U27OQWDRD3NK5ZBFLCHVRCWQ.jpg?auth=a4446cc7c8ee74031c1437b8f0a438ed2672f1666b0826f7f86c8f93f8b9a81c&smart=true&width=1096&height=787",
-        "publishedAt": "2026-12-22T03:10:06.000Z"
+        "url": "https://gestion.pe/economia/el-nino-mayor-riesgo-de-plagas-amenaza-principales-cultivos-hasta-febrero-2027-mientras-se-busca-limitar-importacion-de-plaguicidas-noticia/",
+        "image": "https://gestion.pe/resizer/v2/P7OHXGZDGRHULHE7VAFNIO7N6E.jpeg?auth=cc20599d780f62666a1514a05296322b75e2dc6f165a57262144b96f22cf2a5a&smart=true&width=1600&height=1065",
+        "publishedAt": "2026-12-22T10:51:00.000Z"
       },
       {
-        "title": "Luis Romero, presidente de Credicorp habla del “freno de mano” que tiene la economía peruana, ¿qué nos detiene?",
-        "summary": "El presidente del Directorio de Credicorp afirma que la economía puede crecer más de 5%, pero hay un factor que detiene dicha aceleración.",
+        "title": "Hoteles y restaurantes: Sunat da giro sobre quiénes pueden mantener el IGV de 8%",
+        "summary": "Sunat precisa cuándo los hoteles y restaurantes vinculados económicamente podrán mantener el IGV reducido. Conoce los requisitos y alcances.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/luis-romero-presidente-de-credicorp-habla-del-freno-de-mano-que-tiene-la-economia-peruana-que-nos-detiene-noticia/",
-        "image": "https://gestion.pe/resizer/v2/KIDVGDLP7NB37BOLFTXTBRHPOI.jpg?auth=bb50a7defe673724fdbde042b56201098a40ce8fe069fc5fda0187f412733221&smart=true&width=6000&height=4000",
-        "publishedAt": "2026-12-22T03:08:54.000Z"
+        "url": "https://gestion.pe/economia/hoteles-y-restaurantes-quienes-podran-mantener-el-igv-de-8-tras-nuevo-informe-de-sunat-noticia/",
+        "image": "https://gestion.pe/resizer/v2/U5SZJPVSUVFTPABOXQGTHQUSEQ.png?auth=c201d9ceb9360aef2d6eb3fd2876d10cf850d39d29f874fe3280b9c0b42ea3f7&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-22T10:48:00.000Z"
       },
       {
-        "title": "Dueño de Amador abre dos nuevos negocios en Miraflores: ¿qué conceptos traerá?",
-        "summary": "El grupo detrás de Terminal Pesquero y Amador alista el lanzamiento de Jacky Lee, de cocina asiática, y L33, un bar oculto en Miraflores. Además, evalúa ingresar al negocio del pollo a la brasa y retomar su expansión internacional, mientras busca sostener su crecimiento frente a los efectos de El Niño.",
+        "title": "BCRP subiría su tasa clave una vez más: ¿la economía peruana se sobrecalienta?",
+        "summary": "Si, por efecto del fenómeno de El Niño, la inflación superara el 7% interanual (acumulado en los últimos 12 meses), el Banco Central de Reserva del Perú (BCRP) podría subir su tasa de referencia en el corto plazo, pero solo una vez más, estima el BCP.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/orbe-group-abrira-dos-nuevos-restaurantes-en-lima-y-apunta-a-facturar-s-50-millones-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/VTAM6DCYCNGMHCA42UQUQZK7RY.jpeg?auth=c04e1976eefdc0d34d0332fe8af8c80eb5d3b188935c7e7ead785e0e53944954&smart=true&width=1600&height=886",
-        "publishedAt": "2026-12-22T02:45:30.000Z"
+        "url": "https://gestion.pe/tu-dinero/bcrp-subiria-su-tasa-clave-una-vez-mas-la-economia-peruana-se-sobrecalienta-noticia/",
+        "image": "https://gestion.pe/resizer/v2/7J72BWRABRATBOQSV4HFESOWUU.jpg?auth=45868eb60b59d881b3376e6cde4534362ebcc2b63b355208d529adab5adb6fbb&smart=true&width=1214&height=697",
+        "publishedAt": "2026-12-22T10:45:00.000Z"
       },
       {
-        "title": "¿Adiós al antiguo Risso?: Emblemático mall de Lince alista una transformación de US$ 8 millones",
-        "summary": "El Centro Comercial Risso alista una ampliación de US$ 8 millones que sumará 3,800 m² de área arrendable, nuevos espacios comerciales y cinco niveles. Conoce cómo cambiará el emblemático mall de Lince.",
+        "title": "Mercados e indicadores – Hoy martes 22 de diciembre",
+        "summary": "Para tomar las decisiones más acertadas de inversión, manténgase diariamente bien informado sobre el desempeño de las acciones de la plaza bursátil, de la variación de las principales variables del mercado financiero, así como de la evolución de los precios de los commodities. La cotización en el mercado de Londres el ",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/centro-comercial-risso-invertira-us-8-millones-en-ampliacion-y-sumara-nuevas-marcas-en-lince-noticia/",
-        "image": "https://gestion.pe/resizer/v2/L6PSCRXIHJEIFHN5F6HECGK7UU.webp?auth=18e1009796e51bcf9b218a96c3aff13084e622f922e2dac90aeaf6597b03973e&smart=true&width=1344&height=756",
-        "publishedAt": "2026-12-22T02:42:58.000Z"
+        "url": "https://gestion.pe/economia/mercados/mercados-e-indicadores-mastes-22-de-diciembre-2026-noticia/",
+        "image": "https://gestion.pe/resizer/v2/CKBJCXWQXVCTXHZN5ZAGTM66RE.jpg?auth=c935a9816683dbd514d89311dedaf60293df727aefbd90da56a9830e4813f2eb&smart=true&width=1280&height=720",
+        "publishedAt": "2026-12-22T10:30:00.000Z"
       },
       {
-        "title": "MEF: recursos para enfrentar el dengue estarán disponibles desde el miércoles",
-        "summary": "El titular del Ministerio de Economía y Finanzas (MEF), Elmer Cuba, informó que los recursos para financiar las acciones urgentes contra el dengue estarán disponibles desde el miércoles a primera hora.",
+        "title": "Teletrabajo por El Niño tiene un costo: roban datos de empresas y cotizan en la Dark web",
+        "summary": "Del teletrabajo a la dark web: los infostealers con IA ya ponen a la banca como el sector con más datos expuestos. En ese mercado, una tarjeta de débito se vende a US$ 5.",
         "source": "Gestión",
-        "url": "https://gestion.pe/peru/mef-recursos-para-enfrentar-el-dengue-estaran-disponibles-desde-este-miercoles-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BOMXUUDX75H2DC7DOE36WNSOJI.jpg?auth=abd7de664eaccf796c2c27d6533a5098ead63756156fb8a573c1345d1f949e41&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-22T01:24:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/teletrabajo-como-punto-de-entrada-asi-roban-datos-de-empresas-y-cuanto-valen-en-dark-web-noticia/",
+        "image": "https://gestion.pe/resizer/v2/QF26IV7XCVARJJUYQZYCMAGEDU.png?auth=e6ba9f87e032d62a991f82ba7a70f51450c09bd5d784c205da430295dbadb504&smart=true&width=750&height=463",
+        "publishedAt": "2026-12-22T10:30:00.000Z"
       },
       {
-        "title": "Producción eléctrica repunta, pero distribución está al tope, ¿riesgos en el horizonte?",
-        "summary": "Osinergmin dicta medida buscando que intermitencia en generación con eólicas y solares no afecte producción de la energía, pero el COES advierte que eso no es suficiente.",
+        "title": "Central Plaza Los Olivos, el primer mall del distrito, se adelanta y fija su apertura: los detalles",
+        "summary": "Comerciantes de Gamarra, Polvos Azules y el Mercado Central levantan Central Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio. Además, abrirá en noviembre de 2027 con entre 40 y 50 marcas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/produccion-electrica-repunta-en-noviembre-pero-su-distribucion-esta-al-tope-peru-podria-enfrentar-apagones-u-otros-riesgos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ZDBVPYPE4RFFRLVVZZLMRDSJCE.jpg?auth=5dbce54312e8ac4f7d7397618349da59e23aba790ce0b1027326fd6e79226c98&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-22T01:18:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/",
+        "image": "https://gestion.pe/resizer/v2/MFGT63K3VJDJNLX3OBC3EWOKDQ.png?auth=b2d334d3388ca4e8e5b35da8cb8084f1e6f87509bdbff40a5a335644ecf044d1&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-22T10:15:00.000Z"
       },
       {
-        "title": "Licitaciones de agencias de medios: criterios para una elección adecuada",
-        "summary": "La Asociación de Agencias de Medios del Perú (AAM Perú) publicó un manual para profesionalizar el mercado publicitario.",
+        "title": "OIG Perú replantea 63 pozos en el Lote X: ¿qué cambios prepara para su operación de Piura?",
+        "summary": "La operadora presentó ante el Senace un Informe Técnico Sustentatorio para reubicar 49 pozos en Patria y 14 en Órganos Norte. El proyecto también contempla cambios en plataformas, vías de acceso, líneas de flujo e infraestructura para el manejo de hidrocarburos y gas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/licitaciones-de-agencias-de-medios-criterios-para-una-eleccion-adecuada-noticia/",
-        "image": "https://gestion.pe/resizer/v2/X7LWEHWUXZH5VIDLSPME33GCJI.jpg?auth=3399f849468cc70df9d2d3c58a93332059e9adc7205f01ac28cd9b0e6fe0e3eb&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-22T01:02:41.000Z"
+        "url": "https://gestion.pe/economia/empresas/oig-peru-reubicara-63-pozos-y-modificara-infraestructura-del-lote-x-en-piura-noticia/",
+        "image": "https://gestion.pe/resizer/v2/SHAU4CYAUFD75E5E6425CNWJBU.jpeg?auth=6b3b0bc511238889ff37bcdeded53937d7f9279356efe229553e3ddd2f32f8d7&smart=true&width=1024&height=601",
+        "publishedAt": "2026-12-22T10:15:00.000Z"
       },
       {
-        "title": "SBS e Indecopi investigan a Interbank tras interrupción en sus servicios",
-        "summary": "El Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (Indecopi) informó que inició una investigación preliminar a Interbank tras el reportes de usuarios que no pudieron operar este domingo ni en la aplicación móvil ni en los cajeros automáticos del banco.",
+        "title": "Nubia apunta a ganar mercado en Perú y proyecta crecer 2 puntos en 2027: la estrategia",
+        "summary": "La marca de smartphones Nubia, de ZTE, apunta a fortalecer su posicionamiento en el mercado peruano y ganar una mayor participación durante el 2027. Para ello, prepara el lanzamiento de cuatro nuevos modelos orientados al segmento gamer, con precios que partirán desde los S/ 799 y llegarán hasta los S/ 1,699, como part",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/indecopi-inicia-investigacion-a-interbank-por-fallas-en-su-app-y-cajeros-automaticos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2OII2COQZBF7DPPSJFJEAZFJMQ.jpg?auth=daf657d9ce5247f2d8623dab0d251bdd9f7bec556b787d8627c1fe45d5baa1ef&smart=true&width=2164&height=1223",
-        "publishedAt": "2026-12-22T00:24:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/nubia-apunta-a-ganar-mercado-en-peru-proyecta-crecer-2-puntos-en-2027-y-lanzara-cuatro-modelos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/V7NOVIPEXZEMRB64TRV6S4WJ3A.jpg?auth=db3bf2d7093cf5919401f6c0a696d446e3ffd234d3f834cc8059f39ee41cc4b4&smart=true&width=1200&height=778",
+        "publishedAt": "2026-12-22T10:12:00.000Z"
       }
     ],
     "sociedad": [
@@ -204,12 +204,12 @@
         "publishedAt": "2026-11-01T07:00:00.000Z"
       },
       {
-        "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - La Prensa Gráfica",
-        "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; La Prensa Gráfica",
-        "source": "La Prensa Gráfica",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
+        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
+        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
         "image": "",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
+        "publishedAt": "2026-10-02T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -354,6 +354,14 @@
         "publishedAt": "2026-12-21T21:59:00.000Z"
       },
       {
+        "title": "Claro Perú se prepara con IA y más de 27,500 baterías para El Niño - DPL News",
+        "summary": "Claro Perú se prepara con IA y más de 27,500 baterías para El Niño &nbsp;&nbsp; DPL News",
+        "source": "DPL News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qRDIySVZwZGxjaGxFV2kzZWRSSHhGUnRmajRGN2hNYXhPZDNUVk5PUDBmOUREZVAwU2VnX05IUDJfeEdHZThBZFB5QWF0YWJQeTRuTGdLbzAwb1h1SHlfWE50NmNwRUNsR1VJNFNQY3hnSnVncjJYVlZSeUE2UQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-21T21:25:03.000Z"
+      },
+      {
         "title": "Peruano crea startup de inteligencia artificial que automatiza llamadas de empresas con agentes de voz - La República",
         "summary": "Peruano crea startup de inteligencia artificial que automatiza llamadas de empresas con agentes de voz &nbsp;&nbsp; La República",
         "source": "La República",
@@ -400,14 +408,6 @@
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDZjSC1DV2lIUzUzbEdwTTlJM2pKSjMxVUxsOTIxVHBPTFFrTERQVFgwUWIwUUN3aE9MTEdZQTJ0YS11SFFwZ3QtVVF3S094bEpaZ1pDS3hhbFc3R3FLR2JGTUtxVXI2eUEwQVdaZDFFanZXNlhsNUItTDc1N2Q3TlhLRVcwWEhXaHhuNEhobV9OT1JUVFcwUWplalZvejVyTDViaDdKNEdiUHJIRHNqY2RYZTNjUUZvQlpZc3NnMEh2QVBsdFlZZldmTWNZcDlq?oc=5",
         "image": "",
         "publishedAt": "2026-12-16T10:00:00.000Z"
-      },
-      {
-        "title": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos - AgroLatam",
-        "summary": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos &nbsp;&nbsp; AgroLatam",
-        "source": "AgroLatam",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFdzOVNpeS1CcVNSeGk4ekJuSkxrX3ZUakhJbVNZX1FraUFvX0p5a1ZPV3J1NVgzX0x2c09Lc3JhLXdvNk1PVTJ6ZldzdEhORF9xcjk4NmJ1WHhheVlEeV84N0JfN2pBMTRjaVQ4cHlqYzk2MUJBakdkTU1qcTdjWjg4NUF6bExXdjlvR1NDd1BTbExoaEdHcXlQQ0RRbnZDZXZZc0hhWTZja2lMdmZFaVl3T2ctMnJxbVJ4RlBEYmlYZW5LV05hVXdBWFFFX05FZWlET3lR?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-15T21:10:54.000Z"
       }
     ],
     "tendencias": [
@@ -502,14 +502,6 @@
         "publishedAt": "2026-12-10T08:00:00.000Z"
       },
       {
-        "title": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 - Facebook",
-        "summary": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 &nbsp;&nbsp; Facebook",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSDdBaU9OczNqNXlTN0djaHVuMjgxdXpVNlpzMmxzSG45WXdIb1FkRnQ5UGhUV2VnVFk4ak9CbHdYclYzVW9yd3ZMRVhDS3BmRDVkSEFUMDJfazJyV0lWTGU1VzNXQ3l5dHF6REkwRThLMzhGZndNNk1qZlk5WG1VTDBZakdTVUJSdmlYT0M0R2RvbGNmMDlDalhoVFNPZjB0YkFDNG80VHJuWWxqdnZUMFEtRmJnYlRnRDBkdXktQ2ZETXYyNDFGSzVSbGxlVVdNcG9hYWV1UEh1SDdhcEl6LWg3UTYxZ3FRSTY0?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
         "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
         "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
         "source": "El Men",
@@ -540,6 +532,14 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOWxiNGw4N1RfcmZ4ZFcxSFZYM0JOM0NBRndjYnV5bVZfejI2dktWZ1hBQ0h1MlVTLVE5bnNjMWZDdG44LVpMd3RueDdBYlFZb3c0SkYtTnFGU2U1YmdMUzNyeXRTUi1WX2xDR0gwdnc1bWhPeW41ZERuX09QakVjRVlnLS16YmliU2Z6NEZxYk41NTJJYlA3UDR1N0tnaGEtZzdmS0dZYlkxYl9sc0REOVNhV0plWTVPTXV5aVg2Q2VZS2ZGejBKOFJJdUU5X1pJRC1vYXBsZjN0dUZEWVYwRFpmRQ?oc=5",
         "image": "",
         "publishedAt": "2026-11-20T08:00:00.000Z"
+      },
+      {
+        "title": "¡Beatles con orquesta! Yellow Submarine revive en Lima con show espectacular - Trome.com",
+        "summary": "¡Beatles con orquesta! Yellow Submarine revive en Lima con show espectacular &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb05Ub0h3aEhwODg1TWEwbkhPZS1mQXczb3VUOG9EaWs4M285c29DaUxxVkkyUmU5blI5RzJXWGJUYk9oN2d1Y0VOX2tNaGVHMWo4MTZXMFlfUTZDc295T3JuMllZRU13SXN6Qk5FdXEzZmtxUXR5bmxnMjlwZ01RTS1WMFFBVUJnUUNla3dTREVkb19HWXY3aXM1VDdZV1FzRURnNFFpWmFQWGZJTUc1NXBVbGJnVXQ1TmfSAc4BQVVfeXFMT3lVWGo2bVNHX3pkN1JQLTB4SzZtTHhoWUhFNEFJelJFNGUzS3V3TlhUMkpYZ2NJWVZSWVhSaXduT1ZadWpmNWtiWEZPbElna09rTUtWbWV4a2lRaTdMSi14OGpaTTYzMHo1aFFzc0pYWmkwQ1l0RFRRRldueWZYNlUwVTlGZDlzUnNGMmxJNWZybGFra1U5dFpkTDd4VXA4NVJLOWZ1R0dqekoxQWdYOXdRN0JkUVFQM0V1N1NweEpTR3duSFM4VVJ3MU1QUnc?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-19T08:00:00.000Z"
       }
     ],
     "cultura": [
