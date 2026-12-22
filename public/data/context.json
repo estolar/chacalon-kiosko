@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:35:02.453Z",
+  "generatedAt": "2026-12-22T03:53:01.835Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,20 +24,44 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Ministro de Transportes y Comunicaciones: “Esperamos hacía finales de 2027 salir a concursar las líneas 3 y 4 del Metro de Lima”",
-        "summary": "El ministro de Transportes y Comunicaciones, Angello Tangherlini, cuestionó que los gobiernos anteriores no hayan descolmatado “ni un solo milímetro de material en los ríos” como preparación para el fenómeno de El Niño. También refirió que la instalación de un puente modular, ante el escenario de la caída de un puente ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/ministro-de-transportes-y-comunicaciones-esperamos-hacia-finales-de-2027-salir-a-concursar-las-lineas-3-y-4-del-metro-de-lima-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/IXYI7YTO4NEVRGBWVJBTJJKFYI.jpg?auth=ae366cad356086c1488b4174ac587c7f1cc6db83a3bb98604fb264eb7a6e347d&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-21T21:55:00.000Z"
-      },
-      {
         "title": "El 80% considera que la minería ilegal representa un grave riesgo para el país, según encuesta de Datum",
         "summary": "La minería ilegal, en los últimos años, ha extendido sus tentáculos y en asociación con el crimen organizado se ha convertido en uno de los principales males del país. El 80% de los ciudadanos considera que esta actividad representa, en la actualidad, una amenaza grave para el Perú, según la última encuesta de Datum pa",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/el-80-considera-que-la-mineria-ilegal-representa-un-grave-riesgo-para-el-pais-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/GA2XEENFMREM3HN5DDX4QR3BXA.jpg?auth=1f1e839839262f734831ac41346e154d0ce4f025909239c851626f444e065f88&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-21T21:54:52.000Z"
+        "publishedAt": "2026-12-22T03:31:00.000Z"
+      },
+      {
+        "title": "Ministro Ernesto Álvarez sobre Alejandro Toledo: “Es inadmisible el indulto”",
+        "summary": "El ministro de Justicia, Ernesto Álvarez, sostuvo que el pedido de indulto humanitario para Alejandro Toledo es inadmisible porque su condena aún no ha sido ratificada. La familia del expresidente solicitó el beneficio por los problemas de salud que afronta durante su reclusión.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/ministro-ernesto-alvarez-sobre-alejandro-toledo-es-inadmisible-el-indulto-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/3CRSHDO3D5H3HDW7XG7KV5VHJY.jpg?auth=5f88b10c79da60e4da29c76b345bf29e86392653e08d2a7108d5a93b0641c692&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-22T02:26:29.000Z"
+      },
+      {
+        "title": "Álvaro Vargas Llosa entrega copias de sus cartas credenciales como embajador del Perú en EE.UU. y anuncia prioridades de su gestión",
+        "summary": "Álvaro Vargas Llosa confirmó el inicio de sus funciones como embajador del Perú en Estados Unidos y expuso los principales ejes de su misión diplomática. Entre ellos figuran el fortalecimiento de las relaciones bilaterales y la atención a la comunidad peruana residente en ese país.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/alvaro-vargas-llosa-entrega-copias-de-sus-cartas-credenciales-como-embajador-del-peru-en-eeuu-y-anuncia-prioridades-de-su-gestion-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/P33XPDMKHVBPJCB6IZL2S3PP5U.jpg?auth=023b78cadf45ef2b626d4b98a355fd74e2f5561491ff116f169833b4b0e3ee98&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-22T01:46:50.000Z"
+      },
+      {
+        "title": "Ministro de Transportes y Comunicaciones: “Esperamos hacía finales de 2027 salir a concursar las líneas 3 y 4 del Metro de Lima”",
+        "summary": "El ministro de Transportes y Comunicaciones, Angello Tangherlini, cuestionó que los gobiernos anteriores no hayan descolmatado “ni un solo milímetro de material en los ríos” como preparación para el fenómeno de El Niño. También refirió que la instalación de un puente modular, ante el escenario de la caída de un puente ",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/ministro-de-transportes-y-comunicaciones-esperamos-hacia-finales-de-2027-salir-a-concursar-las-lineas-3-y-4-del-metro-de-lima-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/IXYI7YTO4NEVRGBWVJBTJJKFYI.jpg?auth=ae366cad356086c1488b4174ac587c7f1cc6db83a3bb98604fb264eb7a6e347d&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-21T23:55:00.000Z"
+      },
+      {
+        "title": "Canciller tras rechazo a censura en el Congreso: “Ya pasamos la página política (…) quiero invocar a mantener ese espíritu de unidad”",
+        "summary": "El ministro de Relaciones Exteriores, Carlos Espá, afirmó que luego de rechazarse la moción de censura en su contra y de “pasar la página política”, lo que continúa es mantener el espíritu de alegría y de unidad que caracterizó a nuestro país durante la visita del papa León XIV.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-tras-rechazo-a-censura-ya-pasamos-la-pagina-politica-quiero-invocar-a-mantener-ese-espiritu-de-alegria-y-de-unidad-papa-leon-xiv-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/WCGDRWAZR5BCBGWALUUOVMFZUY.jpg?auth=10054cfaa10b58166e80c43778b4ed8a47896727cc018761d88a339f2f4ba5dc&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-21T23:16:26.000Z"
       },
       {
         "title": "Keiko Fujimori agradece cooperación de cinco países en la prevención y respuesta frente al Fenómeno El Niño",
@@ -54,88 +78,64 @@
         "url": "https://elcomercio.pe/politica/heber-lopez-en-vivo-pleno-de-la-camara-de-diputados-suspende-por-120-dias-a-legislador-del-obras-detenido-por-manejar-ebrio-votacion-debate-detalles-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/UA2TQWKYNFGMPGFYJL6S223C2I.jpg?auth=23f3b09ef279a8212347be65a62a1f0d8ca5129179d1adf584c7e026da37a157&smart=true&width=1920&height=1080",
         "publishedAt": "2026-12-21T18:57:43.000Z"
-      },
-      {
-        "title": "Presidente de la Cámara de Diputados: “La semana de representación no es una opción, ni un periodo de descanso”",
-        "summary": "El presidente de la Cámara de Diputados, Oscar Reto (Partido del Buen Gobierno), afirmó que la semana de representación “no es una opción, ni un periodo de descanso”, sino una “obligación esencial” de la labor parlamentaria para escuchar y recoger las demandas de la ciudadanía.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/oscar-reto-presidente-de-la-camara-de-diputados-la-semana-de-representacion-no-es-una-opcion-ni-un-periodo-de-descanso-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/U2WJXWILIFDQPOOZ2PF3KCYDJA.jpg?auth=d1e838b1739156cfc7e59c21ad2cafb40f98d76fda5b9de44fa34420f4b0b1a3&smart=true&width=2047&height=1365",
-        "publishedAt": "2026-12-21T18:14:34.000Z"
-      },
-      {
-        "title": "¿Dónde están los ‘líderes’?",
-        "summary": "Hace seis meses tuvimos más de 30 candidatos a la presidencia y miles de aspirantes al Congreso. Decenas de partidos lanzaban candidatos o le hacían un espacio a quienes querían ser jefes de Estado. Hoy los protagonistas en el escenario político son algunos pocos ministros, quizás un 10% de los miembros del Parlamento ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/donde-estan-los-lideres-por-enrique-castillo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/RO4OSMJYNVD7FLH6FIXW5E3L5A.png?auth=2753dcf830a73299a9226f173026e300c01edf25ef6a0a7e7425082e1f1b7582&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-21T16:36:34.000Z"
-      },
-      {
-        "title": "Congreso: Convocan a Junta de Portavoces Conjunta del Senado y diputados para este martes 22 de diciembre",
-        "summary": "Este martes 22 de diciembre, a partir de las 9:30 a.m., se realizará la sesión de la Junta de Portavoces Conjunta, integrada por la Mesa Directiva del Congreso de la República y los portavoces de los grupos parlamentarios del Senado y de la Cámara de Diputados.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/congreso-convocan-a-junta-de-portavoces-conjunta-del-senado-y-diputados-para-este-martes-22-de-diciembre-miguel-torres-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/POFBT27JHVFNLJLEAG3V2MQ444.jpg?auth=3d634aa055438dd12c52feac562d9633a6593cbad2074dc42e026561c85dd7aa&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-21T16:34:45.000Z"
       }
     ],
     "economia": [
-      {
-        "title": "Rústica lleva formato campestre a mall de Cencosud en Lima y define aperturas para 2027",
-        "summary": "Rústica invierte más de US$ 1.5 millones en un espacio de 8,000 m2 en Cenco Lima Sur. Además, negocia máster franquicias con grupos de Ecuador y Chile. ¿Qué más alista para 2027?",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/rustica-invierte-mas-de-us-15-millones-en-cenco-lima-sur-y-avanza-su-salida-al-exterior-noticia/",
-        "image": "https://gestion.pe/resizer/v2/DUCUTPYAEFHURMGWN63YI64THM.jpg?auth=c1ed46d708f83d320bc760c5595fbd9d08b131e5bb448797b0b8c8020a35327a&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-21T22:14:36.000Z"
-      },
-      {
-        "title": "Mincetur aprueba propuesta del plan que marcará la promoción turística del Perú en 2027",
-        "summary": "Los destinos peruanos se preparan para una nueva apuesta de promoción. Conoce qué plantea Mincetur para el turismo en 2027.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/mincetur-aprueba-propuesta-del-plan-que-marcara-la-promocion-turistica-del-peru-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ZATG7VUEQNFHZBBWTKYV5HE444.png?auth=9b9e2ca4000a6c52688f072b06bc24ce25b9d6ef9ad8d2b4aea0448009c204d0&smart=true&width=1448&height=1086",
-        "publishedAt": "2026-12-21T21:01:24.000Z"
-      },
-      {
-        "title": "Condestable: Rio2 revelará en enero opciones para ampliar su mina de cobre en Cañete",
-        "summary": "La minera canadiense Rio2 prepara la expansión de Condestable, su mina de cobre en Cañete, mientras su mina de oro en Chile ya alcanzó la producción comercial. ¿Qué planes tiene para el Perú?",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/condestable-minera-canadiense-eleva-apuesta-por-el-cobre-en-canete-con-plan-de-expansion-noticia/",
-        "image": "https://gestion.pe/resizer/v2/HQTKH45HTJBJ7HMD7T2CKQKKNE.jpg?auth=33f1f6761bd4e65e054765fc254ed377fa915068a5fa96cef0a5b3ec3368f9ce&smart=true&width=1200&height=801",
-        "publishedAt": "2026-12-21T20:55:38.000Z"
-      },
       {
         "title": "Visita del papa León XIV a Perú generó impacto económico de US$ 196 millones",
         "summary": "La visita del papa León XIV al Perú, realizada entre el 11 y el 16 de noviembre pasado, generó un impacto económico de S/ 680 millones (US$ 196 millones), cifra que superó en más del doble las proyecciones iniciales, según informó este lunes el canciller Carlos Espá.",
         "source": "Gestión",
         "url": "https://gestion.pe/peru/visita-del-papa-leon-xiv-a-peru-genero-impacto-economico-de-us-196-millones-noticia/",
         "image": "https://gestion.pe/resizer/v2/M7U27OQWDRD3NK5ZBFLCHVRCWQ.jpg?auth=a4446cc7c8ee74031c1437b8f0a438ed2672f1666b0826f7f86c8f93f8b9a81c&smart=true&width=1096&height=787",
-        "publishedAt": "2026-12-21T20:52:00.000Z"
+        "publishedAt": "2026-12-22T03:10:06.000Z"
       },
       {
-        "title": "Chavimochic alista adjudicación total en 2027: da paso clave con presa y esto es lo que viene",
-        "summary": "Con firma vinculada a la presa Palo Redondo, el Gobierno de Keiko Fujimori destrabaría más de S/ 4,000 millones en inversiones. Además, así serán los avances con Majes Siguas el próximo año.",
+        "title": "Luis Romero, presidente de Credicorp habla del “freno de mano” que tiene la economía peruana, ¿qué nos detiene?",
+        "summary": "El presidente del Directorio de Credicorp afirma que la economía puede crecer más de 5%, pero hay un factor que detiene dicha aceleración.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/chavimochic-da-paso-con-presa-palo-redondo-mientras-se-alista-para-adjudicacion-total-en-el-2027-lo-que-viene-en-peru-segun-el-midagri-noticia/",
-        "image": "https://gestion.pe/resizer/v2/DVEAY6IUEBCI5N3CMIONE2BONU.jpg?auth=1bd778fedfe103f7451292504108771b238783e23605bc222db7e14443681835&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-21T20:51:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/luis-romero-presidente-de-credicorp-habla-del-freno-de-mano-que-tiene-la-economia-peruana-que-nos-detiene-noticia/",
+        "image": "https://gestion.pe/resizer/v2/KIDVGDLP7NB37BOLFTXTBRHPOI.jpg?auth=bb50a7defe673724fdbde042b56201098a40ce8fe069fc5fda0187f412733221&smart=true&width=6000&height=4000",
+        "publishedAt": "2026-12-22T03:08:54.000Z"
       },
       {
-        "title": "BCRP eleva el impacto de El Niño en la economía peruana: restaría 2.3 puntos en 2026 y 2027",
-        "summary": "En la presentación del último reporte de inflación del 2026, el Banco Central de Reserva del Perú aumentó su proyección del costo total del impacto del Fenómeno El Niño durante este año y el próximo.",
+        "title": "Dueño de Amador abre dos nuevos negocios en Miraflores: ¿qué conceptos traerá?",
+        "summary": "El grupo detrás de Terminal Pesquero y Amador alista el lanzamiento de Jacky Lee, de cocina asiática, y L33, un bar oculto en Miraflores. Además, evalúa ingresar al negocio del pollo a la brasa y retomar su expansión internacional, mientras busca sostener su crecimiento frente a los efectos de El Niño.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-extraordinario-le-restaria-23-puntos-al-crecimiento-del-peru-en-2026-y-2027-segun-el-bcrp-noticia/",
-        "image": "https://gestion.pe/resizer/v2/LQKF42LJKVCVXORSXQY5DOWGSM.jpeg?auth=2c78b9fc97f7a6c31f999d4a3e78bef714657ab4a2365419a9aabcce6dc5cd1b&smart=true&width=1600&height=1068",
-        "publishedAt": "2026-12-21T20:40:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/orbe-group-abrira-dos-nuevos-restaurantes-en-lima-y-apunta-a-facturar-s-50-millones-en-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/VTAM6DCYCNGMHCA42UQUQZK7RY.jpeg?auth=c04e1976eefdc0d34d0332fe8af8c80eb5d3b188935c7e7ead785e0e53944954&smart=true&width=1600&height=886",
+        "publishedAt": "2026-12-22T02:45:30.000Z"
       },
       {
-        "title": "De la aristocracia a Star Wars: la travesía económica de la alpaca",
-        "summary": "La alpaca peruana pasó de las pequeñas estancias andinas a conquistar los mercados internacionales. Así evolucionó su industria.",
+        "title": "¿Adiós al antiguo Risso?: Emblemático mall de Lince alista una transformación de US$ 8 millones",
+        "summary": "El Centro Comercial Risso alista una ampliación de US$ 8 millones que sumará 3,800 m² de área arrendable, nuevos espacios comerciales y cinco niveles. Conoce cómo cambiará el emblemático mall de Lince.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/alpacas-de-peru-de-la-aristocracia-a-star-wars-la-travesia-economica-de-este-camelido-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CA25UDIE3JFMRLPOSBW5TG2ZWY.jpg?auth=0ad97dea07f9503d35da67992f72ba4b85ee0d94b987046fed3f4e1da1ac50c5&smart=true&width=5380&height=3586",
-        "publishedAt": "2026-12-21T20:32:52.000Z"
+        "url": "https://gestion.pe/economia/empresas/centro-comercial-risso-invertira-us-8-millones-en-ampliacion-y-sumara-nuevas-marcas-en-lince-noticia/",
+        "image": "https://gestion.pe/resizer/v2/L6PSCRXIHJEIFHN5F6HECGK7UU.webp?auth=18e1009796e51bcf9b218a96c3aff13084e622f922e2dac90aeaf6597b03973e&smart=true&width=1344&height=756",
+        "publishedAt": "2026-12-22T02:42:58.000Z"
+      },
+      {
+        "title": "MEF: recursos para enfrentar el dengue estarán disponibles desde el miércoles",
+        "summary": "El titular del Ministerio de Economía y Finanzas (MEF), Elmer Cuba, informó que los recursos para financiar las acciones urgentes contra el dengue estarán disponibles desde el miércoles a primera hora.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/peru/mef-recursos-para-enfrentar-el-dengue-estaran-disponibles-desde-este-miercoles-noticia/",
+        "image": "https://gestion.pe/resizer/v2/BOMXUUDX75H2DC7DOE36WNSOJI.jpg?auth=abd7de664eaccf796c2c27d6533a5098ead63756156fb8a573c1345d1f949e41&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-22T01:24:00.000Z"
+      },
+      {
+        "title": "Producción eléctrica repunta, pero distribución está al tope, ¿riesgos en el horizonte?",
+        "summary": "Osinergmin dicta medida buscando que intermitencia en generación con eólicas y solares no afecte producción de la energía, pero el COES advierte que eso no es suficiente.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/produccion-electrica-repunta-en-noviembre-pero-su-distribucion-esta-al-tope-peru-podria-enfrentar-apagones-u-otros-riesgos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/ZDBVPYPE4RFFRLVVZZLMRDSJCE.jpg?auth=5dbce54312e8ac4f7d7397618349da59e23aba790ce0b1027326fd6e79226c98&smart=true&width=1536&height=1024",
+        "publishedAt": "2026-12-22T01:18:00.000Z"
+      },
+      {
+        "title": "Licitaciones de agencias de medios: criterios para una elección adecuada",
+        "summary": "La Asociación de Agencias de Medios del Perú (AAM Perú) publicó un manual para profesionalizar el mercado publicitario.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/licitaciones-de-agencias-de-medios-criterios-para-una-eleccion-adecuada-noticia/",
+        "image": "https://gestion.pe/resizer/v2/X7LWEHWUXZH5VIDLSPME33GCJI.jpg?auth=3399f849468cc70df9d2d3c58a93332059e9adc7205f01ac28cd9b0e6fe0e3eb&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-22T01:02:41.000Z"
       },
       {
         "title": "SBS e Indecopi investigan a Interbank tras interrupción en sus servicios",
@@ -143,7 +143,7 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/empresas/indecopi-inicia-investigacion-a-interbank-por-fallas-en-su-app-y-cajeros-automaticos-noticia/",
         "image": "https://gestion.pe/resizer/v2/2OII2COQZBF7DPPSJFJEAZFJMQ.jpg?auth=daf657d9ce5247f2d8623dab0d251bdd9f7bec556b787d8627c1fe45d5baa1ef&smart=true&width=2164&height=1223",
-        "publishedAt": "2026-12-21T20:24:35.000Z"
+        "publishedAt": "2026-12-22T00:24:00.000Z"
       }
     ],
     "sociedad": [
@@ -196,20 +196,20 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
-        "title": "Gobierno aprueba Política General 2026-2031 para recuperar la seguridad y destrabar el crecimiento - tvperu.gob.pe",
-        "summary": "Gobierno aprueba Política General 2026-2031 para recuperar la seguridad y destrabar el crecimiento &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFhmTkxTV0lrX043M2FjQ2pwU25kVzJVNWZaYVlacVhCcVdYcVpwdGMyd1dRN19td1dKRDVhRU1WZUlBWHdZRTItTWFmNHRVdFlrTHJQZXgyNy1nVUFIcU5vZ2REZWpaVi1iemd0M2RhS0c4N3d6bUtKSXc4X2F3c2xSX2hWUVlON2JUNVJ0Ry1Lci1YZllXRTF4cXJuV3dnaHZORE93NXZma3oxbjVhaHZ4aE9jVW5mWkt3eDlaYlBaZC0taVQyTzJNMkVuU0tOR3dBWHF6T0ZPZw?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-12T16:22:08.000Z"
-      },
-      {
         "title": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación - El Comercio Perú",
         "summary": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación &nbsp;&nbsp; El Comercio Perú",
         "source": "El Comercio Perú",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUdqY3h2WlZWdWJ0TXc5d2JveHZDOFF4SjRGclA5YUJBcmp4c3l4WkRkMUF5TlFCOG5UUWJPOHN4RXdGdEZVSWJiWjJSRXdxVUZzdVZLSVRrV2NwVmN2UkQ5X091eXFGam44TTZ0WmNmazJFVWJaODItWDVBMWdnNG9xZjJqQ2NrTDZHQzVrMnoxVks4NU1lOWYtX1N0SFBraW96WEJIb0Nxb1ZqMUREZnRFVER1b3NiZDI1WWcyemNRRmZvSEtpWFNnMEFCYkpGUnVXOXRzV2szSTNwQmNlRUhFNNIB9wFBVV95cUxQSUpjZ3A3XzB1Q01jcFo4NGViaEl5WnVadkpTZE1DRUNmMHQ3NGV1WlY5eEpDak05R3o4YjhiSmdwNXd3LVNJQmljVkZxa0hRM3BvcUN2SnBCYk9vYzhNZEUzckpxMkVpYWZTU1d0bUdJbVFZbEsyQnF3TUtaMTd2U29rcEwxWUVPSldCOTEtb0c2T1Q0Wll2OUhuN3ZNYy1MMFZNTUVUTEZRd3BkUzc3NlhqSDV1bHFOd082ZGl4ZjNQODY2T1RtSjZjZndra2pWWFllR2xDMTlTWlQ0UDFFQ05XZDAwSTkxcDRpbVVKRVFvZmViYTlB?oc=5",
         "image": "",
         "publishedAt": "2026-11-01T07:00:00.000Z"
+      },
+      {
+        "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - La Prensa Gráfica",
+        "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; La Prensa Gráfica",
+        "source": "La Prensa Gráfica",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-30T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -220,14 +220,6 @@
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVTdWbnZoTmtYZmJyZjNsZnVRa0xaS3BXMjQ3bGZfMVZGZnd0ejBCRnBiVFRZWXFUSm5PejE4QnBSNVR2YjNtVy13bFhGeW1NWEpuOENodWhLbjY0eV9vSndYSnRfbEZnZVI4Sl8tQUtqaTBiRGV4b1BLSy15N09IUDBFVkV1TmVPOG1BdFJXQ3M5TEZRMUpZWDVUSUljNlhWZTRFRDdyUG9OM1hWcktJMkJER0NMR090S2hFMDJmeFBKREVsbE9fU1JOUGl5R1o3dFBweE9HTS1XR2s?oc=5",
         "image": "",
         "publishedAt": "2026-12-17T01:48:41.000Z"
-      },
-      {
-        "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
-        "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
       },
       {
         "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
@@ -276,6 +268,14 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
         "image": "",
         "publishedAt": "2026-09-30T07:00:00.000Z"
+      },
+      {
+        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
+        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -386,14 +386,6 @@
         "publishedAt": "2026-12-18T16:33:58.000Z"
       },
       {
-        "title": "La IA no reemplaza al profesor: sin orientación, los alumnos no pueden sacarle el máximo provecho - tvperu.gob.pe",
-        "summary": "La IA no reemplaza al profesor: sin orientación, los alumnos no pueden sacarle el máximo provecho &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0hIX1k2b1F4RGlNMGlwR0U0UnJRTlNLRnZCRlRHeVFDM1JmUFN6X3BFN1N6cXZQSEJzRTlkc2F6NzB3MUdieHdFLWlMQm1aOHU3bnRvRDVvakpiNnZJVVJPSGlVLUx2bjJaaUplVkhZbDZocS15ODNJNEJnZ2c5UXl1bkpZdkZFY2lvSHc3Z0hoaXktaTlIdG5fT0JDOXVLMXhyTTM2Z0xERTdzSktTLU1PaDkxOVBkOG8wN0RaOWZjalk?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-17T23:00:00.000Z"
-      },
-      {
         "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
         "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
         "source": "Facebook",
@@ -408,6 +400,14 @@
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDZjSC1DV2lIUzUzbEdwTTlJM2pKSjMxVUxsOTIxVHBPTFFrTERQVFgwUWIwUUN3aE9MTEdZQTJ0YS11SFFwZ3QtVVF3S094bEpaZ1pDS3hhbFc3R3FLR2JGTUtxVXI2eUEwQVdaZDFFanZXNlhsNUItTDc1N2Q3TlhLRVcwWEhXaHhuNEhobV9OT1JUVFcwUWplalZvejVyTDViaDdKNEdiUHJIRHNqY2RYZTNjUUZvQlpZc3NnMEh2QVBsdFlZZldmTWNZcDlq?oc=5",
         "image": "",
         "publishedAt": "2026-12-16T10:00:00.000Z"
+      },
+      {
+        "title": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos - AgroLatam",
+        "summary": "Palta Hass frente a El Niño: Perú apuesta por la inteligencia artificial para reducir costos &nbsp;&nbsp; AgroLatam",
+        "source": "AgroLatam",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFdzOVNpeS1CcVNSeGk4ekJuSkxrX3ZUakhJbVNZX1FraUFvX0p5a1ZPV3J1NVgzX0x2c09Lc3JhLXdvNk1PVTJ6ZldzdEhORF9xcjk4NmJ1WHhheVlEeV84N0JfN2pBMTRjaVQ4cHlqYzk2MUJBakdkTU1qcTdjWjg4NUF6bExXdjlvR1NDd1BTbExoaEdHcXlQQ0RRbnZDZXZZc0hhWTZja2lMdmZFaVl3T2ctMnJxbVJ4RlBEYmlYZW5LV05hVXdBWFFFX05FZWlET3lR?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-15T21:10:54.000Z"
       }
     ],
     "tendencias": [
@@ -502,6 +502,14 @@
         "publishedAt": "2026-12-10T08:00:00.000Z"
       },
       {
+        "title": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 - Facebook",
+        "summary": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 &nbsp;&nbsp; Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSDdBaU9OczNqNXlTN0djaHVuMjgxdXpVNlpzMmxzSG45WXdIb1FkRnQ5UGhUV2VnVFk4ak9CbHdYclYzVW9yd3ZMRVhDS3BmRDVkSEFUMDJfazJyV0lWTGU1VzNXQ3l5dHF6REkwRThLMzhGZndNNk1qZlk5WG1VTDBZakdTVUJSdmlYT0M0R2RvbGNmMDlDalhoVFNPZjB0YkFDNG80VHJuWWxqdnZUMFEtRmJnYlRnRDBkdXktQ2ZETXYyNDFGSzVSbGxlVVdNcG9hYWV1UEh1SDdhcEl6LWg3UTYxZ3FRSTY0?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      },
+      {
         "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
         "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
         "source": "El Men",
@@ -516,14 +524,6 @@
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEstT2tDMnBuZDRXd01zVlZhV3JNTWh5blV3eXdVaGVDUmt4YmpFWElEVHVwQjJjcnF3LWJYMnVqenBhX3dsUzczU2xwUl83U1hxZXVsd1c1Rm5pMktCVW5vRkU4RUladzN4NXBrc2ZydjQtdW1EUm0yT2hvdE8tcHRmLUFYUEdqUHdnZGZ4WUZCV1JWMF9jb0xRdWpNX2ZiMGVYbWdxeUR3cEx6RkE1ZU0wX1BYUW9HUGp5Y0stSTFBa3dsZThjMU5TbDBLcWVlMTdmSWRTdktJZUluRFRJZEUyRGFtTDlsd1HSAf4BQVVfeXFMTVhpUFprMVd5Yi10UTBEU2FFckY4MlNTNHRCa0g1NERLSFBWMG5USlpYSUowZ2J3UERTRE5hZmNrWWJLQWRjeGhEaEJ1ZlZ4TkhaT18yY2NWSmx4M2JJUklhTXU0QVFPOF91a2lVaEhIbXJFaG9LQmFWS1U0VGtWWi0yTFdBNlFBVEZVakw3NzFiNlhaLW9MNjBYOUhRdFRVeWpnS0pESDB4YUliU2dndzVieVlKVVB6SU56LUxGaXN0TWtaQmNwMXQ0SjAtYThKdzJVanNiczY5RmkxRVdHUDA2QzctRWtPSVJMdDZXTk13ZVRwVks3d2FnZlZxSWc?oc=5",
         "image": "",
         "publishedAt": "2026-12-07T08:00:00.000Z"
-      },
-      {
-        "title": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 - Trome.com",
-        "summary": "¡Orgullo peruano! Camila Domínguez conquista Colombia y se corona Miss Teen Supreme 2026 &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEU5bEtFdy1mSXNjajRkS1hhdkN4NjRsVkQ4dC1hZDY1alZaY3daMjBlYWZscVZvVEdvNDhuYl9VYThScFhlS2xmTTgyWFNJUjRTRFRNcFVTZ1ZLRk5fR29oVk50WmVqLTN1aVk1OEgta0NfWEN3c1NiX2l1LWdZOEJRVUdKMTBtamF3Q3U1d3UtNnhXRmlKdG4wQXM4WDRUVENXaGZFbkMxQjBlLUEwUWFnNNIBxwFBVV95cUxQeWxmMXlVMFNRYjZsTV83Uk5VbkdfTTE4NUJZcXVGcDV2T1FxTXZ4ZmIycWdxVjNRU0I1SDNVdGZWYlhzdmNCaGdhdTFmVUtxMzhKMVdldFlEeURuLVhkejlxRnZRS1lLZXVuRGh6M3NYQ2RfVkMtRFB5aWl6YVF5X3BUa2xmU2lIczNic1h4VTRNeGlYek5SNzVNX0F2bHVfRGdJNnAwakxpMEdvaHFYUzBmUHRFRUxGXzJNQWFSX1p1aW1BMjlJ?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-01T08:00:00.000Z"
       },
       {
         "title": "Un reality de adultos mayores, un concurso para Corazón Serrano y más: América anuncia sus nuevos programas y los espacios que seguirán en 2027 - Infobae",
@@ -543,6 +543,14 @@
       }
     ],
     "cultura": [
+      {
+        "title": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas - Infobae",
+        "summary": "Agenda cultural en Lima del 11 al 18 de diciembre: conciertos, teatro y ferias navideñas &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHhDQkJFd1drVGJYdUN3am5LM0lENHRWbjQwLVg5RDlmLVpLSlJDbWhETW53VGgyYmpLUmNhMlRzRXJya0RtX1dyTnc2WnhyUW1GM1NvVDYzZ3FEaEpNd0I0am5mVjFTVjQtMDFaVTdDM1ExUmxMT3BfTVJBUlVMS1ktdzlUMlpUOTFLTjdJNHQ2WWxCY0hxcGlCbGF5MkwtV3NObjM3OFNqejlaQnBxV0VCWEpFQTNsNGNEUGN5UmhvZUFSX3fSAeABQVVfeXFMTkJmMzljVF94bkJFemgzTnFJZXFhejUwMjlDckJYQW5NcEFLYzhvVEJTREJUb1NiV1NaT3FhRUFIY1otODNMWWo0WlR5bDFqSEkxWi15dlRsX3BYM0VkS0FuSTIxS250c1NZNTcyeERnbGgyZEwwU01QR0FjNGZNdmNlZjZ5RkY5Y09aTGJsOGFqS1RRRnlnMkVnVFJMZDVXMzF2ZEFjWFRjX3c4S3FuNGx6anRwVGVsVnlLaWR3eWdHdThWQ1g1SnIyRlVYUUFyNjBLbktOMlViSTFkV05uRi0?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
       {
         "title": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional - Serperuano",
         "summary": "Marissi Campos inaugura nuevo espacio en Lima y consolida su proyección internacional &nbsp;&nbsp; Serperuano",
@@ -598,14 +606,6 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
         "image": "",
         "publishedAt": "2026-10-27T23:01:47.000Z"
-      },
-      {
-        "title": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop - Blog Joinnus",
-        "summary": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop &nbsp;&nbsp; Blog Joinnus",
-        "source": "Blog Joinnus",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnVpRFk0NGJFekRIb01OR3E0ZlM3ZVFlWmcyZmdKVThzdUlSejRReF93bV9YVGtCRzVjOTMybjZCWDZCT1RkWFROUmxWZkhnbk9uRGMzajNmU2RFMFd1clJuVGpOTGFlXzctXzJ0aGxkNlc4aV83X2t0aUlMeWh3SG45c0hFVS1RWUs0YzR4aUhOS0NYcnFQdEZ5UmphZkx4SHJoYmZGanpJdkdDTVFEaUxPZFl1RTQwYW5JcFNJMmp3UGFQd3ViLVhjd1RBaXExSEFjdDNB?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-19T07:00:00.000Z"
       }
     ]
   },
