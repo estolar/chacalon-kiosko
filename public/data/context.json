@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T23:49:35.095Z",
+  "generatedAt": "2026-12-23T05:53:47.499Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -22,6 +22,14 @@
         "url": "https://www.hildebrandtensustrece.com/reportaje/articulo/3053",
         "image": "https://www.hildebrandtensustrece.com/storage/reportaje/hVBeDlrEzIryyBCXiTEGcV4X7SxvFjgV1gMCGvCm.jpg",
         "publishedAt": "2026-09-01T00:00:00.000Z"
+      },
+      {
+        "title": "Propuesta para derogar la ‘Ley Soto’ fue enviada a Constitución: ¿Qué sucedió en la Comisión Permanente del Congreso?",
+        "summary": "La Comisión Permanente del Congreso Bicameral aprobó una “cuestión previa” para que los dictámenes, en mayoría y minoría, sobre la derogatoria de la denominada \"Ley Soto\" sean nuevamente analizados en la Comisión de Constitución del Senado.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/propuesta-para-derogar-la-ley-soto-fue-enviada-a-constitucion-que-sucedio-en-la-comision-permanente-del-congreso-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/ZMY3TLR2YBC5LNHUPXPD3Z2L4Y.jpeg?auth=8383b7ae4f340a933ba6bb3250c58621bd8c67772f7e26d628789be262ade5ac&smart=true&width=2560&height=1633",
+        "publishedAt": "2026-12-23T05:01:00.000Z"
       },
       {
         "title": "Inauguran módulo fronterizo entre Perú y Bolivia para fortalecer control contra el crimen transnacional",
@@ -70,24 +78,16 @@
         "url": "https://elcomercio.pe/politica/congreso/miguel-torres-el-congreso-no-tiene-vacaciones-ni-diputados-ni-senadores-lo-unico-que-se-suspende-es-el-pleno-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/XWXOWLVFOZAFLHXE4UOIYOMX2E.jpg?auth=2369ec485d4f53209929e0e38db88a52b45c3fdf454f478bd5d0e94558bc3f18&smart=true&width=2048&height=1365",
         "publishedAt": "2026-12-22T17:06:19.000Z"
-      },
-      {
-        "title": "Diputado Aldo Bravo pide retirar las Palmas Magisteriales a Martín Vizcarra: “No merece esta distinción”",
-        "summary": "El diputado Aldo Bravo solicitó al Ministerio de Educación retirar las Palmas Magisteriales concedidas al expresidente Martín Vizcarra, tras la confirmación de su condena a 14 años de prisión. El legislador sustentó su pedido en el reglamento que establece las causales para perder esta condecoración.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/diputado-aldo-bravo-pide-retirar-las-palmas-magisteriales-a-martin-vizcarra-no-merece-esta-distincion-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/E22IKM5W5ZFOBMAAV5J76WFT5Y.jpg?auth=4f866a31944e8791251a39b0a2cd9c08faf5abfd31fd405256a39dfcf56c5480&smart=true&width=5472&height=3648",
-        "publishedAt": "2026-12-22T16:54:00.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Gobierno declarará en emergencia el sistema eléctrico: cambio de horarios y otras medidas",
-        "summary": "“Lo peor que puede pasar es que esta infraestructura eléctrica, que ya está sobrecargada, pueda colapsar y dejar sin energía a muchas casas [...]”, alertó el ministro del Minem, Guillermo Shinno.",
+        "title": "Congreso aprueba cambios a reglas fiscales, pero retira “candado” clave vinculado a El Niño",
+        "summary": "Congreso aprueba cambios a reglas fiscales. En concreto, se modificarán dos reglas: la referente al resultado económico del Sector Público No Financiero (SPNF) y al gasto corriente del Gobierno general.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/gobierno-de-keiko-fujimori-declarara-en-emergencia-el-sistema-electrico-que-significa-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GOM7A63VPBFTVPGARN4NZ66NDU.jpg?auth=7e6b49f6e69452ae80d16345a0dfc52b9777152d553eedf45c31eee4244e5010&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-22T23:20:04.000Z"
+        "url": "https://gestion.pe/economia/congreso-aprueba-cambios-a-reglas-fiscales-pero-retira-candado-clave-vinculado-a-el-nino-noticia/",
+        "image": "https://gestion.pe/resizer/v2/5QZTRUI7YRFEBMNBAXY7JBNWP4.jpg?auth=cc2bbfc43e29f942467008078b0ad0b362c3231e6082afc19fd9f79b174091ab&smart=true&width=1200&height=675",
+        "publishedAt": "2026-12-23T04:40:00.000Z"
       },
       {
         "title": "Nubia apunta a ganar mercado en Perú y proyecta crecer 2 puntos en 2027: la estrategia",
@@ -95,23 +95,7 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/empresas/nubia-apunta-a-ganar-mercado-en-peru-proyecta-crecer-2-puntos-en-2027-y-lanzara-cuatro-modelos-noticia/",
         "image": "https://gestion.pe/resizer/v2/V7NOVIPEXZEMRB64TRV6S4WJ3A.jpg?auth=db3bf2d7093cf5919401f6c0a696d446e3ffd234d3f834cc8059f39ee41cc4b4&smart=true&width=1200&height=778",
-        "publishedAt": "2026-12-22T22:48:19.000Z"
-      },
-      {
-        "title": "Entradas a Machu Picchu: Gobierno garantiza validez de compras y devolverá pagos duplicados",
-        "summary": "Gobierno garantiza validez de compras y devolverá pagos duplicados de boletos a Machu Picchu.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/entradas-a-machu-picchu-gobierno-garantiza-validez-de-compras-y-devolvera-pagos-duplicados-noticia/",
-        "image": "https://gestion.pe/resizer/v2/C6ADPV7H7ZCDFJYBN4HGWBTFWE.jpeg?auth=77dea0fe94afdfbb843c4ecd43721f2b1eb6ce87316934dbd308907f3f3486d7&smart=true&width=1600&height=900",
-        "publishedAt": "2026-12-22T22:38:47.000Z"
-      },
-      {
-        "title": "Congreso cita al BCRP, SBS e Indecopi para informar acciones tras incidencias de Interbank",
-        "summary": "La Comisión de Economía, Banca, Finanzas e Inteligencia Financiera de la Cámara de Diputados del Congreso ha invitados a los representantes del BCRP, SBS e Indecopi a informar sobre antecedentes y actuación de los organismos supervisores frente a las incidencias ocurridas con Interbank y el Banco de la Nación.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/congreso-cita-al-bcrp-sbs-e-indecopi-para-informar-acciones-tras-incidencias-de-interbank-noticia/",
-        "image": "https://gestion.pe/resizer/v2/S4EOHEKCRNE5LFCCRU6P6657CE.jpg?auth=7182cb47cf5dcdee83f6c067696dd450dae726086419a8acef10a994edd01bbe&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-22T22:12:00.000Z"
+        "publishedAt": "2026-12-23T03:40:00.000Z"
       },
       {
         "title": "Petroperú acuerda nuevas designaciones en puestos de confianza: estos son los 27 nombres",
@@ -119,31 +103,47 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/petroperu-acuerda-nuevas-designaciones-en-puestos-de-confianza-estos-son-los-27-nombres-noticia/",
         "image": "https://gestion.pe/resizer/v2/TFUCEAUEERHMLLEYY2ZSN2UXIY.jpg?auth=ff8b781d4ba3c9b0d111ade2664f84b49ff092aac62e8a23c031c993f0b53b8d&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-22T21:58:03.000Z"
+        "publishedAt": "2026-12-23T03:10:19.000Z"
       },
       {
-        "title": "Chavimochic alista adjudicación total en 2027: da paso clave con presa y esto es lo que viene",
-        "summary": "Con firma vinculada a la presa Palo Redondo, el Gobierno de Keiko Fujimori destrabaría más de S/ 4,000 millones en inversiones. Además, así serán los avances con Majes Siguas el próximo año.",
+        "title": "Sector público con nuevo horario: laborará de 7 de la mañana a 3 de la tarde desde 2027",
+        "summary": "Las altas temperaturas y el riesgo sobre el sistema eléctrico son las razones de la decisión de ajustar el horario laboral en el sector público de Perú.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/chavimochic-da-paso-con-presa-palo-redondo-mientras-se-alista-para-adjudicacion-total-en-el-2027-lo-que-viene-en-peru-segun-el-midagri-noticia/",
-        "image": "https://gestion.pe/resizer/v2/DVEAY6IUEBCI5N3CMIONE2BONU.jpg?auth=1bd778fedfe103f7451292504108771b238783e23605bc222db7e14443681835&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-22T21:47:00.000Z"
+        "url": "https://gestion.pe/economia/management-empleo/sector-publico-con-nuevo-horario-laborara-de-7-de-la-manana-a-3-de-la-tarde-desde-2027-por-altas-temperaturas-noticia/",
+        "image": "https://gestion.pe/resizer/v2/4ZRYQRTAQJF63ACZXXIZ6ZGCRY.jpg?auth=f14e5009813e0418f9840f913c21ec9c0d938d63d4682f30cfa78cd027180f32&smart=true&width=1200&height=608",
+        "publishedAt": "2026-12-23T02:40:06.000Z"
       },
       {
-        "title": "MEF ve “muy poco probable” recesión por El Niño en 2027, pero alerta de otros riesgos",
-        "summary": "El ministro de Economía y Finanzas, Elmer Cuba, advirtió que la peor parte del fenómeno de El Niño va a ocurrir en los próximos 100 días, pero la economía seguiría resiliente.",
+        "title": "Banca en Perú lidera datos expuestos en la Dark Web: tarjetas se venden a US$ 12",
+        "summary": "Del teletrabajo a la dark web: los infostealers con IA ya ponen a la banca como el sector con más datos expuestos. En ese mercado, una tarjeta de débito se vende a US$ 5.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/mef-ve-muy-poco-probable-recesion-por-el-nino-en-2027-pero-alerta-de-otros-riesgos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/FM3TOD6YUZAJNBXKUOMGXFFBBA.jpeg?auth=5e9d12638bd5d477e2e3b0f4e425bbfce7200b31ae94ccd9a06757c8c80bb3e9&smart=true&width=2000&height=1333",
-        "publishedAt": "2026-12-22T21:44:53.000Z"
+        "url": "https://gestion.pe/economia/empresas/teletrabajo-como-punto-de-entrada-asi-roban-datos-de-empresas-y-cuanto-valen-en-dark-web-noticia/",
+        "image": "https://gestion.pe/resizer/v2/IDVWUPPGDJGSDH47N37EEXZKBY.jpg?auth=dfb2f27bae33bbb6f9cc465c3d3e77b7c1f55c8c48c4a115d636ce004845cc0f&smart=true&width=1920&height=1080",
+        "publishedAt": "2026-12-23T02:26:11.000Z"
       },
       {
-        "title": "Grupo Falabella: S&P eleva su clasificación a BBB: ¿qué explica la mejora?",
-        "summary": "S&P Global Ratings elevó la clasificación crediticia de Grupo Falabella desde BBB- hasta BBB y mantuvo una perspectiva estable para la compañía. La mejora también alcanza a los bonos que el grupo emitió en el mercado internacional, según informó este martes la firma estadounidense.",
+        "title": "Central Plaza Los Olivos, el primer mall del distrito, se adelanta y fija su apertura: los detalles",
+        "summary": "Comerciantes de Gamarra, Polvos Azules y el Mercado Central levantan Central Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio. Además, abrirá en noviembre de 2027 con entre 40 y 50 marcas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/grupo-falabella-sp-eleva-su-clasificacion-a-bbb-que-explica-la-mejora-del-dueno-de-mallplaza-tottus-y-banco-falabella-noticia/",
-        "image": "https://gestion.pe/resizer/v2/7EGF6YAKWREDHKFZ7WXAQ4RBWI.jpg?auth=3f3a19d7b3bf9a38a37784111edd620898c2fc0ca8ae9ab072233ceaf8277cc4&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-22T21:25:44.000Z"
+        "url": "https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/",
+        "image": "https://gestion.pe/resizer/v2/MFGT63K3VJDJNLX3OBC3EWOKDQ.png?auth=b2d334d3388ca4e8e5b35da8cb8084f1e6f87509bdbff40a5a335644ecf044d1&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-23T02:25:42.000Z"
+      },
+      {
+        "title": "Rústica entra a mall de Cencosud en Chorrillos y alista salto a Ecuador y Chile",
+        "summary": "Rústica invierte más de US$ 1.5 millones en un espacio de 8,000 m2 en Cenco Lima Sur. Además, negocia máster franquicias con grupos de Ecuador y Chile. ¿Qué más alista para 2027?",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/rustica-invierte-mas-de-us-15-millones-en-cenco-lima-sur-y-avanza-su-salida-al-exterior-noticia/",
+        "image": "https://gestion.pe/resizer/v2/ZNYDCNZ7BRHJZPJFNEO7WTFNV4.jpg?auth=400b395d02d674b2e9e90c3dedb384f8df657fbf1a76a99f29b902b69ae1af47&smart=true&width=1100&height=642",
+        "publishedAt": "2026-12-23T02:25:26.000Z"
+      },
+      {
+        "title": "Dueño de Amador abre dos nuevos negocios en Miraflores: ¿qué conceptos traerá?",
+        "summary": "El grupo detrás de Terminal Pesquero y Amador alista el lanzamiento de Jacky Lee, de cocina asiática, y L33, un bar oculto en Miraflores. Además, evalúa ingresar al negocio del pollo a la brasa y retomar su expansión internacional, mientras busca sostener su crecimiento frente a los efectos de El Niño.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/orbe-group-abrira-dos-nuevos-restaurantes-en-lima-y-apunta-a-facturar-s-50-millones-en-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/VTAM6DCYCNGMHCA42UQUQZK7RY.jpeg?auth=c04e1976eefdc0d34d0332fe8af8c80eb5d3b188935c7e7ead785e0e53944954&smart=true&width=1600&height=886",
+        "publishedAt": "2026-12-23T02:18:29.000Z"
       }
     ],
     "sociedad": [
@@ -204,12 +204,12 @@
         "publishedAt": "2026-10-02T07:00:00.000Z"
       },
       {
-        "title": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? - Infobae",
-        "summary": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
+        "title": "Trabajo Social: nuevas reglas definen funciones y requisitos para ejercer esta profesión en el Perú - El Peruano",
+        "summary": "Trabajo Social: nuevas reglas definen funciones y requisitos para ejercer esta profesión en el Perú &nbsp;&nbsp; El Peruano",
+        "source": "El Peruano",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQjR6NXg1U2JOMGdQSkp6N3kyTVNYcFRtVzhudnVuRFYwM2k1eDFwb0ROMElwbkMteWN0N2JOX0FTZ0xzSFphMmxPNl9VbTJoVnl0SGt3dGo0MTJhTnBULUFpOHpDcUdGOWlqUnI2bVVGbGRXaTVJbUdvNEdITjluNGdCamVaMFhUNVpXaE1rM0YwYm9uVHpWVngwVzN1TjZvUmQtLUhwNFJ1OGxRc19iRGZlMjg0eXpLNU50Ry0zNlFnc2MyLTZzbjFINzJOU1paNUhyVw?oc=5",
         "image": "",
-        "publishedAt": "2026-09-21T07:00:00.000Z"
+        "publishedAt": "2026-09-30T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -220,14 +220,6 @@
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVTdWbnZoTmtYZmJyZjNsZnVRa0xaS3BXMjQ3bGZfMVZGZnd0ejBCRnBiVFRZWXFUSm5PejE4QnBSNVR2YjNtVy13bFhGeW1NWEpuOENodWhLbjY0eV9vSndYSnRfbEZnZVI4Sl8tQUtqaTBiRGV4b1BLSy15N09IUDBFVkV1TmVPOG1BdFJXQ3M5TEZRMUpZWDVUSUljNlhWZTRFRDdyUG9OM1hWcktJMkJER0NMR090S2hFMDJmeFBKREVsbE9fU1JOUGl5R1o3dFBweE9HTS1XR2s?oc=5",
         "image": "",
         "publishedAt": "2026-12-17T01:48:41.000Z"
-      },
-      {
-        "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
-        "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
-        "source": "Business Empresarial",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZYN0VSSFNlOXpOUHB1VGpEZ3FXd1B5NDlJRUlxYWpwT3Rpd0Q2dEJHTGhLa2JLZExjVmVfWWdyV3c0N0ZncWJzVmM2LUVPRC1ZRGtBQ2VYb1NvN3Z2dE4xenVzV29Mc1FaNVpJczdBbGJPaFE3VktPQXA1eDA2ZmJCSXNWTEpObXZsVzhSb2ljMjNnU2RLNTExbHBudy1lcEhmZkZMWm01Ri00SjYxdzAyaERKYXlJMXpfSWlFaw?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-18T08:00:00.000Z"
       },
       {
         "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
@@ -276,6 +268,14 @@
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHllRDRMOGRoQzh2R0E1UEJ6VVBVWFlMOTVxM0dFQjdSblpNQ3NhQUkxQjB1TjRRV216UHFMbk42NVB6b2NMUnlJODZpX3lNWGdKRkd6bVZYbno1VnRqN250eXlYWXdSZDlrb3hDeENSRDVxdFdvcVVFZDhlNWZBUGRuUHNocnBkV1Q2OU1iem95SEZ6VFIzWHM0N2xvUk5jLWh0U2RSakhzcXhWWnhha3JINm5QYUg0cW1VYXVPWFg0bFZFTFlFaGlvOElnNlNRRTRMdmpaeEVFRkll0gH3AUFVX3lxTFB2U0JzMldwQ0NwalFlME5FSWZjRl85Y29ZQW5ZNmJBTWRCY2FFb193M1BUekd0RzE0MGkzeUgtaVpBUWFnSVVOR1FraEExNlFabTJuVWRnTWI2cy16ZEc1NV9XWG90WE9QZ29BTC1qVVJid01NN2lRSFdxUl9weDZvQmd6M3lWT3NNOGlQQ0ozYmZGRTdXdUFwYzhKUk1fQXJmRjNUTVNMV2stV0ROdmxUaTIyZ21mT21ISnZrc1RmWk51Qlh4YTFLbnhTMHd0NXRKMTE1dGVqeFBSUjVURGhENFB5cnozV25tYnp2enBULThQNlVhSWs?oc=5",
         "image": "",
         "publishedAt": "2026-10-09T07:00:00.000Z"
+      },
+      {
+        "title": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones - Radio Oxigeno",
+        "summary": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones &nbsp;&nbsp; Radio Oxigeno",
+        "source": "Radio Oxigeno",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-30T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -312,6 +312,14 @@
         "publishedAt": "2026-11-17T08:00:00.000Z"
       },
       {
+        "title": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático - Business Empresarial",
+        "summary": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático &nbsp;&nbsp; Business Empresarial",
+        "source": "Business Empresarial",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeHI4QXlRYndGdnF3NEc3bEQtYXFHdzNqYmJSaEQzWTZUSTQ4cVhnT1c5bXFkcXNFcmxSejlSeEdITE1uQThMNllSeVBHR0U4OGV0MjVrNU8tY3BLTkFxRm11VzZKS2xNZmo1TncydlVyeEs5dVlxbG9iNUdPOHV5aGRzT1lrdnNDTDVmWExPU3hfVjZPU242Zk9rTlp4Q3c1dnJDcTRaaDVGaWZMRnVKeDRCdE41Sy1PdEs2V0dVLUxvZXhmb2ZPS2VaTVNBRDNRYUJDLUtLbWM3YngzeFhr?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-08T08:00:00.000Z"
+      },
+      {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
         "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
@@ -334,17 +342,17 @@
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
         "image": "",
         "publishedAt": "2026-10-05T07:00:00.000Z"
-      },
-      {
-        "title": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional - diariouno.pe",
-        "summary": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional &nbsp;&nbsp; diariouno.pe",
-        "source": "diariouno.pe",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjYxUUxNV1dqcXRBRzRyY1BNcm5UZE5abG00MVNLSWNWd2xkMVVhUkhTQVMyQ3U1dEFKeWdyTG5NX1hRRlJiTXJjRWppU2hmMnFKdXJkZHVKNW5GZWR4V1ZfZ2pBZW56T0d4Yk4zR3FJSHZEU1hYblNoZm1VQXFUYUN4RFpoRTloVF84OEt0VEtNcjBwM3JjemdQTnQtQ1dpa2tDZ0haTjg3OHNrNmtsMXdaaVBwaFpfUWhRbS04UWRFRFo5UDF2UjZGNGd4WFEwYkJLWW5GUzE?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-19T07:00:00.000Z"
       }
     ],
     "ia": [
+      {
+        "title": "IA y trabajo: el reto de las empresas peruanas es capacitar, no solo automatizar - Serperuano",
+        "summary": "IA y trabajo: el reto de las empresas peruanas es capacitar, no solo automatizar &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3NOcXhieUoxN2tMWWhCeFJPODF5bGtpSGMwZDFGd2E5eW9aM29fa2VIbWVtRjNyYnAyZXdnZGppZVJvVVhseWVrVk9aNU5Sa3cyZmYxVktxNGt4ZTlkVjhXX29xRm9CRHVwVmtlRGg1azlPRGNsSUpjakdHQlFOQzd5a0VJUzh0RWJzRWktQ2pzUzV4ZHp6WDlmdThIYkUwRE0ydXFhUk9YZnVVd3Vj?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-22T20:15:03.000Z"
+      },
       {
         "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
         "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
@@ -360,14 +368,6 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qRDIySVZwZGxjaGxFV2kzZWRSSHhGUnRmajRGN2hNYXhPZDNUVk5PUDBmOUREZVAwU2VnX05IUDJfeEdHZThBZFB5QWF0YWJQeTRuTGdLbzAwb1h1SHlfWE50NmNwRUNsR1VJNFNQY3hnSnVncjJYVlZSeUE2UQ?oc=5",
         "image": "",
         "publishedAt": "2026-12-21T21:25:03.000Z"
-      },
-      {
-        "title": "Peruano crea startup de inteligencia artificial que automatiza llamadas de empresas con agentes de voz - La República",
-        "summary": "Peruano crea startup de inteligencia artificial que automatiza llamadas de empresas con agentes de voz &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM2tBSDBST2VKdUJpNm12NFh6dXdSdWx3RFk5WWswejA0QVppNEZwbDZUSk9tcjRoaEFMOVVKMDhUZndVTWZvZk1lTXRWdld5WjA2RXhtekNjRFZEQnBSZVJXQTJwNG1hejduZHVGcXRWblNDcHJwOGxFUjhBOE1jblRPX2NKUEhWNF8tRTZhdkViOUVHQVRycVc5aEE4NEFPNXhkNGNCLUI0Q0Z3NFRTWFlfUGhZS01LSk1kNTBmY1pSWnZuLWNSRDdNRUlHWnNqSlhIejI2YmVHYVh2LTNqbzgyNHJ2WnpydHFibU5QeWYxWkxo?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-21T21:18:55.000Z"
       },
       {
         "title": "Centros de datos en el Perú: ¿estamos preparados para la creciente demanda de inteligencia artificial y conectividad? - lacamara.pe",
@@ -411,6 +411,14 @@
       }
     ],
     "tendencias": [
+      {
+        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
+        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
+        "source": "Gastrolab",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-26T07:00:00.000Z"
+      },
       {
         "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
         "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
@@ -466,14 +474,6 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
         "image": "",
         "publishedAt": "2026-09-10T07:00:00.000Z"
-      },
-      {
-        "title": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes - RPP Noticias",
-        "summary": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
     "farandula": [
