@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:39:00.885Z",
+  "generatedAt": "2026-12-23T19:56:08.463Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -29,7 +29,7 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/propuesta-para-derogar-la-ley-soto-fue-enviada-a-constitucion-que-sucedio-en-la-comision-permanente-del-congreso-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/ZMY3TLR2YBC5LNHUPXPD3Z2L4Y.jpeg?auth=8383b7ae4f340a933ba6bb3250c58621bd8c67772f7e26d628789be262ade5ac&smart=true&width=2560&height=1633",
-        "publishedAt": "2026-12-23T13:29:44.000Z"
+        "publishedAt": "2026-12-23T19:29:00.000Z"
       },
       {
         "title": "Más de S/770 mil en pagos a trabajadores: el costo para el Estado de los despachos de los diputados suspendidos",
@@ -37,31 +37,39 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/mas-de-s770-mil-en-pagos-a-trabajadores-el-costo-para-el-estado-de-los-despachos-de-dos-diputados-suspendidos-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/NNT3LDEFGJC6TOKGEXFMTRLEHQ.jpg?auth=59fac82048b65182a5678e5f7da0c45348acff6c6d1a3c2d4d205d3851ef726d&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-23T12:39:43.000Z"
+        "publishedAt": "2026-12-23T19:28:00.000Z"
       },
       {
-        "title": "Fenómeno de El Niño: ¿qué pasó con la comisión de Diputados que debía fiscalizar las obras de prevención?",
+        "title": "Keiko Fujimori agradece invitación de Trump a Cena de Líderes del Escudo de las Américas, pero no acudirá por atender efectos de El Niño",
+        "summary": "La presidenta Keiko Fujimori agradeció la invitación de su homólogo de Estados Unidos, Donald Trump, a la Cena de Líderes del Escudo de las Américas, prevista para el 29 de diciembre en Florida, pero no podrá acudir porque debe liderar directamente las acciones de respuesta y atención a la población por efectos del Fen",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-agradece-invitacion-de-donald-trump-a-cena-de-lideres-del-escudo-de-las-americas-pero-no-acudira-por-atender-efectos-de-el-nino-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/CPY7WNPRPRCQ5CD3D2Z6X4PCMI.jpg?auth=05e4bd5c94fa5b6a08e403597b33bebdb65ff58fc6131774bfcca05a2c29277d&smart=true&width=2048&height=1365",
+        "publishedAt": "2026-12-23T18:51:27.000Z"
+      },
+      {
+        "title": "Comisión de Diputados por el fenómeno de El Niño cierra el año sin realizar las sesiones descentralizadas: ¿qué hizo y qué quedó pendiente?",
         "summary": "La comisión especial por el fenómeno de El Niño de la Cámara de Diputados termina el año sin concretar las dos sesiones descentralizadas que anunció para supervisar las acciones de prevención en regiones afectadas por las lluvias.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/BD3PWAXHYJHABHDNQV75KZIIVM.jpg?auth=50301a205110f6f04971d26144a96bc099e787eb8eae84f585aca73e38376da9&smart=true&width=700&height=490",
-        "publishedAt": "2026-12-23T12:26:54.000Z"
+        "publishedAt": "2026-12-23T18:31:00.000Z"
       },
       {
-        "title": "¿Quiénes nos legislan?",
-        "summary": "En este nuevo flujo bicameral, el Poder Legislativo está en manos de los diputados, por lo que debería ponerse atención en los intereses y antecedentes que estos representantes arrastran, pues tienen injerencia directa en los textos normativos que llegan al pleno de la Cámara Baja.",
+        "title": "Jorge Nieto: Fiscalía pide más de 10 años de prisión por presunto delito de lavado de activos",
+        "summary": "Jorge Nieto: Fiscalía pide más de 10 años de prisión por presunto delito de lavado de activos",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/quienes-nos-legislan-por-martin-hidalgo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/B2PVUVFRPRGGHGVROCDBCFUHFQ.jpg?auth=d2e9bdc406bfecb7136add5d2e8f7a0e0b1038a5a2017da08f5ab39855cebd5f&smart=true&width=397&height=600",
-        "publishedAt": "2026-12-23T11:00:01.000Z"
+        "url": "https://elcomercio.pe/politica/actualidad/jorge-nieto-fiscalia-pide-mas-de-10-anos-de-prision-por-presunto-delito-de-lavado-de-activos-en-caso-vinculado-a-oas-y-susana-villaran-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/OZDGO6ODS5CFVPTWY2ZOSC3ZDY.jpg?auth=d45efec58d4aaaf1ceed5edd51fe634af28378e72cdde2edd3d5950aed5ceef4&smart=true&width=1600&height=1204",
+        "publishedAt": "2026-12-23T17:27:33.000Z"
       },
       {
-        "title": "Inauguran módulo fronterizo entre Perú y Bolivia para fortalecer control contra el crimen transnacional",
-        "summary": "El jefe del Gabinete Ministerial, Luis Galarreta, encabezó la inauguración del Módulo Temporal Fronterizo Extrema-San Lorenzo, infraestructura binacional que permitirá ordenar el tránsito de personas y mercancías, reforzar los controles migratorios, aduaneros y sanitarios, y cerrar espacios al crimen organizado transna",
+        "title": "Gobierno da por terminadas funciones de embajadores peruanos en Sudáfrica, Ghana y Rusia",
+        "summary": "El Gobierno peruano dio por terminadas las funciones de los embajadores en Sudáfrica, Ghana y Rusia, así como del representante permanente ante el Programa de las Naciones Unidas para el Medio Ambiente (PNUMA) y ante el Programa de las Naciones Unidas para los Asentamientos Humanos (ONU-HABITAT), y demás organismos con",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/gobierno/luis-galarreta-inauguran-modulo-fronterizo-entre-peru-y-bolivia-para-fortalecer-control-contra-el-crimen-transnacional-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/ZPXNMI2HERHCFFHPFZD62E6CBE.jpeg?auth=d0d5db3b8aa85e92a7d837c725b32edcc2135446542ea865ecb5b09845a6daa2&smart=true&width=700&height=395",
-        "publishedAt": "2026-12-22T22:28:26.000Z"
+        "url": "https://elcomercio.pe/politica/gobierno/gobierno-da-por-terminadas-funciones-de-embajadores-peruanos-en-sudafrica-ghana-y-rusia-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/ERDGBDXCL5DHTG6GQWAOTTJJGQ.jpg?auth=da9e4dadb29d3cd22ef144087b2782f82ace37e93a564bd4b81f3e4719d6d0ae&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-23T17:07:09.000Z"
       },
       {
         "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
@@ -69,49 +77,17 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/ACWIP5JHLNFCBFATP67CTH7BO4.jpg?auth=a87409b33d5f6750e8f6b61a94a0622559b9c960dd87a4ef72d9121eb5797ad2&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-22T19:20:00.000Z"
-      },
-      {
-        "title": "Heber López suspendido por 120 días: ¿qué diputados votaron en abstención o en contra de sancionarlo?",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/heber-lopez-suspendido-por-120-dias-que-diputados-se-abstuvieron-o-votaron-en-contra-de-sancionarlo-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/HQMOQ4IVOFBNPDY4KGI6UGZJHU.jpeg?auth=1409d75a90dd9cfaa9a6af369717ec177dca5f27c9a65f1971e913b947f8ccc8&smart=true&width=1280&height=853",
-        "publishedAt": "2026-12-22T18:21:15.000Z"
+        "publishedAt": "2026-12-23T16:19:39.000Z"
       }
     ],
     "economia": [
       {
-        "title": "El Niño en marcha: así potencia el sector privado la respuesta del Estado en tiempo de crisis",
-        "summary": "Descubre cómo la articulación entre el sector privado y el Estado peruano potencia la respuesta ante el FEN mediante logística, tecnología y gestión técnica.",
+        "title": "Gas natural: “Necesitamos desarrollar nuevas fuentes o reservas y Candamo es una de ellas”",
+        "summary": "Gobernador regional de Puno respaldó el desarrollo de Candamo, que cuenta con 3 trillones de pies cúbicos de gas comprobados.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-en-marcha-asi-potencia-el-sector-privado-la-respuesta-del-estado-en-tiempo-de-crisis-por-el-fen-noticia/",
-        "image": "https://gestion.pe/resizer/v2/77KMHNFPJVBA7PCL53HXYCANY4.jpeg?auth=6be7ba71d8e57116a3836c747176743a4b060c00a448402ac7f6cf7ff3521c6d&smart=true&width=1201&height=800",
-        "publishedAt": "2026-12-23T13:32:12.000Z"
-      },
-      {
-        "title": "PRÜNE amplía su presencia en Perú y abrirá una tienda en Mall Aventura Arequipa",
-        "summary": "PRÜNE abrirá su primera tienda en Arequipa, dentro de Mall Aventura. Conoce cómo será su nuevo local y los planes de expansión de la marca argentina en Perú.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/marca-argentina-de-moda-femenina-prune-ingresa-a-arequipa-con-nueva-tienda-noticia/",
-        "image": "https://gestion.pe/resizer/v2/RI65VSKZQRBGZJBYI2FRRQHT7M.png?auth=d53c362538f96ceedefc707a3faedc44893c75e4d01862d4aeb26f281f96ebc0&smart=true&width=1600&height=1066",
-        "publishedAt": "2026-12-23T13:20:28.000Z"
-      },
-      {
-        "title": "Simsa asegura venta de zinc a Korea Zinc por diez años tras reactivar la mina San Vicente",
-        "summary": "Simsa firmó un contrato de diez años con Korea Zinc para venderle su concentrado de zinc. Con él renueva un acuerdo del 2012, en el año en que reactivó su mina San Vicente.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/simsa-firma-contrato-por-diez-anos-con-korea-zinc-tras-reactivar-la-mina-san-vicente-noticia/",
-        "image": "https://gestion.pe/resizer/v2/PJTF72FKDBD5DKS7L3RS6A5UJ4.jpg?auth=da26da4576689aff43053ed1a8187fdbfeacd6aca0d45458ed2761e461a81874&smart=true&width=650&height=400",
-        "publishedAt": "2026-12-23T13:00:00.000Z"
-      },
-      {
-        "title": "Izipay calcula que El Niño afectaría al 30% de sus comercios: ¿cómo operá en el norte?",
-        "summary": "Izipay creció 20% en comercios afiliados al tercer trimestre, pero El Niño podría afectar a 3 de cada 10 de sus negocios. ¿Qué hace para que sigan cobrando y qué alista con TAPP del BCRP para el 2027?",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/el-nino-y-los-pagos-izipay-estima-que-30-de-sus-comercios-podria-verse-afectado-noticia/",
-        "image": "https://gestion.pe/resizer/v2/35N3KNTESNFEJHTAZSGGMQ5G24.jpeg?auth=f41d1153ee7e9e4f60d738956dc8bd6b669a58a3d1ec40aa18b75281f9b1c8e2&smart=true&width=1152&height=864",
-        "publishedAt": "2026-12-23T12:00:00.000Z"
+        "url": "https://gestion.pe/economia/gas-natural-necesitamos-desarrollar-nuevas-fuentes-o-reservas-y-candamo-es-una-de-ellas-noticia/",
+        "image": "https://gestion.pe/resizer/v2/Q2X5YBIS3RDN7AXXTILQOO7UC4.jpeg?auth=4d99d807784c74dc79e90856594b73440db2c9ce36e8f5ea6e45e66760ddb123&smart=true&width=1600&height=900",
+        "publishedAt": "2026-12-23T19:44:56.000Z"
       },
       {
         "title": "Rústica entra a mall de Cencosud en Chorrillos y alista salto a Ecuador y Chile",
@@ -119,31 +95,55 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/empresas/rustica-invierte-mas-de-us-15-millones-en-cenco-lima-sur-y-avanza-su-salida-al-exterior-noticia/",
         "image": "https://gestion.pe/resizer/v2/ZNYDCNZ7BRHJZPJFNEO7WTFNV4.jpg?auth=400b395d02d674b2e9e90c3dedb384f8df657fbf1a76a99f29b902b69ae1af47&smart=true&width=1100&height=642",
-        "publishedAt": "2026-12-23T11:30:00.000Z"
+        "publishedAt": "2026-12-23T19:44:07.000Z"
       },
       {
-        "title": "Rio2 avanza en Perú y Chile: busca ampliar Condestable y Fenix Gold ya produce a escala",
-        "summary": "La minera canadiense Rio2 prepara la expansión de Condestable, su mina de cobre en Cañete, mientras su mina de oro en Chile ya alcanzó la producción comercial. ¿Qué planes tiene para el Perú?",
+        "title": "¿Vuelve el horario de verano a Perú? proponen adelantar los relojes por 60 minutos",
+        "summary": "La medida busca generar ahorro en energía eléctrica, al aprovechar la luz del día por más tiempo, indica un proyecto de ley presentado en el Congreso de la República.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/condestable-minera-canadiense-eleva-apuesta-por-el-cobre-en-canete-con-plan-de-expansion-noticia/",
-        "image": "https://gestion.pe/resizer/v2/Z7ZIXF7KNREMDJEPUEVP7ISENM.webp?auth=a9037749e92f8c618470f34829f96524574a62576bd9148951f58c161a0ba4fd&smart=true&width=696&height=464",
-        "publishedAt": "2026-12-23T11:30:00.000Z"
+        "url": "https://gestion.pe/economia/management-empleo/vuelve-el-horario-de-verano-a-peru-en-el-congreso-proponen-adelantar-los-relojes-por-60-minutos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/GPWASO2HQNAFHKUUQBIR46PX24.jpg?auth=8a366e313068ab0ea586b0ba84308cc5be377414b684496b7053c35b65056981&smart=true&width=987&height=625",
+        "publishedAt": "2026-12-23T19:42:00.000Z"
       },
       {
-        "title": "Pretensiones salariales cae a S/ 3,581 al mes, pero estos puestos se destacan",
-        "summary": "Bumeran se concentra en algunos puestos junior y senior para conocer las posiciones en las cuales las pretensiones salariales son mayores o menores. Aquí, la lista completa de noviembre.",
+        "title": "Central Plaza Los Olivos, el primer mall del distrito, se adelanta y fija su apertura: los detalles",
+        "summary": "Comerciantes de Gamarra, Polvos Azules y el Mercado Central levantan Central Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio. Además, abrirá en noviembre de 2027 con entre 40 y 50 marcas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/sueldo-en-peru-pretensiones-salariales-cae-a-s-3581-al-mes-pero-estos-puestos-se-destacan-noticia/",
-        "image": "https://gestion.pe/resizer/v2/NB35Y4FIHVBMVPDFOK6I5L3LIM.jpg?auth=a078ffbba9d1ffd7a3c4559ec93b31359ff766a36fb9489ef59bc65f237ad15c&smart=true&width=1970&height=1028",
-        "publishedAt": "2026-12-23T11:05:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/",
+        "image": "https://gestion.pe/resizer/v2/MFGT63K3VJDJNLX3OBC3EWOKDQ.png?auth=b2d334d3388ca4e8e5b35da8cb8084f1e6f87509bdbff40a5a335644ecf044d1&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-23T19:41:23.000Z"
       },
       {
-        "title": "PedidosYa supera expectativas: tres estrategias y el potencial en negocio de supermercados",
-        "summary": "En medio del auge del comercio electrónico y hábitos de consumo relacionados con el delivery de comidas, la plataforma PedidosYa impulsa su operación local con tres estrategias. Al cierre del año, la empresa superó sus objetivos y busca crecer aún más en 2027 habiendo identificado espacio por penetrar en diversas zonas",
+        "title": "Tras amenaza a Interbank, estudio revela que banca lidera datos expuestos en la Dark Web",
+        "summary": "Del teletrabajo a la dark web: los infostealers con IA ya ponen a la banca como el sector con más datos expuestos. En ese mercado, una tarjeta de débito se vende a US$ 5.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/pedidosya-ve-potencial-para-duplicar-negocio-de-supermercados-e-impulsa-crecimiento-en-periferias-de-lima-y-provincias-noticia/",
-        "image": "https://gestion.pe/resizer/v2/EJ4HB63SI5FIXBRC4S4XH3TAXI.jpg?auth=7c8820a5925530d3580b32f3cdfbc6abc2f2fda58ede52913dbbe8f9be1e30bd&smart=true&width=1299&height=866",
-        "publishedAt": "2026-12-23T10:45:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/teletrabajo-como-punto-de-entrada-asi-roban-datos-de-empresas-y-cuanto-valen-en-dark-web-noticia/",
+        "image": "https://gestion.pe/resizer/v2/2KVZEUPQWFBUTNDQ3HPSTYZZL4.jpg?auth=7714385455dcf211e012c917dd031d1fca920adab3a035b443c3d6538546868b&smart=true&width=704&height=436",
+        "publishedAt": "2026-12-23T19:27:04.000Z"
+      },
+      {
+        "title": "Dólar se acerca al rango de S/ 3.50: ¿en cuánto cerró el tipo de cambio este miércoles?",
+        "summary": "El miércoles 23 de diciembre, el dólar en Perú comenzó el día con un incremento, en un contexto marcado por las expectativas de los inversionistas sobre las próximas decisiones de política monetaria de la Reserva Federal de Estados Unidos (Fed).",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-miercoles-23-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
+        "image": "https://gestion.pe/resizer/v2/WCDBETTZVNFV5O64K6MGN2JPJ4.jpg?auth=eb236033987256cf7b154efb91f48eb92cf8baf26ef81ae46778328b3ec04902&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-23T18:58:12.000Z"
+      },
+      {
+        "title": "Teletrabajo: nuevo reglamento reforzará controles sin quitar derechos a trabajadores, dice MTPE",
+        "summary": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, señaló que el nuevo reglamento del teletrabajo, que será publicado en los próximos días, reforzará los mecanismos de control y supervisión de esta modalidad laboral, sin que ello implique la pérdida de derechos de los trabajadores",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/teletrabajo-nuevo-reglamento-reforzara-controles-sin-quitar-derechos-a-los-trabajadores-dice-mtpe-noticia/",
+        "image": "https://gestion.pe/resizer/v2/UU3DEUIYFFCW3KCBQWII2IEIQQ.jpg?auth=059b81de0939826a074611a7e86ac3e1f1b75035bbc3627e3a361e7c142d24e6&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-23T18:43:34.000Z"
+      },
+      {
+        "title": "BCRP subiría su tasa clave una vez más: ¿la economía peruana se sobrecalienta?",
+        "summary": "Si, por efecto del fenómeno de El Niño, la inflación superara el 7% interanual (acumulado en los últimos 12 meses), el Banco Central de Reserva del Perú (BCRP) podría subir su tasa de referencia en el corto plazo, pero solo una vez más, estima el BCP.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/tu-dinero/bcrp-subiria-su-tasa-clave-una-vez-mas-la-economia-peruana-se-sobrecalienta-noticia/",
+        "image": "https://gestion.pe/resizer/v2/7J72BWRABRATBOQSV4HFESOWUU.jpg?auth=45868eb60b59d881b3376e6cde4534362ebcc2b63b355208d529adab5adb6fbb&smart=true&width=1214&height=697",
+        "publishedAt": "2026-12-23T18:30:51.000Z"
       }
     ],
     "sociedad": [
@@ -222,28 +222,12 @@
         "publishedAt": "2026-12-17T01:48:41.000Z"
       },
       {
-        "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
-        "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
-        "source": "Business Empresarial",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZYN0VSSFNlOXpOUHB1VGpEZ3FXd1B5NDlJRUlxYWpwT3Rpd0Q2dEJHTGhLa2JLZExjVmVfWWdyV3c0N0ZncWJzVmM2LUVPRC1ZRGtBQ2VYb1NvN3Z2dE4xenVzV29Mc1FaNVpJczdBbGJPaFE3VktPQXA1eDA2ZmJCSXNWTEpObXZsVzhSb2ljMjNnU2RLNTExbHBudy1lcEhmZkZMWm01Ri00SjYxdzAyaERKYXlJMXpfSWlFaw?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-18T08:00:00.000Z"
-      },
-      {
         "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
         "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
         "source": "Gestión",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
         "image": "",
         "publishedAt": "2026-10-30T07:00:00.000Z"
-      },
-      {
-        "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
-        "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzA2b01wR1BJaTJsN08xN2hEa3JtczFNOUlkQlZPNGZMNW41M3Q3THFJWjlyRlBwMWNna1NHZTg3UnZQTkJnMENlbEpsZkh2Z2VPR0JyWEZfN0JIYnVqLXlSR1BlX1VfeHZsVmc3NU9KN19UT3FERklkelhiOXFYaTBxZ1NTYjB5VmhIc0pmdTZXRnRuTjhfelZ3c1hKX1BqRG9zTTh2WHFBNVppSTEyWGRpZnlqY2I3VUhHR3cxa3o1a1dtMHJFeXVoRC1KaS1vSEMxdGxWQTBPTHY00gH3AUFVX3lxTE51TEhLQzhPbkVxUl9wVldwZXBISkx2aUdac2ZXbUlUUXZ0T2ZOek0tZ0l5WVdlMHgyQjZhTTZOdVFOTW1qLWpmVFVqdmplNUY1NzI4ZktTbDVmNXhzSGNqR0FaZXJOSEg1b211VlNkeThQR2Z6Uk1wcTJZaDRhZTZJckZRdUZhRWdKRjJJeHlmT2E4dUVsRTBWeGI5ajVyVzJDSzB4Ri1oWTBYQ0RGaTB6ZUdHeHJYWFRyNkdMMTdMY3hKa0xwbWFNaUxTdktGbjB4MmpzdnphaHpzelJHc2lPOFd5NXhKdjRla2pfbDh5YnpSMmlNcGM?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-28T07:00:00.000Z"
       },
       {
         "title": "Egresados de Administración de Empresas ganan en el Perú Business Fest - Universidad de Piura - UDEP",
@@ -276,6 +260,22 @@
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHllRDRMOGRoQzh2R0E1UEJ6VVBVWFlMOTVxM0dFQjdSblpNQ3NhQUkxQjB1TjRRV216UHFMbk42NVB6b2NMUnlJODZpX3lNWGdKRkd6bVZYbno1VnRqN250eXlYWXdSZDlrb3hDeENSRDVxdFdvcVVFZDhlNWZBUGRuUHNocnBkV1Q2OU1iem95SEZ6VFIzWHM0N2xvUk5jLWh0U2RSakhzcXhWWnhha3JINm5QYUg0cW1VYXVPWFg0bFZFTFlFaGlvOElnNlNRRTRMdmpaeEVFRkll0gH3AUFVX3lxTFB2U0JzMldwQ0NwalFlME5FSWZjRl85Y29ZQW5ZNmJBTWRCY2FFb193M1BUekd0RzE0MGkzeUgtaVpBUWFnSVVOR1FraEExNlFabTJuVWRnTWI2cy16ZEc1NV9XWG90WE9QZ29BTC1qVVJid01NN2lRSFdxUl9weDZvQmd6M3lWT3NNOGlQQ0ozYmZGRTdXdUFwYzhKUk1fQXJmRjNUTVNMV2stV0ROdmxUaTIyZ21mT21ISnZrc1RmWk51Qlh4YTFLbnhTMHd0NXRKMTE1dGVqeFBSUjVURGhENFB5cnozV25tYnp2enBULThQNlVhSWs?oc=5",
         "image": "",
         "publishedAt": "2026-10-09T07:00:00.000Z"
+      },
+      {
+        "title": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones - Radio Oxigeno",
+        "summary": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones &nbsp;&nbsp; Radio Oxigeno",
+        "source": "Radio Oxigeno",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-30T07:00:00.000Z"
+      },
+      {
+        "title": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? - El Comercio Perú",
+        "summary": "¿Qué necesita un emprendedor para hacer crecer su negocio en el Perú? &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzdvYWJIdWZBNDhlVFBoU3VJUy1OaVA1bWowMGVGUUdVUllmMWVEbF9TbkZ6bnRzaU13czN1ZnNuSzdXYU1zWElWbjVRRVlEVnBBQlhWT0R4YVRKYkJmU2Q5ZFk3V3ZOTGhESmhEU2tXbDNmZHVqeERTcnBreElnQVNTMGRpRDVqVzRfQ0FhSkVydVpXQVRMLWl2TTVrZEExbEo1aGxfX3NPNmo1aVhvb0ZvcTBfZ0E2RnEyR0RZQ3NkTExJR09iV0g2N0lHWmJ5UkNCOHhmNGlUWDNNVFl0a1pUMDNBMDdES2NNU0V6bGxyUGhnU2NVYWRCQdIBjwJBVV95cUxON3R1b0k3a2M2TE8yZXVKUTFVM2xLMTNGRzFrN25PNGR5cVRWNi1RY3dDc0hmZW5PcHUzVldjOVlaOXk5RlE2d0QyVlF3TTZ3UzVBdERTSzg4QVFkZWk0b3B3dU9ISjdId3QzX1FYNGFyT1FISUVILUhnREJFdkJYMWNJR3RDX1k1YXJxNllWMnFKQ3MxMGdjX0RjQUdmVFF5T0VBTnlEWG9GZC1kVXliSFlVVG5oSzAxbkNpUHVfN2hPaWZSTG9JZS1vSTljN2R4RlZocEEycmt4MzczdGNYSmFiWmJVSW5RNEliRi1vMDk2NXNDMERfQmJRcHpQTlVLQ3d2UWg3VTdUUG9TeENR?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-29T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -346,6 +346,14 @@
     ],
     "ia": [
       {
+        "title": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 - El Peruano",
+        "summary": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 &nbsp;&nbsp; El Peruano",
+        "source": "El Peruano",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSF9jYU9kNUhaVTVUV2VKSHpnM0l2VHBtdVFJNUMwMS16STNGakcwR2U0VE9mQVZ0SXo4OGxMdzVjNUw3c0VmZUxDNlp0VFdjZkhRUnk4aXQwOGdCVzZmUzZkczh4cmJuZUswdmxzcjZQQnQ0UHY2NmpVRXVaTUdPVl9ZOWUxMEVpV2xnTWxobDkyTjMwUjFnNjJBbWF6T21iVTJ1Rm13aGplNmtFb2RNSw?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-23T15:18:00.000Z"
+      },
+      {
         "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
         "summary": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? &nbsp;&nbsp; RPP Noticias",
         "source": "RPP Noticias",
@@ -400,17 +408,17 @@
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
         "image": "",
         "publishedAt": "2026-12-16T16:07:45.000Z"
-      },
-      {
-        "title": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? - El Peruano",
-        "summary": "Inteligencia artificial en Perú: ¿qué sectores tienen mayor potencial para aprovechar esta tecnología? &nbsp;&nbsp; El Peruano",
-        "source": "El Peruano",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDZjSC1DV2lIUzUzbEdwTTlJM2pKSjMxVUxsOTIxVHBPTFFrTERQVFgwUWIwUUN3aE9MTEdZQTJ0YS11SFFwZ3QtVVF3S094bEpaZ1pDS3hhbFc3R3FLR2JGTUtxVXI2eUEwQVdaZDFFanZXNlhsNUItTDc1N2Q3TlhLRVcwWEhXaHhuNEhobV9OT1JUVFcwUWplalZvejVyTDViaDdKNEdiUHJIRHNqY2RYZTNjUUZvQlpZc3NnMEh2QVBsdFlZZldmTWNZcDlq?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T10:00:00.000Z"
       }
     ],
     "tendencias": [
+      {
+        "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
+        "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
+        "source": "Gastrolab",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3BGSE1CV1hzTHhVVUE1bFlheThWekJzSnlVZ05SUDRTdXhNOU9UZ3lKaHJ4XzRIREczX090eUhqUlRPYmhTcHZmVjd6Ung0V0V3VEpuckJYdkNsY2xadGhzWG9UWHFZMDJROFRTWnVWVVVOY1pWMzFGdkFpWDhXcXhhbmdLbmlEMS1peHdjbEhFd2Y3YjhfazVUNDlaU2c2dHZyNGVXdkZuUkIyU1lEdU42Q2o1TXpuUXZWazE3Tk0tQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-26T07:00:00.000Z"
+      },
       {
         "title": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? - Perú 21",
         "summary": "¡EL TREND QUE DA LA HORA!: ¿Cómo hago el video de la historia de amor zombie con IA? &nbsp;&nbsp; Perú 21",
@@ -466,14 +474,6 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
         "image": "",
         "publishedAt": "2026-09-10T07:00:00.000Z"
-      },
-      {
-        "title": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes - RPP Noticias",
-        "summary": "¿Cómo lucirían tus fotos con el estilo de los años 80 con IA? Así es el nuevo trend viral que arrasa en redes &nbsp;&nbsp; RPP Noticias",
-        "source": "RPP Noticias",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZKcmlKWnk0QXptU0N5bFJnaWNZWGpEMlhYUnhyYVp6RXpGOUJhOThlZ2dqMzVBMkZKSUhQYkwwNThPRkt0RG1YbXlyNFozaXlYYWQyb0tpU3dlRUpnSXdnUk5JVGVvVGgwLUV4MXFSUGhEbzdTZTd1emlvUmxQSklsS1dUUWp6bTU1bzdiT2ZUZzYyZmt1RzNKSVRWR0NDemVzODN6RjZjaHJKcDhLd1BJUE9VbW0tUHFmZ1RqeDd0dDZiSWVDZTgwcUFZNElpbi1TVQ?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-09T07:00:00.000Z"
       }
     ],
     "farandula": [
