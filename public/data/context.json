@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:15:24.744Z",
+  "generatedAt": "2026-12-24T06:05:50.444Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -82,6 +82,38 @@
     ],
     "economia": [
       {
+        "title": "Central Plaza Los Olivos, el primer mall del distrito, se adelanta y fija su apertura: los detalles",
+        "summary": "Comerciantes de Gamarra, Polvos Azules y el Mercado Central levantan Central Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio. Además, abrirá en noviembre de 2027 con entre 40 y 50 marcas.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/",
+        "image": "https://gestion.pe/resizer/v2/MFGT63K3VJDJNLX3OBC3EWOKDQ.png?auth=b2d334d3388ca4e8e5b35da8cb8084f1e6f87509bdbff40a5a335644ecf044d1&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-24T01:59:50.000Z"
+      },
+      {
+        "title": "Simsa asegura venta de zinc a Korea Zinc por diez años tras reactivar la mina San Vicente",
+        "summary": "Simsa firmó un contrato de diez años con Korea Zinc para venderle su concentrado de zinc. Con él renueva un acuerdo del 2012, en el año en que reactivó su mina San Vicente.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/simsa-firma-contrato-por-diez-anos-con-korea-zinc-tras-reactivar-la-mina-san-vicente-noticia/",
+        "image": "https://gestion.pe/resizer/v2/PJTF72FKDBD5DKS7L3RS6A5UJ4.jpg?auth=da26da4576689aff43053ed1a8187fdbfeacd6aca0d45458ed2761e461a81874&smart=true&width=650&height=400",
+        "publishedAt": "2026-12-24T01:59:14.000Z"
+      },
+      {
+        "title": "Rústica entra a mall de Cencosud en Chorrillos y alista salto a Ecuador y Chile",
+        "summary": "Rústica invierte más de US$ 1.5 millones en un espacio de 8,000 m2 en Cenco Lima Sur. Además, negocia máster franquicias con grupos de Ecuador y Chile. ¿Qué más alista para 2027?",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/rustica-invierte-mas-de-us-15-millones-en-cenco-lima-sur-y-avanza-su-salida-al-exterior-noticia/",
+        "image": "https://gestion.pe/resizer/v2/ZNYDCNZ7BRHJZPJFNEO7WTFNV4.jpg?auth=400b395d02d674b2e9e90c3dedb384f8df657fbf1a76a99f29b902b69ae1af47&smart=true&width=1100&height=642",
+        "publishedAt": "2026-12-24T01:58:41.000Z"
+      },
+      {
+        "title": "Tras amenaza a Interbank, estudio revela que banca lidera datos expuestos en la Dark Web",
+        "summary": "Del teletrabajo a la dark web: los infostealers con IA ya ponen a la banca como el sector con más datos expuestos. En ese mercado, una tarjeta de débito se vende a US$ 5.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/teletrabajo-como-punto-de-entrada-asi-roban-datos-de-empresas-y-cuanto-valen-en-dark-web-noticia/",
+        "image": "https://gestion.pe/resizer/v2/2KVZEUPQWFBUTNDQ3HPSTYZZL4.jpg?auth=7714385455dcf211e012c917dd031d1fca920adab3a035b443c3d6538546868b&smart=true&width=704&height=436",
+        "publishedAt": "2026-12-24T01:58:24.000Z"
+      },
+      {
         "title": "Caída de Interbank: qué pueden reclamar los clientes por intereses y penalidades",
         "summary": "La caída de Interbank registrada el 20 de diciembre generó problemas para realizar transferencias, pagos y otras operaciones bancarias. ¿Quién asume los intereses, penalidades o perjuicios que enfrentan los clientes por no poder disponer de su dinero?",
         "source": "Gestión",
@@ -112,41 +144,17 @@
         "url": "https://gestion.pe/economia/gobierno-aprueba-aumento-salarial-para-trabajadores-municipales-del-regimen-728-noticia/",
         "image": "https://gestion.pe/resizer/v2/YTBOK37LCRHURJKH52QPEX6J6Y.jpg?auth=32c10fc68d03036ca134f0393265a88a5e5ede3b01f3e70ef5902172dff0066a&smart=true&width=1800&height=1212",
         "publishedAt": "2026-12-23T22:18:00.000Z"
-      },
-      {
-        "title": "Dólar se acerca al rango de S/ 3.50: ¿en cuánto cerró el tipo de cambio este miércoles?",
-        "summary": "El miércoles 23 de diciembre, el dólar en Perú comenzó el día con un incremento, en un contexto marcado por las expectativas de los inversionistas sobre las próximas decisiones de política monetaria de la Reserva Federal de Estados Unidos (Fed).",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-miercoles-23-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
-        "image": "https://gestion.pe/resizer/v2/WCDBETTZVNFV5O64K6MGN2JPJ4.jpg?auth=eb236033987256cf7b154efb91f48eb92cf8baf26ef81ae46778328b3ec04902&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-23T20:37:29.000Z"
-      },
-      {
-        "title": "Gas natural: “Necesitamos desarrollar nuevas fuentes o reservas y Candamo es una de ellas”",
-        "summary": "Gobernador regional de Puno respaldó el desarrollo de Candamo, que cuenta con 3 trillones de pies cúbicos de gas comprobados.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/gas-natural-necesitamos-desarrollar-nuevas-fuentes-o-reservas-y-candamo-es-una-de-ellas-noticia/",
-        "image": "https://gestion.pe/resizer/v2/Q2X5YBIS3RDN7AXXTILQOO7UC4.jpeg?auth=4d99d807784c74dc79e90856594b73440db2c9ce36e8f5ea6e45e66760ddb123&smart=true&width=1600&height=900",
-        "publishedAt": "2026-12-23T19:44:56.000Z"
-      },
-      {
-        "title": "Rústica entra a mall de Cencosud en Chorrillos y alista salto a Ecuador y Chile",
-        "summary": "Rústica invierte más de US$ 1.5 millones en un espacio de 8,000 m2 en Cenco Lima Sur. Además, negocia máster franquicias con grupos de Ecuador y Chile. ¿Qué más alista para 2027?",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/rustica-invierte-mas-de-us-15-millones-en-cenco-lima-sur-y-avanza-su-salida-al-exterior-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ZNYDCNZ7BRHJZPJFNEO7WTFNV4.jpg?auth=400b395d02d674b2e9e90c3dedb384f8df657fbf1a76a99f29b902b69ae1af47&smart=true&width=1100&height=642",
-        "publishedAt": "2026-12-23T19:44:07.000Z"
-      },
-      {
-        "title": "¿Vuelve el horario de verano a Perú? proponen adelantar los relojes por 60 minutos",
-        "summary": "La medida busca generar ahorro en energía eléctrica, al aprovechar la luz del día por más tiempo, indica un proyecto de ley presentado en el Congreso de la República.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/vuelve-el-horario-de-verano-a-peru-en-el-congreso-proponen-adelantar-los-relojes-por-60-minutos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GPWASO2HQNAFHKUUQBIR46PX24.jpg?auth=8a366e313068ab0ea586b0ba84308cc5be377414b684496b7053c35b65056981&smart=true&width=987&height=625",
-        "publishedAt": "2026-12-23T19:42:00.000Z"
       }
     ],
     "sociedad": [
+      {
+        "title": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] - LP | Pasión por el Derecho",
+        "summary": "TUO del Código de Ejecución Penal (Decreto Supremo 003-2021-JUS) [actualizado 2026] &nbsp;&nbsp; LP | Pasión por el Derecho",
+        "source": "LP | Pasión por el Derecho",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUtGUDA1VU9FZzdpYWN3WXBRVEFuemtPQUhWTW5GMFBpb2F2dFhxOU95WTc0WU94VDgxSWc5S3liYV9RLUl3aWhyWGJ6eTM3V2w1TEtYNWJ2eDZEMTN6RS1iX0tKOFUzbEJhRlhKeEZSczhpeUJIdHhkVjdQSGFTc3d1MDlNZGIxaGg0MlMxcUFUUQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-19T08:00:00.000Z"
+      },
       {
         "title": "Latinoamérica y la seguridad social - Rebelión",
         "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelión",
@@ -180,22 +188,6 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
-        "title": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación - El Comercio Perú",
-        "summary": "Keiko Fujimori agradece invitación de Nayib Bukele y destaca agenda sobre seguridad, salud y educación &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUdqY3h2WlZWdWJ0TXc5d2JveHZDOFF4SjRGclA5YUJBcmp4c3l4WkRkMUF5TlFCOG5UUWJPOHN4RXdGdEZVSWJiWjJSRXdxVUZzdVZLSVRrV2NwVmN2UkQ5X091eXFGam44TTZ0WmNmazJFVWJaODItWDVBMWdnNG9xZjJqQ2NrTDZHQzVrMnoxVks4NU1lOWYtX1N0SFBraW96WEJIb0Nxb1ZqMUREZnRFVER1b3NiZDI1WWcyemNRRmZvSEtpWFNnMEFCYkpGUnVXOXRzV2szSTNwQmNlRUhFNNIB9wFBVV95cUxQSUpjZ3A3XzB1Q01jcFo4NGViaEl5WnVadkpTZE1DRUNmMHQ3NGV1WlY5eEpDak05R3o4YjhiSmdwNXd3LVNJQmljVkZxa0hRM3BvcUN2SnBCYk9vYzhNZEUzckpxMkVpYWZTU1d0bUdJbVFZbEsyQnF3TUtaMTd2U29rcEwxWUVPSldCOTEtb0c2T1Q0Wll2OUhuN3ZNYy1MMFZNTUVUTEZRd3BkUzc3NlhqSDV1bHFOd082ZGl4ZjNQODY2T1RtSjZjZndra2pWWFllR2xDMTlTWlQ0UDFFQ05XZDAwSTkxcDRpbVVKRVFvZmViYTlB?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-01T07:00:00.000Z"
-      },
-      {
-        "title": "Perú y El Salvador sellan vínculos con acuerdos en justicia, salud, turismo y contra el crimen organizado - Infobae",
-        "summary": "Perú y El Salvador sellan vínculos con acuerdos en justicia, salud, turismo y contra el crimen organizado &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQkJQRWFILVRnUkdJUGhFZG5qSTFyc24wZ3EwR1Bic2R6dU5MQ0w0aXFEZER4cGtjZzFpNXNSTFNnU1k1TkhOc01hNDZubVJUVHEtZG9UOWxrUV9HdERhVEtFajdtbC1NS1VjMjZ0MzRRQWhaVjN1amxiczZVV1hVb1dUU2NHV1JOVzMzOGc2VXY0NjI3UHF3QU5aellkV0s3WlZIczFXSEpDYkxsdmt3TFRhUkVkbFR4cHpiazZQVWRTOFluSFZQSVN0RjZvenhBbUlMMU5EMmliT2li0gH3AUFVX3lxTE5kSkpickhFYjFmSGZWOW9IMS1lSWtoZXVVZ1doelNJaFZtNmdqSzBIQ0NsNHN4Yk1HcDhUb210N3JueVV6eW11aktDSmhxdkQ2Rm5UOGFjMmtJLTFCUWZRWk1yeEhDcFBBNlhXMzZfRU5XQU1fOW9id1NHdXdhZzZDY1BvS2M1a3VrXzg5bkxZY1VoSmhfcFRuZmQ5anFRWWRVVENEQXNHSFJHdUQ1WXRDWTYzZUtEN3g1dDR2U1RDcHVrUWdrczdrdXZHZF9CTWlnWVoyb0dPVWxYTURFXzIydHRFWlROOFBMLTRFaGtUM3lTNF9fUHc?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
-      },
-      {
         "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
         "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
         "source": "La República",
@@ -204,12 +196,20 @@
         "publishedAt": "2026-10-02T07:00:00.000Z"
       },
       {
-        "title": "Lista de los 13 candidatos a la alcaldía de Cusco en las Elecciones regionales 2026: perfiles y planes de gobierno - Infobae",
-        "summary": "Lista de los 13 candidatos a la alcaldía de Cusco en las Elecciones regionales 2026: perfiles y planes de gobierno &nbsp;&nbsp; Infobae",
+        "title": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? - Infobae",
+        "summary": "Resultados a boca de urna en Carabayllo: ¿quién sería el nuevo alcalde del distrito? &nbsp;&nbsp; Infobae",
         "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeTRJcTk0dkpWMnZIN3R6TVczVVhLYndLeHpReVRpNFNqSEJJUDhiTURnaUNHUG81MUMzRzFFeWpDSExkZGVsYzNPMWNvMHl6VVAzYVMtVHV1TjhsWHBqSThBVTFrU0w3Q0x2OXpTZkp1YkVEQ2w4cm1QT05fcGRtUDV3NjRqVUxzSk5RYkxmcERyckxfc1N0NmVHaXd2Nk1EMDlSUXlBVWZfVy1YWFRPaFYxczVTZzViWUdHeFQ5MXJfUFNXZTRxSFlDd3dLRHFaUU9ORDY5aG14dEV5ZU02N2R0SjkwWC1PMUHSAYQCQVVfeXFMTTNiLTJPQU1NYkdka3VjWXlad1FCSHdhTzZpcmc1Vk42VHdPWXBBU3Vubm9pMXN6eVlvUHZyMTRQLU9OYWp3SldkODlfY2t3a1Q1R1I5M25LWXA5T0lKQmJVVzRqM19ES1lGREVSOVp1TUFMSnRwYWN6dnFmX1pGUldSTUU1LU9JU3BCYWV5UUYwWGhXaDhPTDQ0TGh1SFFJQW5Va1BjbUdMenVyVnl4c3d1MjVySDNIVDhmaDJQSjN3cEdQZXV4UDlpMzE0M1dMcGlfTXcyUjBrOW9maVRyS3o3VlctcGxCRUpTNUZmOEFIUWo2bnJqUXJLMTg2OFVFMjBQLVI?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
         "image": "",
-        "publishedAt": "2026-09-20T07:00:00.000Z"
+        "publishedAt": "2026-09-21T07:00:00.000Z"
+      },
+      {
+        "title": "Minería ilegal: un tema de derechos humanos - ComexPerú",
+        "summary": "Minería ilegal: un tema de derechos humanos &nbsp;&nbsp; ComexPerú",
+        "source": "ComexPerú",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTG9xVGxWRmg2R1BwNlFscFlBM0lfZGlSRzZpXy1BVHF4UHNseS1GYlA4Y3VNOFJ3NGo0VXFYNnZTZGl3NUliQUdJMmVNQkRta25zWFA3UmNBNHI4TXF0UEx2Y2hNYlNPVFl4Q1pQbEN2cHhmUzAzUlB1MklNTGhZUHBZSkRUQ0k?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-18T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -304,6 +304,14 @@
         "publishedAt": "2026-12-09T08:00:00.000Z"
       },
       {
+        "title": "Huawei presenta innovaciones de red para infraestructuras móviles más eficientes - Serperuano",
+        "summary": "Huawei presenta innovaciones de red para infraestructuras móviles más eficientes &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFc1dmtoMW5ib192Q1ZjOVNnVE9JcjZXLVNSVmhhal9IM04yUHk0d25jOE5KVlJYVE10QnNJajRlTlR4T29LaGU2M01TaUlqX0hDWW85bkF4ekRkX2xOdnhMeGZ2eXk2WFV1ZlBraUU4SzlZOUNWTEVyLVZVSWlBNV9oRzhCNlBZVEpJLWNnZndKZHJtaXBTalFCV2dvT21Cc0FrNGNsZlQyYzI5QkJUbzlB?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-20T08:00:00.000Z"
+      },
+      {
         "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
         "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
@@ -332,14 +340,6 @@
         "summary": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-16T07:00:00.000Z"
-      },
-      {
-        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
-        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
-        "source": "Revista ProActivo",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
         "image": "",
         "publishedAt": "2026-10-16T07:00:00.000Z"
       }
@@ -412,6 +412,14 @@
     ],
     "tendencias": [
       {
+        "title": "Karolina Karley es tendencia mundial: ¿por qué las transmisiones solidarias de la influencer peruana provocaron cuestionamientos? - Infobae",
+        "summary": "Karolina Karley es tendencia mundial: ¿por qué las transmisiones solidarias de la influencer peruana provocaron cuestionamientos? &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNN2tiR0JaaGxZakZ2dUNjMGpycEJ3U2JCRWdoNk40Y1lkWTBSampWeTNPYnVHc1NXN08wNmh5cDM3X3VUakg1QlZ0VEJHdWN6UGRVTlBlZGxIM1RPZzdwYkoxTHpEZFZ5cWY4YUVyTFcxeTVrS1RmZzlJYTk3MFY5aTIyenViV2pUUDBMekl2MmhHWlFHM09kcHE4UzdRa1o5eVJKRkRCTE1rWXMtdzFQU2k3dzFCaEJOa05Xa2xOTzJPMDJLSUxKeW8yRy0td2hNR2F4Q2FuWEZGYUhKc0ZEVVNFTHVBMWY2eTJmaXVpYmlUbV9TVUk0bU1jTdIBlgJBVV95cUxNQ2pQUXJIYVNvY1B3ajlDekJNWlMzZVVkbThfSDBFdGthN1hOQzdEeERMcHRscl8yX1NsZ212UFJQSUVTV1hIVUtwRzBKUThGWWUxUHdjdEdnZ0FuWnV2ekFTU3cwXzZEVmJNTGtneWtlckVLVy0zcDZ3aW00Wm5RYkRBNVhZNkJ5bmJBS1ZVbGVxRjZIQVU5bjE1cVdlVkc4MWR3MEMzUHg0X3dXeV9QZHJOVm5jS1k0bDNyLUdMT2FRSVFuLVlQcnNHM0Jzckd0ZnNyWlJDWWNRdWRNNEluenNfR25vR2huRF9yV3pCaldERnNZM3R4Sk1NRG51bEJLZWU3UFFLbHJfSVk3MUdVZG12eGw5Zw?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-24T00:19:00.000Z"
+      },
+      {
         "title": "Mujer es captada presuntamente robando un pollo entero en Perú - Gastrolab",
         "summary": "Mujer es captada presuntamente robando un pollo entero en Perú &nbsp;&nbsp; Gastrolab",
         "source": "Gastrolab",
@@ -466,14 +474,6 @@
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTlFMnQ1b1pJM1dEbTJaWnpNVGZ0T1g4SWpXZ25rWHBsN1hTdmRVTUVfdG9mQXhQOFZZU3F6X3BkQzRXMnFaejgzcmgzdDZZOFk1VEhBZzJsTmQxS3k3aDRBeHRLRnZBTzR0WFU0cjhNal9QUHVoNHY3czFrNGlxN1NpckM1bGVpSFJfVVdNTlp6YnJsRUxURVh2UXZValZzcEJqSkxxSGI4MjdUN3lFNFg0QzlFUmVWc0lCN3A2VzgyN0d6UXZwSG5Bc0xPejhQYkgycDZlblczUlhzekRGTmVEVDFxU2fSAfsBQVVfeXFMT1BhMjJ1RDBTRjF4WnRMdGxmYm90ZUVBWlVLMVRtVDFvc2tkOTdrbUM0UG54OWNMbHJJTmZ2ZHBHZmVmek1EMkVNeFhaZnJtOEZQdlNVME16WW5KbnJvOFBoUzhOU0tzX0Z3WFN1UG5POEFzZ1ppdGEwcE9ZQ21mYWk5RjA5anNPR0RuSk5sZzFHdmNUdlV1V2VGS2Z3UHpSb21TTDZNRU9KRy03cDd1bGFfbWxQWmRsZTQxX2d5LXJVTzAzRmt2N0xQME9sdkdKNVBhbXVMdGRwMUpTZlZfZXVSdEpvVG1LQ1BtMExkdGtLOHZQeWhGV2dVU0E?oc=5",
         "image": "",
         "publishedAt": "2026-09-12T07:00:00.000Z"
-      },
-      {
-        "title": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar - La República",
-        "summary": "El trend viral de los años 80 que arrasa en TikTok e Instagram: cómo transformar tu foto con ChatGPT y qué prompt usar &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9fVk51R2xSS1c2X0I5TjFfc2VoT3hDeVJJVEFIbUJSTmItZ0lQUGdocWJvWVA4bjUtWGlfMGtMVExUMnA4TVBBODg1YVJ5VVBYeWc1X1lvYl9MdzFQVGZjVzg1RzQxNjRlb3hNN25CaVd3Y29XWlRPSWJSVmlHQWFtZnV2OURIaFByNGZJT193YklScUl6cEU2X2o2SklLcVdZLU15VklTSnBKQVJaYWVZcGloeXJHM25HUS1aUGNVSEtPaElZenMwcEVvSXB3eE42cFFESzItX2hXckZSNi10YTN2X3BtWjlObWwyc9IB9AFBVV95cUxQUXZkLW0ya0dvbTdNOC0waTg4UGJrVXpmTFB2TXhDc0d2aE5QOEFYU1hIR3VyY0U0WkNPYnVqM3ZJSFlOWndYdzZCdXVUZHE5eXRyQi1TdWw1UHVNZjYxY3pMY3R5TkF6ZFRqTUstYjVZYzdLN1NxZ3VVdTlsc1lBYTZDVnVRYU5QcGJMdDU5OV96ODZMY1hhNG1IdVhtWkVBMkpkQ0xLSTVsU0YzdVZzdFI0YnllR0dyWW5UVFBIQllGRy05b0hOcEZXV0pjeDNPenpNNkp5M3JTYmpoZGxxUzNvR2tYVVpXSktGQXNtcDVHclhD?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-10T07:00:00.000Z"
       }
     ],
     "farandula": [
@@ -534,10 +534,10 @@
         "publishedAt": "2026-11-19T08:00:00.000Z"
       },
       {
-        "title": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 - Infobae",
-        "summary": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcDdfTHh2VHlHUHJkbkhJVkR5UjRqeHA3U1ZTTVhaZTAtQUgzZ3J6R3FvYm56M2NBS0hjMEpfeGJoVDg1RW1Ja0pxc1NTTjdnRUd4NlRBQzZJc0pXdERCZzRuNXZUSGJ1dDZZUTEwdkR3UzB1SDR5TWFCYjU1Tzc4RE1rZ3JaLVdwNGh4cEljUTN4MWVKbWFicDRIWEx4QWtTbWZaSUJ2aXBtUUxpVWdvZFhkRWtXaG5tNXRMVW9tTlJuZVRpWHVxMTVsSVMtOVdGXzFSQ2l1N1Z6dTdmb0hxaGtRNy04OE04LVFaX1NKQXpnUQ?oc=5",
+        "title": "Conciertos en Perú 2026: fechas, artistas, lugares y precios de entradas - La República",
+        "summary": "Conciertos en Perú 2026: fechas, artistas, lugares y precios de entradas &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNkhLSXNGS3ZXcWUzcFh5eGpQM3h0ZUxDYXVtRXlXc0pVeVM3c19IU2E2cmdvZ2llZmVXQkxKME9HUkJyMmRsUEdlb3I5dmk0UGhuWWJPRVlSRGlIZGFGVFpSWWxRN2hJazdaaWxXbHpWQjVjNkh1eGFEYm1udEFEWkVTUFR3ZXgxWEVIdUd1QlVPSTZUa3VjREhQUDJ4OE1wS2V3RGxsbHVQWTdRX1gtNV9ibzB5Yk15RkZPZlF0cUlpMF9jcTFKRTdidEtjNXdkOTFvM3p0Z2NyUFI5UEQzcGtPWEJHak13UTRLRWFwVE1NMWdxVEUwWDZ1WnJVY2k2WllXT2U2RlhQbXlYLWYyQlZIQVpPbC05b2wwWUUzb01CYTDSAagCQVVfeXFMTlUyQXAxei13aVQwbmNabDBUdU9QSWM3Tm5CSmNvZVJTRDFzZUxpb3E2M1R5OUFyNXNudDhka2RHNVJ5bE1YS0dWNmFZWVgtSnlWUWR5enRUOTJxaHIzNkNMNkU3Z0llUy1Yb25YOGloZnJCOU5YbmlvMFlwSDA1UUVpLTNUR1NHS3psZzNYenM0NFNrVkotVWtlNWVXekV6Ty02Qngxcy1QX29hMTFPMTBqMkY0VEsyVU9pVl8tMlNNVVByOTR3V2N0YXB3eXdKbjc3cHFHX1hsdWhEYVQ4S0oxdVUtdDk0dlE4SVI3NW5PUzcyUzVSUWhrOVl1a19yWGdlUE9iS3RibHk2REpKNHp6TEdXZUN6aU1pcml3V2dnd2VyTVNPaXg?oc=5",
         "image": "",
         "publishedAt": "2026-11-05T08:00:00.000Z"
       }
