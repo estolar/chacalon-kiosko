@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:47:40.144Z",
+  "generatedAt": "2026-12-25T23:56:23.627Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,12 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Fenómeno de El Niño: Comisión especial de diputados cierra el año sin realizar las sesiones descentralizadas que anunció",
-        "summary": "La comisión especial por el fenómeno de El Niño de la Cámara de Diputados termina el año sin concretar las dos sesiones descentralizadas que anunció para supervisar las acciones de prevención en regiones afectadas por las lluvias.",
+        "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
+        "summary": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria en reorganización de, al menos, siete ministerios. Entre ellos están Desarrollo Agrario y Riego, Justicia y Derechos Humanos, Cultura y otros. As",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/BD3PWAXHYJHABHDNQV75KZIIVM.jpg?auth=50301a205110f6f04971d26144a96bc099e787eb8eae84f585aca73e38376da9&smart=true&width=700&height=490",
-        "publishedAt": "2026-12-25T19:42:34.000Z"
+        "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FYBZEPVWMRGM5FXPRBHVOUOWXI.jpeg?auth=ce70ee53417321f8a62ddc059f522f8ff00df01bdbeec9039a977beffc878c5b&smart=true&width=1152&height=864",
+        "publishedAt": "2026-12-25T23:50:00.000Z"
       },
       {
         "title": "Mecanismos de control para fiscalizar la Semana de representación: ¿qué cambios proponen desde el Congreso?",
@@ -37,7 +37,15 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/congreso/semana-de-representacion-bajo-cuestionamiento-que-cambios-proponen-desde-el-congreso-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/YDW4QWN3IFAB7G6X3SJ62YZLJ4.jfif?auth=eeaf3690fab254961985700b631b02e49e79b198315e352a464c206dabd89310&smart=true&width=1600&height=1066",
-        "publishedAt": "2026-12-25T19:41:54.000Z"
+        "publishedAt": "2026-12-25T23:49:00.000Z"
+      },
+      {
+        "title": "Heber López: Juez rechaza terminación anticipada que contemplaba cinco meses de pena suspendida por conducir ebrio",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/heber-lopez-juez-rechaza-terminacion-anticipada-que-contemplaba-cinco-meses-de-pena-suspendida-por-conducir-ebrio-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/KFCKODASGRA4LNDSUZMR5F7ZWI.jpg?auth=76f813d8029b0dc0dccd62ad52005327abff467a8d0864b226b7b1ae3c489f7d&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-25T22:42:00.000Z"
       },
       {
         "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
@@ -45,15 +53,15 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/no-cuenta-con-poderes-vigentes-onpe-rechaza-otorgar-mas-de-s1-millon-de-financiamiento-publico-a-obras-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/5DUNULIDY5ELLH2MQCF6SHFCUI.jpg?auth=2d098d595d16cac827a98888e1d44dd96d15dfb88a4297c430ac0f432bc323d1&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-25T19:41:31.000Z"
+        "publishedAt": "2026-12-25T21:41:00.000Z"
       },
       {
-        "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
-        "summary": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria en reorganización de, al menos, siete ministerios. Entre ellos están Desarrollo Agrario y Riego, Justicia y Derechos Humanos, Cultura y otros. As",
+        "title": "Fenómeno de El Niño: Comisión especial de diputados cierra el año sin realizar las sesiones descentralizadas que anunció",
+        "summary": "La comisión especial por el fenómeno de El Niño de la Cámara de Diputados termina el año sin concretar las dos sesiones descentralizadas que anunció para supervisar las acciones de prevención en regiones afectadas por las lluvias.",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/FYBZEPVWMRGM5FXPRBHVOUOWXI.jpeg?auth=ce70ee53417321f8a62ddc059f522f8ff00df01bdbeec9039a977beffc878c5b&smart=true&width=1152&height=864",
-        "publishedAt": "2026-12-25T17:44:00.000Z"
+        "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BD3PWAXHYJHABHDNQV75KZIIVM.jpg?auth=50301a205110f6f04971d26144a96bc099e787eb8eae84f585aca73e38376da9&smart=true&width=700&height=490",
+        "publishedAt": "2026-12-25T19:42:34.000Z"
       },
       {
         "title": "¿Es posible abrazarnos como país?",
@@ -70,17 +78,41 @@
         "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-en-mensaje-a-la-nacion-por-navidad-se-que-no-seran-tiempos-faciles-pero-tambien-se-de-lo-que-somos-capaces-los-peruanos-fenomeno-el-nino-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/WSXO3VNFA5BIPHRXKSYL7U665Q.jpg?auth=4d36e2cc46788a574e0a8ed097f4a49589a6a4aa0d3691c0a0cf766fb07917e5&smart=true&width=768&height=512",
         "publishedAt": "2026-12-25T15:52:25.000Z"
-      },
-      {
-        "title": "Heber López: Juez rechaza terminación anticipada que contemplaba cinco meses de pena suspendida por conducir ebrio",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/heber-lopez-juez-rechaza-terminacion-anticipada-que-contemplaba-cinco-meses-de-pena-suspendida-por-conducir-ebrio-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/KFCKODASGRA4LNDSUZMR5F7ZWI.jpg?auth=76f813d8029b0dc0dccd62ad52005327abff467a8d0864b226b7b1ae3c489f7d&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-25T15:44:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Callao y el plan que le cambiará el rostro: nuevas zonificaciones y más de 20 proyectos",
+        "summary": "Desde hace varios años, el Callao experimenta una serie de transformaciones en sus dinámicas urbanas, logísticas y de transporte, derivadas de las megainversiones que viene recibiendo en el sector aeroportuario (nuevo Aeropuerto Internacional Jorge Chávez y los proyectos de ampliación portuaria) y de su ubicación estra",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/callao-alista-nueva-zonificacion-integral-y-atrae-mas-de-20-proyectos-industriales-y-logisticos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/L3PSGL7YEVFQ5A637XC7PSKW7Q.jpg?auth=700f8b92df483b0ce9e570be6a291f6b6fa229f2d94c4f4dafad140761099d20&smart=true&width=900&height=504",
+        "publishedAt": "2026-12-25T23:46:00.000Z"
+      },
+      {
+        "title": "Chancay, a “full operación” en cinco años: la apuesta de Antares Logistics rumbo al 2027",
+        "summary": "Antares Logistics, del Grupo Transmeridian, prevé cerrar el 2026 con S/ 82 millones en ventas y apunta a S/ 87 millones en 2027. Su gerente general, Roy Viale, explica por qué apuesta por los autos en contenedores, la agroexportación desde Matarani y el mercado colombiano.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/antares-logistics-del-grupo-transmeridian-va-por-s-87-millones-que-negocios-prepara-noticia/",
+        "image": "https://gestion.pe/resizer/v2/MLZ2O2X24ZDMXO5HJJTOFWRPBQ.jpeg?auth=8ee853712113b04e35797d13a9ced88ac25eb7edfd2d898ee8558f29be8f3ecc&smart=true&width=2000&height=1333",
+        "publishedAt": "2026-12-25T23:34:50.000Z"
+      },
+      {
+        "title": "MEF aprueba crédito suplementario de S/ 90 millones para el Ministerio de Salud",
+        "summary": "El Ministerio de Economía y Finanzas (MEF) autorizó un crédito suplementario de hasta S/ 90 millones a favor del Ministerio de Salud (Minsa), con el objetivo de garantizar la continuidad de las operaciones y los servicios que brinda el sector.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mef-aprueba-credito-suplementario-de-s-90-millones-para-el-ministerio-de-salud-noticia/",
+        "image": "https://gestion.pe/resizer/v2/ZEC2VWPIXNHI3GPE75MXTU5GCM.jpg?auth=71f2ddcfb47d78203eb8b6c51a32a297f821179ad973c941c305c2fae0f302e5&smart=true&width=1200&height=784",
+        "publishedAt": "2026-12-25T22:32:00.000Z"
+      },
+      {
+        "title": "Utilidades, licencias y feriados, los cambios laborales que podrían aprobarse el 2027",
+        "summary": "Conozca cuatro medidas laborales que podrían tener luz verde el próximo año.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/utilidades-licencias-y-feriados-los-cambios-laborales-que-podrian-aprobarse-el-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/XGXFXE6YANA5ZGZXFLNOFKY3VA.jpeg?auth=ec257eced7983f74b8d45f2704a923c9c7180dc64ec6aa6b3017168b2e1e6bc5&smart=true&width=1600&height=900",
+        "publishedAt": "2026-12-25T21:38:00.000Z"
+      },
       {
         "title": "Fiestas de Año Nuevo en departamentos: ¿puede la junta de propietarios prohibirlas?",
         "summary": "Conozca si la junta de propietarios puede prohibir fiestas de Año Nuevo, restringir el ingreso de invitados, establecer horarios e imponer multas.",
@@ -106,44 +138,12 @@
         "publishedAt": "2026-12-25T16:56:00.000Z"
       },
       {
-        "title": "MEF aprueba crédito suplementario de S/ 90 millones para el Ministerio de Salud",
-        "summary": "El Ministerio de Economía y Finanzas (MEF) autorizó un crédito suplementario de hasta S/ 90 millones a favor del Ministerio de Salud (Minsa), con el objetivo de garantizar la continuidad de las operaciones y los servicios que brinda el sector.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/mef-aprueba-credito-suplementario-de-s-90-millones-para-el-ministerio-de-salud-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ZEC2VWPIXNHI3GPE75MXTU5GCM.jpg?auth=71f2ddcfb47d78203eb8b6c51a32a297f821179ad973c941c305c2fae0f302e5&smart=true&width=1200&height=784",
-        "publishedAt": "2026-12-25T16:32:13.000Z"
-      },
-      {
-        "title": "Aeropuerto de Chinchero: MTC lo adjudicaría solo, pero déficit presupuestal amenaza proyecto",
-        "summary": "El futuro del Aeropuerto Internacional de Chinchero en Cusco (AICC) sigue nuevamente en el aire. El ministro de Transportes y Comunicaciones (MTC), José Tangherlini, impulsará un nuevo proceder para la adjudicación de su Operación y Mantenimiento (O&M), mientras su ejecución aún enfrenta obstáculos importantes.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/aeropuerto-de-chinchero-mtc-lo-adjudicaria-solo-pero-deficit-presupuestal-amenaza-proyecto-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BIMYN74IQVFMVG66CG2NQ767JU.webp?auth=34758a692343fed3cab96ab9dd6ca5df387247cc77ac0744d3de67c05cf905d3&smart=true&width=1800&height=1200",
-        "publishedAt": "2026-12-25T15:46:00.000Z"
-      },
-      {
         "title": "Pese a El Niño, 20 de 24 regiones crecerían en 2026, ¿“repetirían el plato” en 2027?",
         "summary": "El impacto de El Niño se concentrará a inicios de 2027: la economía crecería apenas 1.3% en el primer trimestre.",
         "source": "Gestión",
         "url": "https://gestion.pe/economia/pese-a-el-nino-20-de-24-regiones-del-peru-crecerian-en-2026-repetirian-el-plato-en-2027-noticia/",
         "image": "https://gestion.pe/resizer/v2/CLB7XCY2YBC2VI4CHXKB3M32XM.png?auth=f0a599a0ad91dd701f1c9a35d415baae060ee6fc2f45bf536159aced0c48b943&smart=true&width=1672&height=941",
         "publishedAt": "2026-12-25T15:46:00.000Z"
-      },
-      {
-        "title": "Aprueban medidas económicas extraordinarias para enfrentar El Niño hasta diciembre de 2027",
-        "summary": "El Gobierno aprobó un conjunto de medidas extraordinarias en materia económica y financiera para acelerar las intervenciones frente al Fenómeno El Niño (FEN) 2026-2027, en los distritos declarados en estado de emergencia a nivel nacional. Las disposiciones estarán vigentes hasta el 31 de diciembre de 2027.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/peru/gobierno-aprueba-medidas-economicas-extraordinarias-para-enfrentar-el-nino-hasta-diciembre-de-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/UBCTU5WZOFCVBJRN4PBMWDEJZ4.jpg?auth=61c9bb96de5a4dc1ee4d74a3723d77fcbba48ee8740426aa344e801d196d2037&smart=true&width=3887&height=2727",
-        "publishedAt": "2026-12-25T14:38:58.000Z"
-      },
-      {
-        "title": "Pretensiones salariales cae a S/ 3,581 al mes, pero estos puestos se destacan",
-        "summary": "Bumeran se concentra en algunos puestos junior y senior para conocer las posiciones en las cuales las pretensiones salariales son mayores o menores. Aquí, la lista completa de noviembre.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/sueldo-en-peru-pretensiones-salariales-cae-a-s-3581-al-mes-pero-estos-puestos-se-destacan-noticia/",
-        "image": "https://gestion.pe/resizer/v2/NB35Y4FIHVBMVPDFOK6I5L3LIM.jpg?auth=a078ffbba9d1ffd7a3c4559ec93b31359ff766a36fb9489ef59bc65f237ad15c&smart=true&width=1970&height=1028",
-        "publishedAt": "2026-12-25T13:45:00.000Z"
       }
     ],
     "sociedad": [
@@ -296,14 +296,6 @@
         "publishedAt": "2026-12-14T15:48:00.000Z"
       },
       {
-        "title": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica - La República",
-        "summary": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica &nbsp;&nbsp; La República",
-        "source": "La República",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXN3ck5mcUg4Q1d0bzMxX1I3Q3R6emRfeV9ZWE1GQjhsVEdwOTdCV1FQV0dER0RqXzJVdVFudzgzbHVGeUVHc1hiSm81blgzSjZYdnFoa0VhbktPVnNjZGtMcXh1akpqdElMRWIzMS1HLWZ0Ykt0UkJEZUNBXzAyYURxelJNOEo3UHN5dV93YTZmVzI4WDlWcV9jU09NY3ozdXF5QVhIVFcwcXRGN2ZGRTRmX3Z2MWpGaThMcdIBwgFBVV95cUxNYUhIQzdfN250Z09tMVhLVExueVA4RXlZZFlMR2hrLU5jSUlSZXZNMW8zRy1zOFZQYUVEMS1GVVhuT3Brdl9OTEE5cU91QjVDQm5lUEozeS00b3k1SkdBeDdQMkpDc1dOUkQyWXU3NHVKZUhwZVVWdWVTQm9kVlZQQXhZOXRkcktDSC03Ni1KaG1BRGx6NmtLRmhPSFpodUV3Xy1vTktiS3lURC1tclRubGN2TUR3Ti1IRlhxRUdpOHI1dw?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-09T08:00:00.000Z"
-      },
-      {
         "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
         "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
@@ -342,6 +334,14 @@
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
         "image": "",
         "publishedAt": "2026-10-05T07:00:00.000Z"
+      },
+      {
+        "title": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional - Diario UNO",
+        "summary": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional &nbsp;&nbsp; Diario UNO",
+        "source": "Diario UNO",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjYxUUxNV1dqcXRBRzRyY1BNcm5UZE5abG00MVNLSWNWd2xkMVVhUkhTQVMyQ3U1dEFKeWdyTG5NX1hRRlJiTXJjRWppU2hmMnFKdXJkZHVKNW5GZWR4V1ZfZ2pBZW56T0d4Yk4zR3FJSHZEU1hYblNoZm1VQXFUYUN4RFpoRTloVF84OEt0VEtNcjBwM3JjemdQTnQtQ1dpa2tDZ0haTjg3OHNrNmtsMXdaaVBwaFpfUWhRbS04UWRFRFo5UDF2UjZGNGd4WFEwYkJLWW5GUzHSAdgBQVVfeXFMTzI2MVFMTVdXanF0QUc0cmNQTXJuVGROWmxtNDFTS0ljVndsZDFVYVJIU0FTMkN1NXRBSnlnckxuTV9YUUZSYk1yY0VqaVNoZjJxSnVyZGR1SjVuRmVkeFdWX2dqQWVuek9HeGJOM0dxSUh2RFNYWG5TaGZtVUFxVGFDeERaaEU5aFRfODhLdFRLTXIwcDNyY3pnUE50LUNXaWtrQ2dIWk44NzhzazZrbDF3WmlQcGhaX1FoUW0tOFFkRURaOVAxdlI2RjRneFhRMGJCS1luRlMx?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-19T07:00:00.000Z"
       }
     ],
     "ia": [
@@ -478,14 +478,6 @@
     ],
     "farandula": [
       {
-        "title": "🔴 Natalie Vértiz: \"No sé si quiero tener otro hijo\" - Facebook",
-        "summary": "🔴 Natalie Vértiz: \"No sé si quiero tener otro hijo\" &nbsp;&nbsp; Facebook",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzBSOWhIQUllVG1qdVRYbkczYXJzWHZNbjlFNGNaYTJHQnJvMHBaQU9yR3M3OEtNZEZjTzhkM1BJWU9BMXIwVmx1ck51QjRfU0NZeW04QUNNaC1mMXpFam9tV1oxY1hvYkJ6ZmxEVjJ0QW9kSmdsVGNncDU1OXdLM04ycWx1U0g3M2xoM0Jjbm0wamRnakVFR3A3dHF2dkNudk5rVmhNSnAtdjVuN1ZiaDA2bjFNbm1Iek5RVw?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-12T14:17:19.000Z"
-      },
-      {
         "title": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras - Trome.com",
         "summary": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
@@ -534,12 +526,20 @@
         "publishedAt": "2026-11-19T08:00:00.000Z"
       },
       {
-        "title": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 - Infobae",
-        "summary": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcDdfTHh2VHlHUHJkbkhJVkR5UjRqeHA3U1ZTTVhaZTAtQUgzZ3J6R3FvYm56M2NBS0hjMEpfeGJoVDg1RW1Ja0pxc1NTTjdnRUd4NlRBQzZJc0pXdERCZzRuNXZUSGJ1dDZZUTEwdkR3UzB1SDR5TWFCYjU1Tzc4RE1rZ3JaLVdwNGh4cEljUTN4MWVKbWFicDRIWEx4QWtTbWZaSUJ2aXBtUUxpVWdvZFhkRWtXaG5tNXRMVW9tTlJuZVRpWHVxMTVsSVMtOVdGXzFSQ2l1N1Z6dTdmb0hxaGtRNy04OE04LVFaX1NKQXpnUQ?oc=5",
+        "title": "Robotín revela cuánto gana trabajando en las calles de Estados Unidos: “Un mal día me hice 30 dólares” - Trome.com",
+        "summary": "Robotín revela cuánto gana trabajando en las calles de Estados Unidos: “Un mal día me hice 30 dólares” &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeG9HcmJ5ZzVfTDVKcVV5dll6OU1LWUlPM1pPQzJ3LUxDVE05Q3NHOGNZcGlTTkF4cGh4MjU4enlBUWxfZ3R5U2tmMTREeGlwVGhDTjNvc3V4dFZKVXVSd2VnTGFKVEdhcjhScmtPQmVqZHFhSVBySTZBOHZpNVYzdHIwX1JmaXNGU05qUmRFaU1HRkFaSFRBUXhBVGdSTG9WRjR1YXRIR3JNNFZHNmdrUjlxMTZuelFsOWVTLXNHNnZQS2FxV2hTUl90a0VOdGFZTU9QMDdPa0xKbXBDQnZCeGZYM05zaHFMQS0tZGRHMFl2bVJ0TlY0ZWprMXpVMEZ3Ujd6Z2kwUzIxd9IBngJBVV95cUxQSFR1VGFneEJpWjNWT2hZd1JGcDFxVmY2cGszVmQ5M3F1MnFtcDZ2QTl3OTk3cVBsaHZwV2IyOUpQdVNXX1NxQmgzZnZaSlJhVTYzOHpWaWctT0tWdHZ4ZE1Fd3Z4TGZaZG5tbUdyNERUMGJEQTZDd25nZEQtOWUtNm1IR1pZNnBsaV9UMUdqOWg4d2dfYUZxRlZrUmxXRkRCTFFJdlQ1Um1SZHZOYlhlWjIzQW1DenZ1OEMzN1hSdDhPRVg0V3U2SEpjU1ZrZXNyZWVNcEZzT1VYVF9zdmZzeWpESU5BUXJaaV9BRTl6SDRDckgxR1k2THRycVhuYjlNd0oxRHVhekZFaXMtZ0lDQjhwOG1QQUFEV3BicUZ3?oc=5",
         "image": "",
-        "publishedAt": "2026-11-05T08:00:00.000Z"
+        "publishedAt": "2026-10-29T07:00:00.000Z"
+      },
+      {
+        "title": "🔥 #Expreso65Años | Ivana Yturbe: \"¿Otro hijo? Espero que pronto\" - Facebook",
+        "summary": "🔥 #Expreso65Años | Ivana Yturbe: \"¿Otro hijo? Espero que pronto\" &nbsp;&nbsp; Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnVSVlBscEFFbVNCcFl3S1JyYUowNVBEV1JqNVU2WjF0RzZlckFXd2lPTXcyeWJ4cVFKSXVUeXNhN25IT3l1MTVYWFVhMkxhOVNuejRlaWpFeFZBeF92akkzWEhSOXBHVVBSZmxjaEVKMG84bFppbnZBVjI4QVB3Y0VBczBQUlA1dWt4aUJhLWFLb3lNRUwzNjlTVnFGOHF4Q3BnWG5fbVh1Ymw5WjFUQWJlVHd2bWtZUkVBWmJyYkk?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-21T07:00:00.000Z"
       }
     ],
     "cultura": [
