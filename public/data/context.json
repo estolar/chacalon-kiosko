@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:37:56.428Z",
+  "generatedAt": "2026-12-25T19:47:40.144Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,20 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "Semana de representación bajo cuestionamiento: ¿qué cambios proponen desde el Congreso?",
+        "title": "Fenómeno de El Niño: Comisión especial de diputados cierra el año sin realizar las sesiones descentralizadas que anunció",
+        "summary": "La comisión especial por el fenómeno de El Niño de la Cámara de Diputados termina el año sin concretar las dos sesiones descentralizadas que anunció para supervisar las acciones de prevención en regiones afectadas por las lluvias.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BD3PWAXHYJHABHDNQV75KZIIVM.jpg?auth=50301a205110f6f04971d26144a96bc099e787eb8eae84f585aca73e38376da9&smart=true&width=700&height=490",
+        "publishedAt": "2026-12-25T19:42:34.000Z"
+      },
+      {
+        "title": "Mecanismos de control para fiscalizar la Semana de representación: ¿qué cambios proponen desde el Congreso?",
         "summary": "Integrantes de la mesa directiva de la Cámara de Diputados y parlamentarios de diversas bancadas plantearon la necesidad de establecer mecanismos de control y sanciones para quienes incumplan la semana de representación, creada para que los legisladores recojan demandas ciudadanas. Esta quedó bajo cuestionamiento tras ",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/congreso/semana-de-representacion-bajo-cuestionamiento-que-cambios-proponen-desde-el-congreso-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/YDW4QWN3IFAB7G6X3SJ62YZLJ4.jfif?auth=eeaf3690fab254961985700b631b02e49e79b198315e352a464c206dabd89310&smart=true&width=1600&height=1066",
-        "publishedAt": "2026-12-25T12:50:03.000Z"
+        "publishedAt": "2026-12-25T19:41:54.000Z"
       },
       {
         "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
@@ -37,39 +45,23 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/no-cuenta-con-poderes-vigentes-onpe-rechaza-otorgar-mas-de-s1-millon-de-financiamiento-publico-a-obras-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/5DUNULIDY5ELLH2MQCF6SHFCUI.jpg?auth=2d098d595d16cac827a98888e1d44dd96d15dfb88a4297c430ac0f432bc323d1&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-25T12:48:51.000Z"
+        "publishedAt": "2026-12-25T19:41:31.000Z"
       },
       {
-        "title": "Los cinco hombres del daño",
-        "summary": "No son los únicos, pero, en mi opinión, los abajo nombrados son los cinco personajes que más daño han hecho en el 2026. En cada caso podría llenar varias columnas para describir sus estropicios, por lo que me voy a concentrar en algunos pocos asuntos representativos de sus actos. En la medida en que creo que todos mere",
+        "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
+        "summary": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria en reorganización de, al menos, siete ministerios. Entre ellos están Desarrollo Agrario y Riego, Justicia y Derechos Humanos, Cultura y otros. As",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/los-cinco-hombres-del-dano-por-carlos-basombrio-iglesias-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/YXHRULIJI5E5HEFCEQFE3NXV6Y.jpg?auth=b60f6e913a0bf5f64a62e743a2088595050a0de9b906390e398be4eba51cc0c1&smart=true&width=800&height=615",
-        "publishedAt": "2026-12-25T10:29:00.000Z"
+        "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FYBZEPVWMRGM5FXPRBHVOUOWXI.jpeg?auth=ce70ee53417321f8a62ddc059f522f8ff00df01bdbeec9039a977beffc878c5b&smart=true&width=1152&height=864",
+        "publishedAt": "2026-12-25T17:44:00.000Z"
       },
       {
-        "title": "¿De qué lado estamos?",
-        "summary": "El objetivo de la educación peruana debería ser incuestionable: millones de niños y jóvenes aprendiendo eficientemente. Ese debe ser nuestro objetivo como país, no la protección de puestos de trabajo ni cuotas de poder de ningún gremio magisterial. Los derechos laborales docentes merecen respeto: remuneraciones dignas,",
+        "title": "¿Es posible abrazarnos como país?",
+        "summary": "Es Navidad y celebramos el nacimiento de Jesús en un pesebre de Belén. Dios, hecho hombre, vino al mundo pobre e indefenso trayendo salvación, perdón y reconciliación. Ahora, celebramos esa fecha con abrazos, buenos deseos y hasta intentamos superar algunas diferencias o rencillas, que se han guardado durante el año y ",
         "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/de-que-lado-estamos-por-maria-isabel-leon-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/X3IHCJB465BL5OVPSFB3K2EYLE.jpg?auth=63bb7a4d6d007713200f29108c6da283a899ac14ba96665d6d9a3af00668a6c5&smart=true&width=1154&height=647",
-        "publishedAt": "2026-12-25T10:27:00.000Z"
-      },
-      {
-        "title": "Heber López: Juez rechaza terminación anticipada que contemplaba cinco meses de pena suspendida por conducir ebrio",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/heber-lopez-juez-rechaza-terminacion-anticipada-que-contemplaba-cinco-meses-de-pena-suspendida-por-conducir-ebrio-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/KFCKODASGRA4LNDSUZMR5F7ZWI.jpg?auth=76f813d8029b0dc0dccd62ad52005327abff467a8d0864b226b7b1ae3c489f7d&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-25T01:32:00.000Z"
-      },
-      {
-        "title": "Susana Villarán y Jorge Nieto: ¿Por qué la fiscalía pide entre 13 y 10 años de cárcel para ambos acusados en caso de Odebrecht y OAS?",
-        "summary": "La fiscalía solicitó 13 años 9 meses y 10 días para la exalcaldesa Susana Villarán y 10 años 4 meses de cárcel para Jorge Nieto Montesinos, al acusarlos por el presunto delito de lavado de activos en diversas modalidades, según el documento fiscal obtenido por El Comercio.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/susana-villaran-y-jorge-nieto-por-que-la-fiscalia-pide-entre-13-y-10-anos-de-carcel-para-ambos-acusados-en-caso-de-odebrecht-y-oas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/WZ6ZWCDSNFAZ5G6YR5GOJP72CQ.png?auth=8f85813e71d1efb879866555cb989266c0974f3d8442f0e13f6a4c3b225c4af5&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-25T00:37:00.000Z"
+        "url": "https://elcomercio.pe/opinion/columnistas/es-posible-abrazarnos-como-pais-diana-seminario-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/W6ISWBU43NAIHCWQCI5XEWPKOY.png?auth=73df9a888b225c7d3d0ebdfdc776e70929ec7f9dcfd67b1031db66b6ed56e993&smart=true&width=1200&height=649",
+        "publishedAt": "2026-12-25T16:19:17.000Z"
       },
       {
         "title": "Keiko Fujimori en mensaje por Navidad: “Sé que no serán tiempos fáciles, pero también sé de lo que somos capaces los peruanos”",
@@ -77,49 +69,33 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-en-mensaje-a-la-nacion-por-navidad-se-que-no-seran-tiempos-faciles-pero-tambien-se-de-lo-que-somos-capaces-los-peruanos-fenomeno-el-nino-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/WSXO3VNFA5BIPHRXKSYL7U665Q.jpg?auth=4d36e2cc46788a574e0a8ed097f4a49589a6a4aa0d3691c0a0cf766fb07917e5&smart=true&width=768&height=512",
-        "publishedAt": "2026-12-25T00:18:42.000Z"
+        "publishedAt": "2026-12-25T15:52:25.000Z"
+      },
+      {
+        "title": "Heber López: Juez rechaza terminación anticipada que contemplaba cinco meses de pena suspendida por conducir ebrio",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/heber-lopez-juez-rechaza-terminacion-anticipada-que-contemplaba-cinco-meses-de-pena-suspendida-por-conducir-ebrio-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/KFCKODASGRA4LNDSUZMR5F7ZWI.jpg?auth=76f813d8029b0dc0dccd62ad52005327abff467a8d0864b226b7b1ae3c489f7d&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-25T15:44:00.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Renting vehicular crecería hasta 7% en 2027: ¿qué riesgos enfrenta el negocio por El Niño?",
-        "summary": "El mercado peruano de renting vehicular proyecta crecer entre 5% y 7% en 2027, en un contexto marcado por la necesidad de renovación de flotas empresariales, una mayor adopción de este modelo entre compañías que todavía cuentan con vehículos propios y los riesgos asociados al Fenómeno El Niño.",
+        "title": "Fiestas de Año Nuevo en departamentos: ¿puede la junta de propietarios prohibirlas?",
+        "summary": "Conozca si la junta de propietarios puede prohibir fiestas de Año Nuevo, restringir el ingreso de invitados, establecer horarios e imponer multas.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/renting-vehicular-creceria-hasta-7-en-2027-que-riesgos-enfrenta-el-negocio-por-el-nino-noticia/",
-        "image": "https://gestion.pe/resizer/v2/SNSYCZWRA5FKRPTVC5ET6PDZDE.jpg?auth=35d903fb3640c9ce15b2216e4d044374379d3eca14698c170ed6ebdf43f148c2&smart=true&width=1200&height=688",
-        "publishedAt": "2026-12-25T12:46:00.000Z"
+        "url": "https://gestion.pe/economia/ano-nuevo-en-departamentos-puede-la-junta-de-propietarios-prohibir-fiestas-o-limitarlas-en-edificios-noticia/",
+        "image": "https://gestion.pe/resizer/v2/3TEAHMPVUFGGVO57JTT3OJGC5Y.png?auth=dae7b3fe0d29f8b5b37766676c7efb00cf3e0e6db8fbe4f999599581029b4e15&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-25T18:02:00.000Z"
       },
       {
-        "title": "Siete de cada 10 empresas tienen políticas en tres áreas clave: qué preparan para 2027",
-        "summary": "La tercera edición del informe sobre la gestión de la diversidad, equidad e inclusión (DEI) de Vinatea & Toyama permite advertir una recuperación en la adopción de políticas DEI respecto al 2025.",
+        "title": "El Niño pone a prueba acceso a bebidas: bodegas esperan incluso más de una semana por pedidos",
+        "summary": "Las bodegas en Perú afrontan un escenario complejo por las posibles consecuencias del Fenómeno El Niño y una inseguridad ciudadana que no da tregua.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/siete-de-cada-10-empresas-en-peru-tienen-politicas-en-tres-areas-clave-que-preparan-para-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/C2JPE4VVSRGUPMMHAS3SG6C3EE.jpg?auth=7fc1f0f086969e36bf70305f2e2d88ef814001463512d1c6797f96158e305d66&smart=true&width=1200&height=801",
-        "publishedAt": "2026-12-25T12:45:00.000Z"
-      },
-      {
-        "title": "Inversión privada en Perú: ¿llegó el turno de la parte no minera de “brillar”?",
-        "summary": "La inversión privada refleja el nivel de confianza en la evolución de una economía. Y en el Perú tiene un peso de alrededor de 20% en su PBI, según el Banco Central de Reserva del Perú (BCRP).",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/inversion-privada-en-peru-llego-el-turno-de-la-parte-no-minera-de-brillar-en-el-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/S6WDZSHYNNE3RMR3ERCRPN4TCA.jpeg?auth=59d1f49f444a5d4d9367dcbec755a89662fc666920479275015e080492dcad54&smart=true&width=921&height=602",
-        "publishedAt": "2026-12-25T12:43:00.000Z"
-      },
-      {
-        "title": "Honor abrirá cuatro tiendas en Perú en 2027: las ciudades en la mira y su Alpha Store",
-        "summary": "Honor cerró el 2026 con 23 tiendas en el Perú, tras abrir ocho en el año, y ya alista cuatro más para el 2027, incluida su Alpha Store. ¿En qué ciudades ve potencial para crecer?",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/honor-ya-tiene-23-tiendas-en-peru-y-va-por-mas-el-formato-que-alista-para-el-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GIYKBAIETJBHXBIR3TRFWYSMYI.jpg?auth=350460dd95067b3c25921716267800db76617019f557b78a128b285e9fff429e&smart=true&width=645&height=400",
-        "publishedAt": "2026-12-25T12:00:00.000Z"
-      },
-      {
-        "title": "Santander: los autos que recupera por créditos impagos impulsan a NeoAuto, ¿qué viene?",
-        "summary": "NeoAuto, la plataforma de compraventa de autos del grupo Santander, eleva sus ingresos en casi 50% en 2026 con el crédito vehicular, las subastas y los seguros. Para 2027, apuesta por la inteligencia artificial y por ampliar su negocio de subastas, en un mercado donde las marcas chinas bajan el ticket promedio.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/marcas-chinas-bajan-el-ticket-de-autos-usados-asi-crecio-casi-50-neoauto-de-santander-noticia/",
-        "image": "https://gestion.pe/resizer/v2/BNGUYXDRSNEF3LK4CRNTAJKW7I.jpg?auth=3d8417f54dda49f043d87bef6cbfb0de841a0b70deb1b06765d07772cf4b1a03&smart=true&width=1417&height=944",
-        "publishedAt": "2026-12-25T12:00:00.000Z"
+        "url": "https://gestion.pe/economia/el-nino-pone-a-prueba-acceso-a-bebidas-bodegas-esperan-incluso-mas-de-una-semana-por-pedidos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/5344ZFOVAVGSHG7QLMVOJE74EU.png?auth=e6d657c01abe53a31edbc3c6f78974454829bd93085153263abf9628a0aad184&smart=true&width=1535&height=1024",
+        "publishedAt": "2026-12-25T17:43:00.000Z"
       },
       {
         "title": "Gobierno nacional “ahorraría” S/ 352 millones en 2026 por vencimiento de contratos CAS",
@@ -127,23 +103,47 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/cas-gobierno-nacional-ahorraria-s-352-millones-en-2026-por-vencimiento-de-estos-contratos-noticia/",
         "image": "https://gestion.pe/resizer/v2/3647WPF7UJGCLH4D3X22DIQZTI.png?auth=3a637545e8907d7cc6a58165fbb54f804cab0af19746c2181ed592dedd0df8bc&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-25T11:44:00.000Z"
+        "publishedAt": "2026-12-25T16:56:00.000Z"
       },
       {
-        "title": "Tras amenaza a Interbank, estudio revela que banca lidera datos expuestos en la Dark Web",
-        "summary": "Del teletrabajo a la dark web: los infostealers con IA ya ponen a la banca como el sector con más datos expuestos. En ese mercado, una tarjeta de débito se vende a US$ 5.",
+        "title": "MEF aprueba crédito suplementario de S/ 90 millones para el Ministerio de Salud",
+        "summary": "El Ministerio de Economía y Finanzas (MEF) autorizó un crédito suplementario de hasta S/ 90 millones a favor del Ministerio de Salud (Minsa), con el objetivo de garantizar la continuidad de las operaciones y los servicios que brinda el sector.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/teletrabajo-como-punto-de-entrada-asi-roban-datos-de-empresas-y-cuanto-valen-en-dark-web-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2KVZEUPQWFBUTNDQ3HPSTYZZL4.jpg?auth=7714385455dcf211e012c917dd031d1fca920adab3a035b443c3d6538546868b&smart=true&width=704&height=436",
-        "publishedAt": "2026-12-25T11:30:00.000Z"
+        "url": "https://gestion.pe/economia/mef-aprueba-credito-suplementario-de-s-90-millones-para-el-ministerio-de-salud-noticia/",
+        "image": "https://gestion.pe/resizer/v2/ZEC2VWPIXNHI3GPE75MXTU5GCM.jpg?auth=71f2ddcfb47d78203eb8b6c51a32a297f821179ad973c941c305c2fae0f302e5&smart=true&width=1200&height=784",
+        "publishedAt": "2026-12-25T16:32:13.000Z"
       },
       {
-        "title": "Central Plaza Los Olivos, el primer mall del distrito, se adelanta y fija su apertura: los detalles",
-        "summary": "Comerciantes de Gamarra, Polvos Azules y el Mercado Central levantan Central Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio. Además, abrirá en noviembre de 2027 con entre 40 y 50 marcas.",
+        "title": "Aeropuerto de Chinchero: MTC lo adjudicaría solo, pero déficit presupuestal amenaza proyecto",
+        "summary": "El futuro del Aeropuerto Internacional de Chinchero en Cusco (AICC) sigue nuevamente en el aire. El ministro de Transportes y Comunicaciones (MTC), José Tangherlini, impulsará un nuevo proceder para la adjudicación de su Operación y Mantenimiento (O&M), mientras su ejecución aún enfrenta obstáculos importantes.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/",
-        "image": "https://gestion.pe/resizer/v2/MFGT63K3VJDJNLX3OBC3EWOKDQ.png?auth=b2d334d3388ca4e8e5b35da8cb8084f1e6f87509bdbff40a5a335644ecf044d1&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-25T11:25:00.000Z"
+        "url": "https://gestion.pe/economia/aeropuerto-de-chinchero-mtc-lo-adjudicaria-solo-pero-deficit-presupuestal-amenaza-proyecto-noticia/",
+        "image": "https://gestion.pe/resizer/v2/BIMYN74IQVFMVG66CG2NQ767JU.webp?auth=34758a692343fed3cab96ab9dd6ca5df387247cc77ac0744d3de67c05cf905d3&smart=true&width=1800&height=1200",
+        "publishedAt": "2026-12-25T15:46:00.000Z"
+      },
+      {
+        "title": "Pese a El Niño, 20 de 24 regiones crecerían en 2026, ¿“repetirían el plato” en 2027?",
+        "summary": "El impacto de El Niño se concentrará a inicios de 2027: la economía crecería apenas 1.3% en el primer trimestre.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/pese-a-el-nino-20-de-24-regiones-del-peru-crecerian-en-2026-repetirian-el-plato-en-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/CLB7XCY2YBC2VI4CHXKB3M32XM.png?auth=f0a599a0ad91dd701f1c9a35d415baae060ee6fc2f45bf536159aced0c48b943&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-25T15:46:00.000Z"
+      },
+      {
+        "title": "Aprueban medidas económicas extraordinarias para enfrentar El Niño hasta diciembre de 2027",
+        "summary": "El Gobierno aprobó un conjunto de medidas extraordinarias en materia económica y financiera para acelerar las intervenciones frente al Fenómeno El Niño (FEN) 2026-2027, en los distritos declarados en estado de emergencia a nivel nacional. Las disposiciones estarán vigentes hasta el 31 de diciembre de 2027.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/peru/gobierno-aprueba-medidas-economicas-extraordinarias-para-enfrentar-el-nino-hasta-diciembre-de-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/UBCTU5WZOFCVBJRN4PBMWDEJZ4.jpg?auth=61c9bb96de5a4dc1ee4d74a3723d77fcbba48ee8740426aa344e801d196d2037&smart=true&width=3887&height=2727",
+        "publishedAt": "2026-12-25T14:38:58.000Z"
+      },
+      {
+        "title": "Pretensiones salariales cae a S/ 3,581 al mes, pero estos puestos se destacan",
+        "summary": "Bumeran se concentra en algunos puestos junior y senior para conocer las posiciones en las cuales las pretensiones salariales son mayores o menores. Aquí, la lista completa de noviembre.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/sueldo-en-peru-pretensiones-salariales-cae-a-s-3581-al-mes-pero-estos-puestos-se-destacan-noticia/",
+        "image": "https://gestion.pe/resizer/v2/NB35Y4FIHVBMVPDFOK6I5L3LIM.jpg?auth=a078ffbba9d1ffd7a3c4559ec93b31359ff766a36fb9489ef59bc65f237ad15c&smart=true&width=1970&height=1028",
+        "publishedAt": "2026-12-25T13:45:00.000Z"
       }
     ],
     "sociedad": [
@@ -170,14 +170,6 @@
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
         "image": "",
         "publishedAt": "2026-12-08T08:00:00.000Z"
-      },
-      {
-        "title": "México alcanza récord en progreso social, pero cae en educación, salud y seguridad - La Prensa - El Sol de México",
-        "summary": "México alcanza récord en progreso social, pero cae en educación, salud y seguridad - La Prensa &nbsp;&nbsp; El Sol de México",
-        "source": "El Sol de México",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaWlUbVhoWVFDWE9OT1pYd1VKa2Rnam15SGJHMkVWTE5sVFVibFZZMWhkVjJTRzYxR0tVZkxCRUVwTDI1UllCYzhtRTlTQTdWaVpBdWtJT2tmR192bzJXaDc4Vkl1ejIyc1hnSkhwMUJCRi1mWnE1cERoaE5NR0JiRWV6RV9uYXpSRjFJQTRVa01kN2dIcjBvLVJtY1FrYlhOM3pVMlRLZkV6LUdmc0hyRGlwWkgwZDRRRFNsb29neUZ0cHc?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-02T08:00:00.000Z"
       },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
@@ -210,6 +202,14 @@
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
         "image": "",
         "publishedAt": "2026-10-30T07:00:00.000Z"
+      },
+      {
+        "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
+        "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-02T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -236,6 +236,14 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
         "image": "",
         "publishedAt": "2026-10-30T07:00:00.000Z"
+      },
+      {
+        "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
+        "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzA2b01wR1BJaTJsN08xN2hEa3JtczFNOUlkQlZPNGZMNW41M3Q3THFJWjlyRlBwMWNna1NHZTg3UnZQTkJnMENlbEpsZkh2Z2VPR0JyWEZfN0JIYnVqLXlSR1BlX1VfeHZsVmc3NU9KN19UT3FERklkelhiOXFYaTBxZ1NTYjB5VmhIc0pmdTZXRnRuTjhfelZ3c1hKX1BqRG9zTTh2WHFBNVppSTEyWGRpZnlqY2I3VUhHR3cxa3o1a1dtMHJFeXVoRC1KaS1vSEMxdGxWQTBPTHY00gH3AUFVX3lxTE51TEhLQzhPbkVxUl9wVldwZXBISkx2aUdac2ZXbUlUUXZ0T2ZOek0tZ0l5WVdlMHgyQjZhTTZOdVFOTW1qLWpmVFVqdmplNUY1NzI4ZktTbDVmNXhzSGNqR0FaZXJOSEg1b211VlNkeThQR2Z6Uk1wcTJZaDRhZTZJckZRdUZhRWdKRjJJeHlmT2E4dUVsRTBWeGI5ajVyVzJDSzB4Ri1oWTBYQ0RGaTB6ZUdHeHJYWFRyNkdMMTdMY3hKa0xwbWFNaUxTdktGbjB4MmpzdnphaHpzelJHc2lPOFd5NXhKdjRla2pfbDh5YnpSMmlNcGM?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-28T07:00:00.000Z"
       },
       {
         "title": "Egresados de Administración de Empresas ganan en el Perú Business Fest - Universidad de Piura - UDEP",
@@ -268,14 +276,6 @@
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHllRDRMOGRoQzh2R0E1UEJ6VVBVWFlMOTVxM0dFQjdSblpNQ3NhQUkxQjB1TjRRV216UHFMbk42NVB6b2NMUnlJODZpX3lNWGdKRkd6bVZYbno1VnRqN250eXlYWXdSZDlrb3hDeENSRDVxdFdvcVVFZDhlNWZBUGRuUHNocnBkV1Q2OU1iem95SEZ6VFIzWHM0N2xvUk5jLWh0U2RSakhzcXhWWnhha3JINm5QYUg0cW1VYXVPWFg0bFZFTFlFaGlvOElnNlNRRTRMdmpaeEVFRkll0gH3AUFVX3lxTFB2U0JzMldwQ0NwalFlME5FSWZjRl85Y29ZQW5ZNmJBTWRCY2FFb193M1BUekd0RzE0MGkzeUgtaVpBUWFnSVVOR1FraEExNlFabTJuVWRnTWI2cy16ZEc1NV9XWG90WE9QZ29BTC1qVVJid01NN2lRSFdxUl9weDZvQmd6M3lWT3NNOGlQQ0ozYmZGRTdXdUFwYzhKUk1fQXJmRjNUTVNMV2stV0ROdmxUaTIyZ21mT21ISnZrc1RmWk51Qlh4YTFLbnhTMHd0NXRKMTE1dGVqeFBSUjVURGhENFB5cnozV25tYnp2enBULThQNlVhSWs?oc=5",
         "image": "",
         "publishedAt": "2026-10-09T07:00:00.000Z"
-      },
-      {
-        "title": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones - Radio Oxigeno",
-        "summary": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones &nbsp;&nbsp; Radio Oxigeno",
-        "source": "Radio Oxigeno",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-30T07:00:00.000Z"
       }
     ],
     "ideas": [
@@ -346,20 +346,20 @@
     ],
     "ia": [
       {
-        "title": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian - Serperuano",
-        "summary": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVXFHWVhFem52R0ZmdHB2WURBOTVaNVBPZWZBYVF2RHpxamdyZnpOWVBPLTZnYWgzVk1nWGZBM203S2lnM056U1dwTk83UTk5Z01Rc01WZGIzME54enJrRy01bm1TYnNDdEttRlpMTzdkdC1rMWFTUnZOVTJFRE15SlIzVGpUYnp1ei0wcmpYRmJQUy1SZDNiT3pMNG5INUF6OWNtRm14REhFQVd6WmVaT3FZRzBIUVNKclpJUkZ4a1hTU1VrU3RBNXhNQXg5SlRaaWpPYWx6V0lFLWVOdmFPcVVR?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-24T14:20:58.000Z"
-      },
-      {
         "title": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 - El Peruano",
         "summary": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 &nbsp;&nbsp; El Peruano",
         "source": "El Peruano",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSF9jYU9kNUhaVTVUV2VKSHpnM0l2VHBtdVFJNUMwMS16STNGakcwR2U0VE9mQVZ0SXo4OGxMdzVjNUw3c0VmZUxDNlp0VFdjZkhRUnk4aXQwOGdCVzZmUzZkczh4cmJuZUswdmxzcjZQQnQ0UHY2NmpVRXVaTUdPVl9ZOWUxMEVpV2xnTWxobDkyTjMwUjFnNjJBbWF6T21iVTJ1Rm13aGplNmtFb2RNSw?oc=5",
         "image": "",
         "publishedAt": "2026-12-23T15:18:00.000Z"
+      },
+      {
+        "title": "Interbank revela qué provocó la caída de sus servicios: detectó amenaza informática con IA - La República",
+        "summary": "Interbank revela qué provocó la caída de sus servicios: detectó amenaza informática con IA &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQek5mNHM2aW5XN1F2NVRYd0JBU2x6NXhjOHZxc3hydzR2VGhXbnN1cUxvYnlHTlIySHM4N3o0OUM0MFhmRkFEeFItWGRwa2tFVHFEWlZnVTBnLU83SllGeHZuV3lBZzRndURYaTBCTnhxVktPZm5La2ZwTzhKN25sUzYwOG5DdEVrSWpqUUlCcnBMUl9idW5RMkpMRHU2SDVtQWE4SUFpaDBvc0hTUE5uV1BaRDRiQ3FpalRlalpIcVZrSF9FQTJQTjREeVdSVkh2aDNCNFN4N0RyRmNoWVp3ckl6aXdLOTVkLUVsT0djLU_SAfYBQVVfeXFMUG5rdlMyT3hxeEVHMk9VWkVBa1NhSWRaRTA4Q1ZqbDhHNXN6dmpBZEhvX2pPUmJvWWFIWFNuQkRTM3VaYk1nNUFzZy1CcGdpdXI0UEdtb0hseHM5emFxUUFqbjMzUWR0ZnBPMGhWQVNJYnlUc2RQdlBTZ1EyNmZtRElOR2JfaER0R0dDeGQ4RmwtUC05bUJEbGZiSnJrQWd2VU9YUmJmX1NxU2xYZE9QLVUxb1ZCbU9XaGcwLThsQkVIb1daMjhVcm5jemJiZjczQ0RDS1lRZkJNNWkwaG9oZmtpOTltVVQ5QjZNMFViQ0RYLWZBQTdB?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-23T14:07:18.000Z"
       },
       {
         "title": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos? - RPP Noticias",
@@ -534,12 +534,12 @@
         "publishedAt": "2026-11-19T08:00:00.000Z"
       },
       {
-        "title": "Robotín revela cuánto gana trabajando en las calles de Estados Unidos: “Un mal día me hice 30 dólares” - Trome.com",
-        "summary": "Robotín revela cuánto gana trabajando en las calles de Estados Unidos: “Un mal día me hice 30 dólares” &nbsp;&nbsp; Trome.com",
-        "source": "Trome.com",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeG9HcmJ5ZzVfTDVKcVV5dll6OU1LWUlPM1pPQzJ3LUxDVE05Q3NHOGNZcGlTTkF4cGh4MjU4enlBUWxfZ3R5U2tmMTREeGlwVGhDTjNvc3V4dFZKVXVSd2VnTGFKVEdhcjhScmtPQmVqZHFhSVBySTZBOHZpNVYzdHIwX1JmaXNGU05qUmRFaU1HRkFaSFRBUXhBVGdSTG9WRjR1YXRIR3JNNFZHNmdrUjlxMTZuelFsOWVTLXNHNnZQS2FxV2hTUl90a0VOdGFZTU9QMDdPa0xKbXBDQnZCeGZYM05zaHFMQS0tZGRHMFl2bVJ0TlY0ZWprMXpVMEZ3Ujd6Z2kwUzIxd9IBngJBVV95cUxQSFR1VGFneEJpWjNWT2hZd1JGcDFxVmY2cGszVmQ5M3F1MnFtcDZ2QTl3OTk3cVBsaHZwV2IyOUpQdVNXX1NxQmgzZnZaSlJhVTYzOHpWaWctT0tWdHZ4ZE1Fd3Z4TGZaZG5tbUdyNERUMGJEQTZDd25nZEQtOWUtNm1IR1pZNnBsaV9UMUdqOWg4d2dfYUZxRlZrUmxXRkRCTFFJdlQ1Um1SZHZOYlhlWjIzQW1DenZ1OEMzN1hSdDhPRVg0V3U2SEpjU1ZrZXNyZWVNcEZzT1VYVF9zdmZzeWpESU5BUXJaaV9BRTl6SDRDckgxR1k2THRycVhuYjlNd0oxRHVhekZFaXMtZ0lDQjhwOG1QQUFEV3BicUZ3?oc=5",
+        "title": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 - Infobae",
+        "summary": "De la farándula peruana a los escenarios internacionales: Pamela López sorprende en los Premios Heat 2026 &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcDdfTHh2VHlHUHJkbkhJVkR5UjRqeHA3U1ZTTVhaZTAtQUgzZ3J6R3FvYm56M2NBS0hjMEpfeGJoVDg1RW1Ja0pxc1NTTjdnRUd4NlRBQzZJc0pXdERCZzRuNXZUSGJ1dDZZUTEwdkR3UzB1SDR5TWFCYjU1Tzc4RE1rZ3JaLVdwNGh4cEljUTN4MWVKbWFicDRIWEx4QWtTbWZaSUJ2aXBtUUxpVWdvZFhkRWtXaG5tNXRMVW9tTlJuZVRpWHVxMTVsSVMtOVdGXzFSQ2l1N1Z6dTdmb0hxaGtRNy04OE04LVFaX1NKQXpnUQ?oc=5",
         "image": "",
-        "publishedAt": "2026-10-29T07:00:00.000Z"
+        "publishedAt": "2026-11-05T08:00:00.000Z"
       }
     ],
     "cultura": [
