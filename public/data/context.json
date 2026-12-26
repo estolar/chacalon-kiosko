@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:55:01.362Z",
+  "generatedAt": "2026-12-26T18:02:36.280Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,6 +24,22 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
+        "title": "Chocolatería, restaurantes, peluquerías y supermercados: ¿En qué se habría gastado Susana Villarán parte del presunto dinero ilícito de OAS y Odebrecht?",
+        "summary": "Susana Villarán habría usado el dinero ilícito que le quedó de los pagos que realizó OAS y Odebrecht en chocolates, restaurantes, peluquerías, supermercados, pagos de seguro y disposición en efectivo.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/chocolateria-restaurantes-peluquerias-y-supermercados-en-que-se-habria-gastado-susana-villaran-el-presunto-dinero-ilicito-de-oas-y-odebrecht-con-el-que-se-hubo-quedado-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BRPYLE22ENFTTKWJXMP4NOBFFQ.png?auth=ca99843771121aeeefa8ac0c8d8a87605505f690dc28d08dc11cc489ea2e3e77&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-26T17:30:44.000Z"
+      },
+      {
+        "title": "Congreso bicameral 2027: La recomposición del TC, la reconfiguración del bloque opositor y otros temas claves tras el receso parlamentario",
+        "summary": "El Parlamento también deberá elegir a nuevas mesas directivas, donde el control del Congreso pasa a manos de Diputados. Además toca ver si el bloque opositor logra reconfigurarse en medio de pugnas internas.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso-bicameral-2027-la-recomposicion-del-tc-la-reconfiguracion-del-bloque-opositor-y-otros-temas-claves-tras-el-receso-parlamentario-senado-diputados-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FFVJAB5G2FDLFKRH7XYQDO3OGA.png?auth=eb5e28c3cbc085769d4bd8a39b15cc9cbc7e5c5719bcc4a9f1aef760c5857e67&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-26T17:30:34.000Z"
+      },
+      {
         "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
         "summary": "",
         "source": "El Comercio Perú",
@@ -38,22 +54,6 @@
         "url": "https://elcomercio.pe/politica/actualidad/una-finca-en-medio-de-la-nada-la-historia-de-los-mineros-ilegales-colombianos-que-crearon-un-pueblo-en-el-rio-nanay-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/3TTEP4XV7JD3JPKXV2JL6UHAXQ.jpg?auth=4dbcdc38219cd0c244d3565f5cc944bfa297eb15ee5b519884b0b5e05d6938e5&smart=true&width=1203&height=800",
         "publishedAt": "2026-12-26T12:05:53.000Z"
-      },
-      {
-        "title": "Congreso bicameral 2027: La recomposición del TC, la reconfiguración del bloque opositor y otros temas claves tras el receso parlamentario",
-        "summary": "El Parlamento también deberá elegir a nuevas mesas directivas, donde el control del Congreso pasa a manos de Diputados. Además toca ver si el bloque opositor logra reconfigurarse en medio de pugnas internas.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso-bicameral-2027-la-recomposicion-del-tc-la-reconfiguracion-del-bloque-opositor-y-otros-temas-claves-tras-el-receso-parlamentario-senado-diputados-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/FFVJAB5G2FDLFKRH7XYQDO3OGA.png?auth=eb5e28c3cbc085769d4bd8a39b15cc9cbc7e5c5719bcc4a9f1aef760c5857e67&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-26T11:24:56.000Z"
-      },
-      {
-        "title": "Chocolatería, restaurantes, peluquerías y supermercados: ¿En qué se habría gastado Susana Villarán parte del presunto dinero ilícito de OAS y Odebrecht?",
-        "summary": "Susana Villarán habría usado el dinero ilícito que le quedó de los pagos que realizó OAS y Odebrecht en chocolates, restaurantes, peluquerías, supermercados, pagos de seguro y disposición en efectivo.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/chocolateria-restaurantes-peluquerias-y-supermercados-en-que-se-habria-gastado-susana-villaran-el-presunto-dinero-ilicito-de-oas-y-odebrecht-con-el-que-se-hubo-quedado-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/BRPYLE22ENFTTKWJXMP4NOBFFQ.png?auth=ca99843771121aeeefa8ac0c8d8a87605505f690dc28d08dc11cc489ea2e3e77&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-26T11:22:26.000Z"
       },
       {
         "title": "Lucho se va a la guerra, una crónica de Fernando Vivas sobre Galarreta y la cita del ‘Escudo de las Américas’",
@@ -82,68 +82,68 @@
     ],
     "economia": [
       {
-        "title": "PedidosYa crece con negocio de dark stores: ve potencial para duplicar red de locales",
-        "summary": "En medio del auge del comercio electrónico y hábitos de consumo relacionados con el delivery de comidas, la plataforma PedidosYa impulsa su operación local con tres estrategias. Al cierre del año, la empresa superó sus objetivos y busca crecer aún más en 2027 habiendo identificado espacio por penetrar en diversas zonas",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/pedidosya-ve-potencial-para-duplicar-negocio-de-supermercados-e-impulsa-crecimiento-en-periferias-de-lima-y-provincias-noticia/",
-        "image": "https://gestion.pe/resizer/v2/EEKKSAXOCBDCPPZLXT64YSUZ3E.jpeg?auth=484c1381345ad4e230fb3c96f78d94123c74033c5be91abf096054ac6a8076b3&smart=true&width=2048&height=1365",
-        "publishedAt": "2026-12-26T12:28:00.000Z"
-      },
-      {
-        "title": "Chazki ante El Niño: el plan B que ya activó para no frenar sus envíos en Perú",
-        "summary": "Chazki creció más de 30% en el Perú en el 2026 y apunta a operar en 100 ciudades de la región en el 2027. Su CEO, Gonzalo Begazo, cuenta cómo se prepara ante El Niño y por qué se postergó la llegada de sus lockers al país.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/chazki-se-adelanta-a-el-nino-su-plan-b-logistico-en-peru-y-sus-metas-para-el-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/T4K3AJCHDZGVFBXEMHXP5YZ3XM.png?auth=df2aaeb3c9a549024fc6d1d525b9aefef838582bbae83c1557afcc64f87dc043&smart=true&width=1422&height=940",
-        "publishedAt": "2026-12-26T11:28:00.000Z"
-      },
-      {
         "title": "El Niño multiplica la inseguridad ciudadana: 5 expresiones de criminalidad bajo la lupa",
         "summary": "El Niño no crea delincuentes, pero puede ampliar sus oportunidades. Estos son los cinco riesgos criminales que enfrenta el Perú.",
         "source": "Gestión",
         "url": "https://gestion.pe/economia/el-nino-multiplica-la-inseguridad-ciudadana-en-peru-5-expresiones-de-criminalidad-bajo-la-lupa-noticia/",
         "image": "https://gestion.pe/resizer/v2/7NMFNBCJAZGLPOW3KULNOO33QM.jpg?auth=409321e76796d18b3441dcb2ab06b5965cec32d1920a823d59fb19ea60b8f8b4&smart=true&width=2000&height=1502",
-        "publishedAt": "2026-12-26T10:55:00.000Z"
+        "publishedAt": "2026-12-26T17:54:00.000Z"
       },
       {
-        "title": "Divemotor va por Quellaveco y US$ 230 millones: el plan para su negocio de buses en 2027",
-        "summary": "Divemotor, representante de Mercedes-Benz en Perú, prevé cerrar el 2026 con más de 1,300 buses y vans vendidos y unos US$ 200 millones en facturación, impulsados por la minería. Para el 2027 apunta a US$ 230 millones y abrirá en enero un taller de más de 10,000 m2 en Moquegua para atender la zona de Quellaveco.",
+        "title": "Claro lideró la portabilidad móvil en noviembre, ¿cómo le fue a las otras empresas?",
+        "summary": "El Organismo Supervisor de Inversión Privada en Telecomunicaciones (Osiptel) informó que durante noviembre de este año, 510,478 líneas móviles cambiaron de empresa operadora manteniendo su mismo número, bajo el mecanismo de portabilidad numérica, lo que representa un crecimiento de 6.59% frente a lo registrado en el mi",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/divemotor-y-su-apuesta-por-quellaveco-el-plan-para-su-negocio-de-buses-y-vans-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/FNAGTHEUJFE2ZJKJ6EWC7ASINQ.jpg?auth=bfb27f336634617e955fb0f084a14d3720b874c63d6ddc50cef798b314261c28&smart=true&width=720&height=480",
-        "publishedAt": "2026-12-26T10:40:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/claro-lidero-la-portabilidad-movil-en-noviembre-como-le-fue-a-las-otras-empresas-osiptel-noticia/",
+        "image": "https://gestion.pe/resizer/v2/RM3DK5HT6VECLA7CLUL5DLVJGE.jpg?auth=093ea02ab9eca22ad70a87277f5c0f47d56f77b5ac0dfa9cd3ebd585a580684b&smart=true&width=1800&height=1200",
+        "publishedAt": "2026-12-26T17:45:59.000Z"
       },
       {
-        "title": "Traslado de feriados al lunes afectará a un grupo de trabajadores, ¿a quiénes?",
-        "summary": "Hasta un total de seis feriados al año podrían trasladarse a los lunes, según el proyecto de ley presentado por el Gobierno.",
+        "title": "Starlink avanza en Perú y ya gana espacio en estas regiones: ¿qué hay detrás de su crecimiento?",
+        "summary": "Starlink, tecnología satelital gana presencia en regiones de difícil acceso, con Loreto a la cabeza de las mediciones de internet fijo registradas por Ookla.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/traslado-de-feriados-al-lunes-afectara-a-un-grupo-de-trabajadores-a-quienes-noticia/",
-        "image": "https://gestion.pe/resizer/v2/5OGJXIOJH5C2DJ5WLVYYQTEADU.jpg?auth=ce390d4f4dfd5381374d21cc587ff873dccb48273eb39777b0e0d2519f3f0e35&smart=true&width=1169&height=664",
-        "publishedAt": "2026-12-26T10:36:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/starlink-quintuplica-su-uso-en-peru-que-regiones-concentran-mas-conexiones-noticia/",
+        "image": "https://gestion.pe/resizer/v2/JR5QREPI3RESFH5EZ3PNNT5E5Q.jpg?auth=9448307b9899e8b76f154bd96a6fa54fb10b1edf35ef1faf4391b244a6f72ea8&smart=true&width=2000&height=1125",
+        "publishedAt": "2026-12-26T17:39:16.000Z"
       },
       {
-        "title": "Ladrillos Pirámide y líneas para edificios con nueva vista: ¿Lima, al estilo de Bogotá?",
-        "summary": "La construcción experimenta uno de sus mejores años en más de una década. Luego de un avance de 8.8% en septiembre, la actividad constructora se habría desacelerado a un crecimiento de 6.7% en octubre, pero entre enero y octubre acumula una expansión de 10.2%, la tasa más alta para ese periodo desde 2013 si se excluye ",
+        "title": "Compra de Wow por Claro podría tardar hasta 2027: ¿qué evalúa Indecopi y qué falta decidir?",
+        "summary": "La autoridad identificó posibles riesgos para la competencia en los mercados de internet fijo y acceso a infraestructura mayorista. En esta segunda fase, competidores, proveedores y clientes podrán aportar información, mientras Claro y Wow tendrán la posibilidad de presentar compromisos para atender las observaciones.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/ladrillos-piramide-ampliara-plantas-ante-el-nino-y-desarrolla-lineas-que-abririan-mercados-del-exterior-noticia/",
-        "image": "https://gestion.pe/resizer/v2/OWLKDDFDBJGCLN44ZZBKIWT2LY.jpg?auth=f23c14ac110ea9c49a3147761edef04239ec071e2a3bbb9104dd227d13cf9a13&smart=true&width=2000&height=1334",
-        "publishedAt": "2026-12-26T10:17:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/indecopi-evalua-compra-de-wow-por-claro-riesgos-para-la-competencia-y-que-puede-pasar-noticia/",
+        "image": "https://gestion.pe/resizer/v2/MHELUHN4WVCRBB6XKQ6DYDAVCQ.jpg?auth=f43b637d4d741bed6bba55a13301a97a3f2979489fef787ecddf07e30cebd080&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-26T17:31:16.000Z"
       },
       {
-        "title": "Compras de último minuto: las tendencias de compra online en diciembre",
-        "summary": "¿Quiénes gastan más? Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos.",
+        "title": "El Niño: 65% de ejecutivos registra impacto sobre operaciones, ¿cuál es el principal golpe?",
+        "summary": "El enfriamiento de la economía peruana asociado al FEN que se anticipaba desde la consultora ya comenzó y, al cierre del año, las diferencias en el desempeño económico entre sectores, niveles socioeconómicos y regiones se están acentuando.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/",
-        "image": "https://gestion.pe/resizer/v2/HKZOSW7UIVDNDJAM43E4UOIPS4.jpg?auth=8c9e8d6657ee77f2629524e14fa903defcaa5f018c6c9b151aab641cea23089c&smart=true&width=1500&height=1000",
-        "publishedAt": "2026-12-26T05:22:00.000Z"
+        "url": "https://gestion.pe/economia/el-nino-65-de-ejecutivos-en-peru-registra-impacto-sobre-sus-operaciones-cual-es-el-principal-golpe-noticia/",
+        "image": "https://gestion.pe/resizer/v2/GB762NA43JDLJOCCQRF4EASZBA.png?auth=2b733e178d814c3c1107d9380b5801dc8ff82e8e7e383086acafa8033dfe2e99&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-26T16:54:53.000Z"
       },
       {
-        "title": "Chancay, a “full operación” en cinco años: la apuesta de Antares Logistics rumbo al 2027",
-        "summary": "Antares Logistics, del Grupo Transmeridian, prevé cerrar el 2026 con S/ 82 millones en ventas y apunta a S/ 87 millones en 2027. Su gerente general, Roy Viale, explica por qué apuesta por los autos en contenedores, la agroexportación desde Matarani y el mercado colombiano.",
+        "title": "Petroperú fija reglas de austeridad para el 2027: ¿qué va a ajustar?",
+        "summary": "Petroperú aprobó una directiva de ahorro y control de gastos en la empresa, iniciativa que entrará en vigencia del 1 de enero del 2027.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/antares-logistics-del-grupo-transmeridian-va-por-s-87-millones-que-negocios-prepara-noticia/",
-        "image": "https://gestion.pe/resizer/v2/MLZ2O2X24ZDMXO5HJJTOFWRPBQ.jpeg?auth=8ee853712113b04e35797d13a9ced88ac25eb7edfd2d898ee8558f29be8f3ecc&smart=true&width=2000&height=1333",
-        "publishedAt": "2026-12-26T04:34:00.000Z"
+        "url": "https://gestion.pe/economia/petroperu-nuevas-reglas-de-austeridad-para-2027-que-va-a-ajustar-la-petrolera-del-estado-el-proximo-ano-noticia/",
+        "image": "https://gestion.pe/resizer/v2/TFUCEAUEERHMLLEYY2ZSN2UXIY.jpg?auth=ff8b781d4ba3c9b0d111ade2664f84b49ff092aac62e8a23c031c993f0b53b8d&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-26T16:53:33.000Z"
+      },
+      {
+        "title": "Chavimochic alista adjudicación total en 2027: da paso clave con presa y esto es lo que viene",
+        "summary": "Con firma vinculada a la presa Palo Redondo, el Gobierno de Keiko Fujimori destrabaría más de S/ 4,000 millones en inversiones. Además, así serán los avances con Majes Siguas el próximo año.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/chavimochic-da-paso-con-presa-palo-redondo-mientras-se-alista-para-adjudicacion-total-en-el-2027-lo-que-viene-en-peru-segun-el-midagri-noticia/",
+        "image": "https://gestion.pe/resizer/v2/DVEAY6IUEBCI5N3CMIONE2BONU.jpg?auth=1bd778fedfe103f7451292504108771b238783e23605bc222db7e14443681835&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-26T16:52:42.000Z"
+      },
+      {
+        "title": "MEF vs. El Niño: estos son los cinco bonos y otras tres medidas para enfrentar el golpe",
+        "summary": "El ministro de Economía, Elmer Cuba, anunció las medidas que se vienen tomando para contrarrestar los impactos del fenómeno de El Niño en la economía peruana.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/mef-contra-el-nino-las-cuatro-medidas-para-enfrentar-el-golpe-del-fenomeno-climatico-noticia/",
+        "image": "https://gestion.pe/resizer/v2/HBT63EX6XBASNACXEO6T5ZWGIU.JPG?auth=21da3730136459a91edc774d32a124cb37962ef14ad56ca5bb685e97f132344a&smart=true&width=1260&height=945",
+        "publishedAt": "2026-12-26T16:50:43.000Z"
       }
     ],
     "sociedad": [
@@ -312,20 +312,20 @@
         "publishedAt": "2026-11-18T08:00:00.000Z"
       },
       {
+        "title": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú - Diario Correo",
+        "summary": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú &nbsp;&nbsp; Diario Correo",
+        "source": "Diario Correo",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0poQURJU3pFU1hEWkgyeWljNzJrZGJvNXRZaExvaDZtbHVJdi0zRnJSSFBVV0tIakRhdWkxbWdBTTRWZklrVzRDd2x4VjR4MjRPb2xPVDExNGhCYmhKSWYyQzRERV9PR0h5UlM0X0k4YXhtYUFLMTYzbC1EX3lCUUtiTnN1c2xiMXBmVU93ZHZRSkZvN2NFUHcyU1E0TFAyUXZ3R1lrWk5lTkk4TWs4REhhdFFyNlNEZEJ2MEFDQl_SAdQBQVVfeXFMTkpZTkpPS1J5VkZXRW1MMHpxZFNfSXBfZ3RHM01Ld242bE9ZQnZiQ2FmTVVnVmtQcF9haG42R2dhM011a0tpVlFiUnYzcVpLa0FManVDOVhXd0VrUVdDMnFHZXpuamJQcUNKMUxFVmVxUkpycEx5YzlXX0FSLWJUSXVYakpCMjBWQVMyZXVOaU5BYlpvTF9TajB0MFBySTE1UmVmMFpvUEtxOWQ4MnZuQjd1U2lhZTdUbFVTbVJvaWhHclNmMkhrbGhnVlpReGpjTG9NcE4?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-17T08:00:00.000Z"
+      },
+      {
         "title": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático - Business Empresarial",
         "summary": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeHI4QXlRYndGdnF3NEc3bEQtYXFHdzNqYmJSaEQzWTZUSTQ4cVhnT1c5bXFkcXNFcmxSejlSeEdITE1uQThMNllSeVBHR0U4OGV0MjVrNU8tY3BLTkFxRm11VzZKS2xNZmo1TncydlVyeEs5dVlxbG9iNUdPOHV5aGRzT1lrdnNDTDVmWExPU3hfVjZPU242Zk9rTlp4Q3c1dnJDcTRaaDVGaWZMRnVKeDRCdE41Sy1PdEs2V0dVLUxvZXhmb2ZPS2VaTVNBRDNRYUJDLUtLbWM3YngzeFhr?oc=5",
         "image": "",
         "publishedAt": "2026-11-08T08:00:00.000Z"
-      },
-      {
-        "title": "De la contaminación de ríos a las biocápsulas regenerativas: escolares llevan soluciones para sus comunidades a una final nacional de innovación - Infobae",
-        "summary": "De la contaminación de ríos a las biocápsulas regenerativas: escolares llevan soluciones para sus comunidades a una final nacional de innovación &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPOF9kU3hOczFWbWJjOTM1Q0hOQVFMRUNXV1NNbkFHZG9zMEluVXU5QWItUGRET0FPNi1jOEZ5WkdNOXBqbDcyRENxLWI4a0lCQUJXcTJjRFd5bFc3Wi1tYllXcHU1c0pZc0pCMTNFcU84WkpVeldHam1ZdDlOc2UzNnNUajN4c0NMLXZKM0k2cnZFSERaU0Rwc2Ntb2dYUFZDUUs5UXVTZ25tRUp3Mmhxbl9Ub2R0V2N4ZDRCSEViVDk2TFdaYXgweWM3WXJIMzBMbDE0RXhTQWo1bHF1NFhhbExwT1p2RktfcF9BYTZESk5nanU1UE5Ha3ZSd3IzUk9tQkVvVVcyNHEyZFBObDF5eVBsNFMtR0VLMG9RdzZ0VjfSAbsCQVVfeXFMTUVhdGFGRU13WTZZYmhTZlZJTEtQamQwdklheTlIM2dmSWpLbFJseFNsaHppUnFXeEFZc1BRTjVLRFRJa3N2MzkwcDNUNmtmZkxSdFpCSGFiRXFBdEtHbFZGTWlsb2JmVVc1ckt3UTVqa3VhbkpCY2lQaFRpWUk0dVM3b0p5N0UwbTI3NU9WcmFYalp1SHBOSFM0eHdJOTBDTnE2YmdBcVNXRFpCNmJzX0Q1S3pGek9lT1BxZDdNLVJFZ09DQlZJNzhjSHh5RXJfRFM1WDM1S0x2c2N2VGRYcUUxR1pTb25zVVhnNDdRd3FPaUczWV84S3U2YkhJN04yb3FSNGx2M2hxdTJ4YVQ1R3l1NU9DeVpXUmIySjd5QmxzOXdsa1hMTUVNWXlEUF9FR1JoUUJncHplemFJ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-26T07:00:00.000Z"
       },
       {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
@@ -345,6 +345,22 @@
       }
     ],
     "ia": [
+      {
+        "title": "La tecnología en el 2027 y un reto para la IA: “El próximo año debería realmente resolver problemas reales” - El Comercio Perú",
+        "summary": "La tecnología en el 2027 y un reto para la IA: “El próximo año debería realmente resolver problemas reales” &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR3E0TFdvYl8yTXprY1FYd0hkMTFnaTZwcWo2dFY0QUh1d3FfLUk1bWJtbEZlTWRRQ2VpbUh2QXgxQWJ0MzVsdkl0N1o1Mm8ybzZpNlZ0SUt4WDJCRGlPZ3lLRENoVFhTWlBQV1lBWXRhYjZlWWZCZUgwdEhUeDluUnRtNFpRUm14aGVuVW42UWNFa0xyN1huaU5fcHNGdW10Sk52emIwTEpSWl9xbTVUV2NWaWR6eVlWTnAyclpIeHhadkNBaWgza0o0a0NSUXhKZHhhaFNwQkVIM180aVBMcE1tcjdyT2Z4YVRwTy1PeFZfbHVBVW5RWGV6UHJYcjZSeWdEeWpQWXYtYld6SnfSAaICQVVfeXFMTXRFVWV4d2l4a0ViaDdBQjFqTWUwOVZSSkxlWUN1N05FVFp3bUh2eG16S1l5bHN4NXVWRGktZUM2T0szRzUwUDg5X3hlVGZtbndTLWE0MEJuOHpqS3gyTUJaZTVteC1JS1llOXo2dnc2UVMtZGFscHdzakZLQ2w5WnJxZURWVmdEaWtLUTdPVlFxSVM4Q3N0X2syQ0pPamotbklRSjlpZm9QemRiOTBzUDBpWmU0UnJFTkZqVThCTlYxQVJyTE1UUFgxeEJUdUNIRHpYQk9MZmR2emstbjhldWxJN1NkWlVDSmxDUFZoX1BOMWU1SGZjOXJtVG1FNkNXTDJEYm1pVDFnMmRVQmNFd3EzMXB6ZTFoam9YYmpsbGRnb1E?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-26T16:27:55.000Z"
+      },
+      {
+        "title": "El mercado de servicios cloud en Perú crecería 26% anual hasta 2029, de la mano de la IA - Business Empresarial",
+        "summary": "El mercado de servicios cloud en Perú crecería 26% anual hasta 2029, de la mano de la IA &nbsp;&nbsp; Business Empresarial",
+        "source": "Business Empresarial",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkJnVjJOTUFJNFpXdzBsODUtbVRKTW81bjBEM2w2N2lSU0s3N0F6N0Q0d1ZnR214c2xsNEw5UlBiaFFiUHBfRlBvd1FFTXc0ZU1CcHRPZkozTlFUeTZrd0I1TjB3VGZVRF9JbjdZclVfOUdBRUpaZmdCb0lxV2tVbGhwRzlmaUlYSHdPZFU1TkJ0ZFQxd3NuNWtnZmIwRTAzRjhqNnYtZkZLRUZLMG9ZbEdXWHNNaWxjMzc5cjFib2RDZXJa?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-26T14:40:43.000Z"
+      },
       {
         "title": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian - Serperuano",
         "summary": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian &nbsp;&nbsp; Serperuano",
@@ -392,22 +408,6 @@
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNTNuNmtNODJfS2ttTkh3bUpJbkp2clBXX0M3Y3dYUVRsQW5BUlNzMGIwUGRLSlUzelpQdnltZEhSbFhVR2h2N2pCV1IySEx2S0MzY0F4WGlYTUpMZVdqenVXZUM4SVRCNDdxU2Z0dTZYZktwRkFGQzNWektIcTRmaEZ2Zmx5RU1vR3NPQU56N2ctbDhtMDZma3NDOGl1YnVJcVJmTXBhbEx3TmIwQUd2bXNKSXNrUmx0TEFRcXREQWFETk5kenp6WV8tQnVoaFlC?oc=5",
         "image": "",
         "publishedAt": "2026-12-21T16:00:46.000Z"
-      },
-      {
-        "title": "Perú va quedando fuera de la revolución de la IA - Perú 21",
-        "summary": "Perú va quedando fuera de la revolución de la IA &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVlVSDFudWdMeXB3TkxZZTE1cnFpMmR4UjhpZXNOTVVpVi14bzhfU3RsTG5ZNFZYZ0RnVl94SWJGWnFRQXB1Q09kWU9MYW1TU09uYVEyVFZFNUdPYW5iY2pjdmtFUTIwa1YzNV9FczRZR3ZvYjZCYXktTThyTXBSbUJlRnNfampHNEtzcGZyX0s?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-21T07:03:40.000Z"
-      },
-      {
-        "title": "¿Por qué la IA en el Perú se queda en el piloto? - Forbes Perú",
-        "summary": "¿Por qué la IA en el Perú se queda en el piloto? &nbsp;&nbsp; Forbes Perú",
-        "source": "Forbes Perú",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM293WV9kSXg2QURycDkwMEVpWWswOFNyU1Nob0l4cUhyT1hVcnFSbEJudjFXOXVnQ1g3WGFvdVRQXzJCck11bjZlZEQ1eW5qc1FneUpsWnQxS3YtNW1BYkE2blBsTUhUaVZIclI2VFN2TXFKMmhTWmRBYzB2dEY4cGFjT1p2bGs4dUtERXVKZE0?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-18T16:33:58.000Z"
       }
     ],
     "tendencias": [
@@ -478,6 +478,14 @@
     ],
     "farandula": [
       {
+        "title": "Farándula peruana 2026: romances, bodas y separaciones - América TV",
+        "summary": "Farándula peruana 2026: romances, bodas y separaciones &nbsp;&nbsp; América TV",
+        "source": "América TV",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZXVwclpmTTVWVkFSUlBlcnc4QUZ5cTRfTkhONmhuY0VRcmVqcFhKSDBDSEJIN3k3enhvZjlZUU5lQi04SnpzeVlFU2VBNDQ3NFROU2M4bTVwRkV2NXBkMTJfUFV4OVM0d3JJZWpKa3NEblhIRGJ5NWs3WFZtNHZ0Q3VxLUNoYUkzampEeGZCNEU2TDZnRm5KVmx1X2VCTWlqWnVYMmgxZEx6a0lXQjJNOEpKNNIBuAFBVV95cUxNN1F5R2xhc08wNG1LMkpTR3hUcHozam5TdW90WWZkYVlZSDBCTVZETXlUdWhmZC1vR2FESFNiNVhFWnFqS0RhQndqeVBYa0NwSVNQWExjUUtRQ2ZhYkdTNFlvN1lvcDBlY3BjZWM5QXBvb1BBLVJjcEttQUlxM3FTOVZob2oxVExuQ0p4VDFKclA3QnoyRGZyUVFtUUdqdDRybHlBOV9sRHE5RjJHNEZkVXVYWTRUaXBP?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-26T15:38:00.000Z"
+      },
+      {
         "title": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras - Trome.com",
         "summary": "¡De las pantallas a los conciertos de BTS! Conocido actor peruano sorprendió con su talento detrás de cámaras &nbsp;&nbsp; Trome.com",
         "source": "Trome.com",
@@ -532,14 +540,6 @@
         "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeG9HcmJ5ZzVfTDVKcVV5dll6OU1LWUlPM1pPQzJ3LUxDVE05Q3NHOGNZcGlTTkF4cGh4MjU4enlBUWxfZ3R5U2tmMTREeGlwVGhDTjNvc3V4dFZKVXVSd2VnTGFKVEdhcjhScmtPQmVqZHFhSVBySTZBOHZpNVYzdHIwX1JmaXNGU05qUmRFaU1HRkFaSFRBUXhBVGdSTG9WRjR1YXRIR3JNNFZHNmdrUjlxMTZuelFsOWVTLXNHNnZQS2FxV2hTUl90a0VOdGFZTU9QMDdPa0xKbXBDQnZCeGZYM05zaHFMQS0tZGRHMFl2bVJ0TlY0ZWprMXpVMEZ3Ujd6Z2kwUzIxd9IBngJBVV95cUxQSFR1VGFneEJpWjNWT2hZd1JGcDFxVmY2cGszVmQ5M3F1MnFtcDZ2QTl3OTk3cVBsaHZwV2IyOUpQdVNXX1NxQmgzZnZaSlJhVTYzOHpWaWctT0tWdHZ4ZE1Fd3Z4TGZaZG5tbUdyNERUMGJEQTZDd25nZEQtOWUtNm1IR1pZNnBsaV9UMUdqOWg4d2dfYUZxRlZrUmxXRkRCTFFJdlQ1Um1SZHZOYlhlWjIzQW1DenZ1OEMzN1hSdDhPRVg0V3U2SEpjU1ZrZXNyZWVNcEZzT1VYVF9zdmZzeWpESU5BUXJaaV9BRTl6SDRDckgxR1k2THRycVhuYjlNd0oxRHVhekZFaXMtZ0lDQjhwOG1QQUFEV3BicUZ3?oc=5",
         "image": "",
         "publishedAt": "2026-10-29T07:00:00.000Z"
-      },
-      {
-        "title": "🔥 #Expreso65Años | Ivana Yturbe: \"¿Otro hijo? Espero que pronto\" - Facebook",
-        "summary": "🔥 #Expreso65Años | Ivana Yturbe: \"¿Otro hijo? Espero que pronto\" &nbsp;&nbsp; Facebook",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnVSVlBscEFFbVNCcFl3S1JyYUowNVBEV1JqNVU2WjF0RzZlckFXd2lPTXcyeWJ4cVFKSXVUeXNhN25IT3l1MTVYWFVhMkxhOVNuejRlaWpFeFZBeF92akkzWEhSOXBHVVBSZmxjaEVKMG84bFppbnZBVjI4QVB3Y0VBczBQUlA1dWt4aUJhLWFLb3lNRUwzNjlTVnFGOHF4Q3BnWG5fbVh1Ymw5WjFUQWJlVHd2bWtZUkVBWmJyYkk?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-21T07:00:00.000Z"
       }
     ],
     "cultura": [
