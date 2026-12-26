@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:45:33.253Z",
+  "generatedAt": "2026-12-26T12:55:01.362Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,6 +24,46 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
+        "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/no-cuenta-con-poderes-vigentes-onpe-rechaza-otorgar-mas-de-s1-millon-de-financiamiento-publico-a-obras-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/5DUNULIDY5ELLH2MQCF6SHFCUI.jpg?auth=2d098d595d16cac827a98888e1d44dd96d15dfb88a4297c430ac0f432bc323d1&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-26T12:46:05.000Z"
+      },
+      {
+        "title": "Una finca en medio de la nada: la historia de los mineros ilegales colombianos que crearon un pueblo en el río Nanay",
+        "summary": "Desde hace unos meses, un grupo de colombianos y peruanos ha empezado a construir un pueblo minero ilegal en el río Nanay, dentro del Área de Conservación Regional Alto Nanay–Pintuyacu–Chambira (ACR). Esta zona protegida fue creada hace 15 años para conservar los bosques sobre arena blanca, especies animales vulnerable",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/actualidad/una-finca-en-medio-de-la-nada-la-historia-de-los-mineros-ilegales-colombianos-que-crearon-un-pueblo-en-el-rio-nanay-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/3TTEP4XV7JD3JPKXV2JL6UHAXQ.jpg?auth=4dbcdc38219cd0c244d3565f5cc944bfa297eb15ee5b519884b0b5e05d6938e5&smart=true&width=1203&height=800",
+        "publishedAt": "2026-12-26T12:05:53.000Z"
+      },
+      {
+        "title": "Congreso bicameral 2027: La recomposición del TC, la reconfiguración del bloque opositor y otros temas claves tras el receso parlamentario",
+        "summary": "El Parlamento también deberá elegir a nuevas mesas directivas, donde el control del Congreso pasa a manos de Diputados. Además toca ver si el bloque opositor logra reconfigurarse en medio de pugnas internas.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso-bicameral-2027-la-recomposicion-del-tc-la-reconfiguracion-del-bloque-opositor-y-otros-temas-claves-tras-el-receso-parlamentario-senado-diputados-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FFVJAB5G2FDLFKRH7XYQDO3OGA.png?auth=eb5e28c3cbc085769d4bd8a39b15cc9cbc7e5c5719bcc4a9f1aef760c5857e67&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-26T11:24:56.000Z"
+      },
+      {
+        "title": "Chocolatería, restaurantes, peluquerías y supermercados: ¿En qué se habría gastado Susana Villarán parte del presunto dinero ilícito de OAS y Odebrecht?",
+        "summary": "Susana Villarán habría usado el dinero ilícito que le quedó de los pagos que realizó OAS y Odebrecht en chocolates, restaurantes, peluquerías, supermercados, pagos de seguro y disposición en efectivo.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/chocolateria-restaurantes-peluquerias-y-supermercados-en-que-se-habria-gastado-susana-villaran-el-presunto-dinero-ilicito-de-oas-y-odebrecht-con-el-que-se-hubo-quedado-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BRPYLE22ENFTTKWJXMP4NOBFFQ.png?auth=ca99843771121aeeefa8ac0c8d8a87605505f690dc28d08dc11cc489ea2e3e77&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-26T11:22:26.000Z"
+      },
+      {
+        "title": "Lucho se va a la guerra, una crónica de Fernando Vivas sobre Galarreta y la cita del ‘Escudo de las Américas’",
+        "summary": "Keiko anunció que en su lugar irá Luis Galarreta a la cena del ‘Escudo de las Américas’ convocada por Trump para el martes 29. Es el primer viaje de alto nivel que le toca.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/lucho-se-va-a-la-guerra-una-cronica-de-fernando-vivas-sobre-galarreta-y-la-cita-del-escudo-de-las-americas-donald-trump-estados-unidos-keiko-fujimori-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/R2UTCGRSFFF2XK55PPMB2TQQGY.jpg?auth=803faf0926e4854547c146cadb5e3ec93e609fde2169912423392bb852755c09&smart=true&width=1920&height=1080",
+        "publishedAt": "2026-12-26T11:00:00.000Z"
+      },
+      {
         "title": "Lánguido villancico",
         "summary": "Existe una resaca navideña. Una que emerge poco a poco cuando el estruendo de los fuegos artificiales se ha extinguido y la espuma de los champanes rascabuches empieza a ralear. Su manifestación plena, sin embargo, solo se da al día siguiente de la fiesta del 24. Esto es, cuando toca consumir el “arroz cementerio” –ese",
         "source": "El Comercio Perú",
@@ -38,49 +78,57 @@
         "url": "https://elcomercio.pe/opinion/columnistas/sabe-donde-va-pero-no-comunica-por-jaime-de-althaus-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/D4DIMR4PENFTXI45MIISNDPHKI.jpg?auth=5a9bf0953d8773f37019e20e66a9cc95bc7558b4b657d1482387c80c19a21bb3&smart=true&width=1203&height=646",
         "publishedAt": "2026-12-26T05:32:00.000Z"
-      },
-      {
-        "title": "Fenómeno de El Niño: Comisión especial de diputados cierra el año sin realizar las sesiones descentralizadas que anunció",
-        "summary": "La comisión especial por el fenómeno de El Niño de la Cámara de Diputados termina el año sin concretar las dos sesiones descentralizadas que anunció para supervisar las acciones de prevención en regiones afectadas por las lluvias.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/BD3PWAXHYJHABHDNQV75KZIIVM.jpg?auth=50301a205110f6f04971d26144a96bc099e787eb8eae84f585aca73e38376da9&smart=true&width=700&height=490",
-        "publishedAt": "2026-12-26T00:42:00.000Z"
-      },
-      {
-        "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
-        "summary": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria en reorganización de, al menos, siete ministerios. Entre ellos están Desarrollo Agrario y Riego, Justicia y Derechos Humanos, Cultura y otros. As",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/FYBZEPVWMRGM5FXPRBHVOUOWXI.jpeg?auth=ce70ee53417321f8a62ddc059f522f8ff00df01bdbeec9039a977beffc878c5b&smart=true&width=1152&height=864",
-        "publishedAt": "2026-12-25T23:50:00.000Z"
-      },
-      {
-        "title": "Mecanismos de control para fiscalizar la Semana de representación: ¿qué cambios proponen desde el Congreso?",
-        "summary": "Integrantes de la mesa directiva de la Cámara de Diputados y parlamentarios de diversas bancadas plantearon la necesidad de establecer mecanismos de control y sanciones para quienes incumplan la semana de representación, creada para que los legisladores recojan demandas ciudadanas. Esta quedó bajo cuestionamiento tras ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/congreso/semana-de-representacion-bajo-cuestionamiento-que-cambios-proponen-desde-el-congreso-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/YDW4QWN3IFAB7G6X3SJ62YZLJ4.jfif?auth=eeaf3690fab254961985700b631b02e49e79b198315e352a464c206dabd89310&smart=true&width=1600&height=1066",
-        "publishedAt": "2026-12-25T23:49:00.000Z"
-      },
-      {
-        "title": "Heber López: Juez rechaza terminación anticipada que contemplaba cinco meses de pena suspendida por conducir ebrio",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/heber-lopez-juez-rechaza-terminacion-anticipada-que-contemplaba-cinco-meses-de-pena-suspendida-por-conducir-ebrio-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/KFCKODASGRA4LNDSUZMR5F7ZWI.jpg?auth=76f813d8029b0dc0dccd62ad52005327abff467a8d0864b226b7b1ae3c489f7d&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-25T22:42:00.000Z"
-      },
-      {
-        "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/no-cuenta-con-poderes-vigentes-onpe-rechaza-otorgar-mas-de-s1-millon-de-financiamiento-publico-a-obras-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/5DUNULIDY5ELLH2MQCF6SHFCUI.jpg?auth=2d098d595d16cac827a98888e1d44dd96d15dfb88a4297c430ac0f432bc323d1&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-25T21:41:00.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "PedidosYa crece con negocio de dark stores: ve potencial para duplicar red de locales",
+        "summary": "En medio del auge del comercio electrónico y hábitos de consumo relacionados con el delivery de comidas, la plataforma PedidosYa impulsa su operación local con tres estrategias. Al cierre del año, la empresa superó sus objetivos y busca crecer aún más en 2027 habiendo identificado espacio por penetrar en diversas zonas",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/pedidosya-ve-potencial-para-duplicar-negocio-de-supermercados-e-impulsa-crecimiento-en-periferias-de-lima-y-provincias-noticia/",
+        "image": "https://gestion.pe/resizer/v2/EEKKSAXOCBDCPPZLXT64YSUZ3E.jpeg?auth=484c1381345ad4e230fb3c96f78d94123c74033c5be91abf096054ac6a8076b3&smart=true&width=2048&height=1365",
+        "publishedAt": "2026-12-26T12:28:00.000Z"
+      },
+      {
+        "title": "Chazki ante El Niño: el plan B que ya activó para no frenar sus envíos en Perú",
+        "summary": "Chazki creció más de 30% en el Perú en el 2026 y apunta a operar en 100 ciudades de la región en el 2027. Su CEO, Gonzalo Begazo, cuenta cómo se prepara ante El Niño y por qué se postergó la llegada de sus lockers al país.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/chazki-se-adelanta-a-el-nino-su-plan-b-logistico-en-peru-y-sus-metas-para-el-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/T4K3AJCHDZGVFBXEMHXP5YZ3XM.png?auth=df2aaeb3c9a549024fc6d1d525b9aefef838582bbae83c1557afcc64f87dc043&smart=true&width=1422&height=940",
+        "publishedAt": "2026-12-26T11:28:00.000Z"
+      },
+      {
+        "title": "El Niño multiplica la inseguridad ciudadana: 5 expresiones de criminalidad bajo la lupa",
+        "summary": "El Niño no crea delincuentes, pero puede ampliar sus oportunidades. Estos son los cinco riesgos criminales que enfrenta el Perú.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-multiplica-la-inseguridad-ciudadana-en-peru-5-expresiones-de-criminalidad-bajo-la-lupa-noticia/",
+        "image": "https://gestion.pe/resizer/v2/7NMFNBCJAZGLPOW3KULNOO33QM.jpg?auth=409321e76796d18b3441dcb2ab06b5965cec32d1920a823d59fb19ea60b8f8b4&smart=true&width=2000&height=1502",
+        "publishedAt": "2026-12-26T10:55:00.000Z"
+      },
+      {
+        "title": "Divemotor va por Quellaveco y US$ 230 millones: el plan para su negocio de buses en 2027",
+        "summary": "Divemotor, representante de Mercedes-Benz en Perú, prevé cerrar el 2026 con más de 1,300 buses y vans vendidos y unos US$ 200 millones en facturación, impulsados por la minería. Para el 2027 apunta a US$ 230 millones y abrirá en enero un taller de más de 10,000 m2 en Moquegua para atender la zona de Quellaveco.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/divemotor-y-su-apuesta-por-quellaveco-el-plan-para-su-negocio-de-buses-y-vans-en-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/FNAGTHEUJFE2ZJKJ6EWC7ASINQ.jpg?auth=bfb27f336634617e955fb0f084a14d3720b874c63d6ddc50cef798b314261c28&smart=true&width=720&height=480",
+        "publishedAt": "2026-12-26T10:40:00.000Z"
+      },
+      {
+        "title": "Traslado de feriados al lunes afectará a un grupo de trabajadores, ¿a quiénes?",
+        "summary": "Hasta un total de seis feriados al año podrían trasladarse a los lunes, según el proyecto de ley presentado por el Gobierno.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/traslado-de-feriados-al-lunes-afectara-a-un-grupo-de-trabajadores-a-quienes-noticia/",
+        "image": "https://gestion.pe/resizer/v2/5OGJXIOJH5C2DJ5WLVYYQTEADU.jpg?auth=ce390d4f4dfd5381374d21cc587ff873dccb48273eb39777b0e0d2519f3f0e35&smart=true&width=1169&height=664",
+        "publishedAt": "2026-12-26T10:36:00.000Z"
+      },
+      {
+        "title": "Ladrillos Pirámide y líneas para edificios con nueva vista: ¿Lima, al estilo de Bogotá?",
+        "summary": "La construcción experimenta uno de sus mejores años en más de una década. Luego de un avance de 8.8% en septiembre, la actividad constructora se habría desacelerado a un crecimiento de 6.7% en octubre, pero entre enero y octubre acumula una expansión de 10.2%, la tasa más alta para ese periodo desde 2013 si se excluye ",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/ladrillos-piramide-ampliara-plantas-ante-el-nino-y-desarrolla-lineas-que-abririan-mercados-del-exterior-noticia/",
+        "image": "https://gestion.pe/resizer/v2/OWLKDDFDBJGCLN44ZZBKIWT2LY.jpg?auth=f23c14ac110ea9c49a3147761edef04239ec071e2a3bbb9104dd227d13cf9a13&smart=true&width=2000&height=1334",
+        "publishedAt": "2026-12-26T10:17:00.000Z"
+      },
       {
         "title": "Compras de último minuto: las tendencias de compra online en diciembre",
         "summary": "¿Quiénes gastan más? Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos.",
@@ -96,54 +144,6 @@
         "url": "https://gestion.pe/economia/empresas/antares-logistics-del-grupo-transmeridian-va-por-s-87-millones-que-negocios-prepara-noticia/",
         "image": "https://gestion.pe/resizer/v2/MLZ2O2X24ZDMXO5HJJTOFWRPBQ.jpeg?auth=8ee853712113b04e35797d13a9ced88ac25eb7edfd2d898ee8558f29be8f3ecc&smart=true&width=2000&height=1333",
         "publishedAt": "2026-12-26T04:34:00.000Z"
-      },
-      {
-        "title": "Callao y el plan que le cambiará el rostro: nuevas zonificaciones y más de 20 proyectos",
-        "summary": "Desde hace varios años, el Callao experimenta una serie de transformaciones en sus dinámicas urbanas, logísticas y de transporte, derivadas de las megainversiones que viene recibiendo en el sector aeroportuario (nuevo Aeropuerto Internacional Jorge Chávez y los proyectos de ampliación portuaria) y de su ubicación estra",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/callao-alista-nueva-zonificacion-integral-y-atrae-mas-de-20-proyectos-industriales-y-logisticos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/L3PSGL7YEVFQ5A637XC7PSKW7Q.jpg?auth=700f8b92df483b0ce9e570be6a291f6b6fa229f2d94c4f4dafad140761099d20&smart=true&width=900&height=504",
-        "publishedAt": "2026-12-25T23:46:00.000Z"
-      },
-      {
-        "title": "MEF aprueba crédito suplementario de S/ 90 millones para el Ministerio de Salud",
-        "summary": "El Ministerio de Economía y Finanzas (MEF) autorizó un crédito suplementario de hasta S/ 90 millones a favor del Ministerio de Salud (Minsa), con el objetivo de garantizar la continuidad de las operaciones y los servicios que brinda el sector.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/mef-aprueba-credito-suplementario-de-s-90-millones-para-el-ministerio-de-salud-noticia/",
-        "image": "https://gestion.pe/resizer/v2/ZEC2VWPIXNHI3GPE75MXTU5GCM.jpg?auth=71f2ddcfb47d78203eb8b6c51a32a297f821179ad973c941c305c2fae0f302e5&smart=true&width=1200&height=784",
-        "publishedAt": "2026-12-25T22:32:00.000Z"
-      },
-      {
-        "title": "Utilidades, licencias y feriados, los cambios laborales que podrían aprobarse el 2027",
-        "summary": "Conozca cuatro medidas laborales que podrían tener luz verde el próximo año.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/utilidades-licencias-y-feriados-los-cambios-laborales-que-podrian-aprobarse-el-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/XGXFXE6YANA5ZGZXFLNOFKY3VA.jpeg?auth=ec257eced7983f74b8d45f2704a923c9c7180dc64ec6aa6b3017168b2e1e6bc5&smart=true&width=1600&height=900",
-        "publishedAt": "2026-12-25T21:38:00.000Z"
-      },
-      {
-        "title": "Fiestas de Año Nuevo en departamentos: ¿puede la junta de propietarios prohibirlas?",
-        "summary": "Conozca si la junta de propietarios puede prohibir fiestas de Año Nuevo, restringir el ingreso de invitados, establecer horarios e imponer multas.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/ano-nuevo-en-departamentos-puede-la-junta-de-propietarios-prohibir-fiestas-o-limitarlas-en-edificios-noticia/",
-        "image": "https://gestion.pe/resizer/v2/3TEAHMPVUFGGVO57JTT3OJGC5Y.png?auth=dae7b3fe0d29f8b5b37766676c7efb00cf3e0e6db8fbe4f999599581029b4e15&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-25T18:02:00.000Z"
-      },
-      {
-        "title": "El Niño pone a prueba acceso a bebidas: bodegas esperan incluso más de una semana por pedidos",
-        "summary": "Las bodegas en Perú afrontan un escenario complejo por las posibles consecuencias del Fenómeno El Niño y una inseguridad ciudadana que no da tregua.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-pone-a-prueba-acceso-a-bebidas-bodegas-esperan-incluso-mas-de-una-semana-por-pedidos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/5344ZFOVAVGSHG7QLMVOJE74EU.png?auth=e6d657c01abe53a31edbc3c6f78974454829bd93085153263abf9628a0aad184&smart=true&width=1535&height=1024",
-        "publishedAt": "2026-12-25T17:43:00.000Z"
-      },
-      {
-        "title": "Gobierno nacional “ahorraría” S/ 352 millones en 2026 por vencimiento de contratos CAS",
-        "summary": "Si hay un régimen laboral que ha marcado la pauta en tiempos recientes del empleo público en el Perú, definitivamente son aquellos bajo Contrato Administrativo de Servicios (CAS). Y este año, en el que obtuvieron gratificación y Compensación por Tiempo de Servicios (CTS), algunos podrían no continuar para el 2027.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/cas-gobierno-nacional-ahorraria-s-352-millones-en-2026-por-vencimiento-de-estos-contratos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/3647WPF7UJGCLH4D3X22DIQZTI.png?auth=3a637545e8907d7cc6a58165fbb54f804cab0af19746c2181ed592dedd0df8bc&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-25T16:56:00.000Z"
       }
     ],
     "sociedad": [
@@ -162,6 +162,14 @@
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3h6WnREaTI1RUt3aUZYLVFiQlhZVTVwMVhFRVlVNEFLQWlhcURUQ0lsRUFMeU45T3FVY1Q3RUZ4WGpZRXpaR0xNekY1RDJIZlJfZUtBS1gyMElxX25xWTlBd1BlLWRPZkZaZTFtLVBrQ0VIcUNDSzB2ZGo2VGZtUDFsTTZwYmVsbTB0YjNxSC1jc19hX0xndjdUaXVodnhFYUdTS0dLWUZMakxpZlVxaUJzZFR3N1dWVEFXbXladFFaWHh2N2VHNlkwWVQyb25wbGVQc0t2akF6VnBJbEdXWGE2dUXSAeoBQVVfeXFMTVpfY29HR1lqaUc5Y2ZtN1JDdWFJTVdFVVNRc1d0SEs5TUFobnNhSG84M29DVk9IWXRZN0p2bTVyd2hJaGdZaVlrVnppa3lGTlp0TFM0SFRtSDFUQ1g2UmtwZkJ0NnZhR2g0NHRDdmctTTlnM0lwS1diazA5SDZLaGtLV0lRMXV2NXdYcUJjUVlDYUp2UTgyTUlHMWRmOFNlaDdkcHYzVVpWOXNLNEFLNXFnQVBySXFqTWw2aFhITzVPZmVBeUoyeDhhbnRDaWpBc1FObGt4SWFVLXFNQVBlN3p0eXNkWFlOTl9n?oc=5",
         "image": "",
         "publishedAt": "2026-12-17T12:21:27.000Z"
+      },
+      {
+        "title": "Alerta por gasto en eventos distritales en Bogotá: bancada de Mira pide revisar contratos millonarios de logística y publicidad - Infobae",
+        "summary": "Alerta por gasto en eventos distritales en Bogotá: bancada de Mira pide revisar contratos millonarios de logística y publicidad &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX2NTRXZiWHpRdkFtSk05TUZ4eTV1NXppWWlyRlpNV2hKcUx5LXZuVDFZS21CZ3R1bi04eE13Ykh3ZUk1aW54R25NZ0hELXpDSDJBV2pacW9yM3JHbEE4cG1OTkNMY0tEc3VfUVA5V0VhN254NURKeU4tNkZ1bkoxWDlfeHlDcGtiU3htNklvU3RTOV9TSGFWWTRmcjZkWmZ5SUFjNVJndi03cWlJd1BxRXAzTkVWU0Y0YVM3MUFaNEFNdEpFTTlod3pUVktaSk15X1h1ZHdvU3NERlNBRXlJdnVtRW1ENnEyVHA3QTFTbkVZVkZLLWloNkhWNHdjZ2kt0gGbAkFVX3lxTE8wWWV6SWdneG9SemVlZG0wYVljN1lrM3dHSENzMndLZDBUeWxGRzVnR2h3dzY0STBqYlNGT1IwZi1nUDNnWXJtUjNmRzItcGt0Z3Z6T3VKRjNhZUEtSC0ySUk5ZV9Ya1EyRlR3aGktSGZpcjA2NTFLb0RsZ2VzN2FzQmFOdEtZdkhySWduX1YybThUaHVDa1pmUVJzUkhqUXBPZ2VRd2w1eUZiaXBnZ0VxeEw0aGFtR0haSzBrMndlYXRwM013UUNqeUs0ZDNEYzF4ZWIxOGE5cHhKSWlJQ2tCNl9DYU5LMW9NQTNvN3FQOExDM1hkN21naHJfY1FRRWREUHdra0xmcUpqYU1JM3ZzN2tRN1U2OVNlNDA?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-07T08:00:00.000Z"
       },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
@@ -186,14 +194,6 @@
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHlrWWJtaVEtdDFlNDZWRVhLM3ZNcE0tdG92RDU2OHN6SW9wMVJiczV4WGdJTWhaMEY2RTlJdmVOUHh2QnVTMWJxMWZSbGNYdTh1djhfTmJUMjNEVzhhV1NTdWNFbGx1bG15bjhRRUhjZHpudnNRQWc1RDgzS3hFM1B3N2ljaGR1M0RfWHlrbzJQZVNPRlF4RHREZG5ELXdGU3hKQU11ei1KdV9DYUVhVDY0S2ZVMmlJWm03U2VkVzZkWHZFZEt0Rks3OFFBVFZjVkQ5cg?oc=5",
         "image": "",
         "publishedAt": "2026-11-21T08:00:00.000Z"
-      },
-      {
-        "title": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio - La Prensa Gráfica",
-        "summary": "El Salvador y Perú acuerdan cooperar en seguridad, salud, educación y comercio &nbsp;&nbsp; La Prensa Gráfica",
-        "source": "La Prensa Gráfica",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2l2dVl6YkJ4SDhtNndkQnNMM3hQVnhTOXRrSnhTc0plTG9Iak5nak9SUVB0SWNuNkdYdzVrbkI0YWVDV3h0SFBpTXJaSG85OUxEWXBaWEMxUUZZeHc1VGtkUWpiLXVvSk5ka0RoUFZQT2I1ZVVxWk9QZW51bnN0LV9lb3lWVzJPT2NPTHJ0Ym82WFhqX3l5Rl9iWmw1WnFETXYtSFBUVUxPbl9GaGQ1YU5TZ1N3bzQyUmxpenBpalNtVnRUS0FJ?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-30T07:00:00.000Z"
       },
       {
         "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
@@ -312,20 +312,20 @@
         "publishedAt": "2026-11-18T08:00:00.000Z"
       },
       {
-        "title": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú - Diario Correo",
-        "summary": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú &nbsp;&nbsp; Diario Correo",
-        "source": "Diario Correo",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0poQURJU3pFU1hEWkgyeWljNzJrZGJvNXRZaExvaDZtbHVJdi0zRnJSSFBVV0tIakRhdWkxbWdBTTRWZklrVzRDd2x4VjR4MjRPb2xPVDExNGhCYmhKSWYyQzRERV9PR0h5UlM0X0k4YXhtYUFLMTYzbC1EX3lCUUtiTnN1c2xiMXBmVU93ZHZRSkZvN2NFUHcyU1E0TFAyUXZ3R1lrWk5lTkk4TWs4REhhdFFyNlNEZEJ2MEFDQl_SAdQBQVVfeXFMTkpZTkpPS1J5VkZXRW1MMHpxZFNfSXBfZ3RHM01Ld242bE9ZQnZiQ2FmTVVnVmtQcF9haG42R2dhM011a0tpVlFiUnYzcVpLa0FManVDOVhXd0VrUVdDMnFHZXpuamJQcUNKMUxFVmVxUkpycEx5YzlXX0FSLWJUSXVYakpCMjBWQVMyZXVOaU5BYlpvTF9TajB0MFBySTE1UmVmMFpvUEtxOWQ4MnZuQjd1U2lhZTdUbFVTbVJvaWhHclNmMkhrbGhnVlpReGpjTG9NcE4?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-17T08:00:00.000Z"
-      },
-      {
         "title": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático - Business Empresarial",
         "summary": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeHI4QXlRYndGdnF3NEc3bEQtYXFHdzNqYmJSaEQzWTZUSTQ4cVhnT1c5bXFkcXNFcmxSejlSeEdITE1uQThMNllSeVBHR0U4OGV0MjVrNU8tY3BLTkFxRm11VzZKS2xNZmo1TncydlVyeEs5dVlxbG9iNUdPOHV5aGRzT1lrdnNDTDVmWExPU3hfVjZPU242Zk9rTlp4Q3c1dnJDcTRaaDVGaWZMRnVKeDRCdE41Sy1PdEs2V0dVLUxvZXhmb2ZPS2VaTVNBRDNRYUJDLUtLbWM3YngzeFhr?oc=5",
         "image": "",
         "publishedAt": "2026-11-08T08:00:00.000Z"
+      },
+      {
+        "title": "De la contaminación de ríos a las biocápsulas regenerativas: escolares llevan soluciones para sus comunidades a una final nacional de innovación - Infobae",
+        "summary": "De la contaminación de ríos a las biocápsulas regenerativas: escolares llevan soluciones para sus comunidades a una final nacional de innovación &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPOF9kU3hOczFWbWJjOTM1Q0hOQVFMRUNXV1NNbkFHZG9zMEluVXU5QWItUGRET0FPNi1jOEZ5WkdNOXBqbDcyRENxLWI4a0lCQUJXcTJjRFd5bFc3Wi1tYllXcHU1c0pZc0pCMTNFcU84WkpVeldHam1ZdDlOc2UzNnNUajN4c0NMLXZKM0k2cnZFSERaU0Rwc2Ntb2dYUFZDUUs5UXVTZ25tRUp3Mmhxbl9Ub2R0V2N4ZDRCSEViVDk2TFdaYXgweWM3WXJIMzBMbDE0RXhTQWo1bHF1NFhhbExwT1p2RktfcF9BYTZESk5nanU1UE5Ha3ZSd3IzUk9tQkVvVVcyNHEyZFBObDF5eVBsNFMtR0VLMG9RdzZ0VjfSAbsCQVVfeXFMTUVhdGFGRU13WTZZYmhTZlZJTEtQamQwdklheTlIM2dmSWpLbFJseFNsaHppUnFXeEFZc1BRTjVLRFRJa3N2MzkwcDNUNmtmZkxSdFpCSGFiRXFBdEtHbFZGTWlsb2JmVVc1ckt3UTVqa3VhbkpCY2lQaFRpWUk0dVM3b0p5N0UwbTI3NU9WcmFYalp1SHBOSFM0eHdJOTBDTnE2YmdBcVNXRFpCNmJzX0Q1S3pGek9lT1BxZDdNLVJFZ09DQlZJNzhjSHh5RXJfRFM1WDM1S0x2c2N2VGRYcUUxR1pTb25zVVhnNDdRd3FPaUczWV84S3U2YkhJN04yb3FSNGx2M2hxdTJ4YVQ1R3l1NU9DeVpXUmIySjd5QmxzOXdsa1hMTUVNWXlEUF9FR1JoUUJncHplemFJ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-26T07:00:00.000Z"
       },
       {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
