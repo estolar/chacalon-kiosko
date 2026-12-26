@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T23:56:23.627Z",
+  "generatedAt": "2026-12-26T05:45:33.253Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -22,6 +22,30 @@
         "url": "https://www.hildebrandtensustrece.com/reportaje/articulo/3053",
         "image": "https://www.hildebrandtensustrece.com/storage/reportaje/hVBeDlrEzIryyBCXiTEGcV4X7SxvFjgV1gMCGvCm.jpg",
         "publishedAt": "2026-09-01T00:00:00.000Z"
+      },
+      {
+        "title": "Lánguido villancico",
+        "summary": "Existe una resaca navideña. Una que emerge poco a poco cuando el estruendo de los fuegos artificiales se ha extinguido y la espuma de los champanes rascabuches empieza a ralear. Su manifestación plena, sin embargo, solo se da al día siguiente de la fiesta del 24. Esto es, cuando toca consumir el “arroz cementerio” –ese",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/opinion/columnistas/languido-villancico-por-mario-ghibellini-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/W37X3MXNPJBWVBZ3VZVQXG22AA.jpg?auth=c9d92a9f6ac5216edcb450e874dbbfc25fea1868887ee4de14e33962f5b9cc47&smart=true&width=1205&height=649",
+        "publishedAt": "2026-12-26T05:35:00.000Z"
+      },
+      {
+        "title": "Sabe dónde va, pero no comunica",
+        "summary": "Este es un gobierno que sabe dónde va, pero no lo comunica. Su talón de Aquiles es la lucha contra la inseguridad. La población no ve efectividad, y por eso la popularidad presidencial, que se mantenía estable, cayó cuatro puntos, a 33%. Ha habido algunos avances: control externo de algunos penales, Escudo de las Améri",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/opinion/columnistas/sabe-donde-va-pero-no-comunica-por-jaime-de-althaus-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/D4DIMR4PENFTXI45MIISNDPHKI.jpg?auth=5a9bf0953d8773f37019e20e66a9cc95bc7558b4b657d1482387c80c19a21bb3&smart=true&width=1203&height=646",
+        "publishedAt": "2026-12-26T05:32:00.000Z"
+      },
+      {
+        "title": "Fenómeno de El Niño: Comisión especial de diputados cierra el año sin realizar las sesiones descentralizadas que anunció",
+        "summary": "La comisión especial por el fenómeno de El Niño de la Cámara de Diputados termina el año sin concretar las dos sesiones descentralizadas que anunció para supervisar las acciones de prevención en regiones afectadas por las lluvias.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BD3PWAXHYJHABHDNQV75KZIIVM.jpg?auth=50301a205110f6f04971d26144a96bc099e787eb8eae84f585aca73e38376da9&smart=true&width=700&height=490",
+        "publishedAt": "2026-12-26T00:42:00.000Z"
       },
       {
         "title": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
@@ -54,40 +78,16 @@
         "url": "https://elcomercio.pe/politica/no-cuenta-con-poderes-vigentes-onpe-rechaza-otorgar-mas-de-s1-millon-de-financiamiento-publico-a-obras-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/5DUNULIDY5ELLH2MQCF6SHFCUI.jpg?auth=2d098d595d16cac827a98888e1d44dd96d15dfb88a4297c430ac0f432bc323d1&smart=true&width=1200&height=647",
         "publishedAt": "2026-12-25T21:41:00.000Z"
-      },
-      {
-        "title": "Fenómeno de El Niño: Comisión especial de diputados cierra el año sin realizar las sesiones descentralizadas que anunció",
-        "summary": "La comisión especial por el fenómeno de El Niño de la Cámara de Diputados termina el año sin concretar las dos sesiones descentralizadas que anunció para supervisar las acciones de prevención en regiones afectadas por las lluvias.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/fenomeno-el-nino-que-paso-con-la-comision-de-diputados-que-debia-fiscalizar-las-obras-de-prevencion-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/BD3PWAXHYJHABHDNQV75KZIIVM.jpg?auth=50301a205110f6f04971d26144a96bc099e787eb8eae84f585aca73e38376da9&smart=true&width=700&height=490",
-        "publishedAt": "2026-12-25T19:42:34.000Z"
-      },
-      {
-        "title": "¿Es posible abrazarnos como país?",
-        "summary": "Es Navidad y celebramos el nacimiento de Jesús en un pesebre de Belén. Dios, hecho hombre, vino al mundo pobre e indefenso trayendo salvación, perdón y reconciliación. Ahora, celebramos esa fecha con abrazos, buenos deseos y hasta intentamos superar algunas diferencias o rencillas, que se han guardado durante el año y ",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/es-posible-abrazarnos-como-pais-diana-seminario-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/W6ISWBU43NAIHCWQCI5XEWPKOY.png?auth=73df9a888b225c7d3d0ebdfdc776e70929ec7f9dcfd67b1031db66b6ed56e993&smart=true&width=1200&height=649",
-        "publishedAt": "2026-12-25T16:19:17.000Z"
-      },
-      {
-        "title": "Keiko Fujimori en mensaje por Navidad: “Sé que no serán tiempos fáciles, pero también sé de lo que somos capaces los peruanos”",
-        "summary": "La presidenta Keiko Fujimori se dirigió a la ciudadanía a través de un mensaje a la Nación por Navidad y afirmó que si bien los próximos meses “no serán tiempos fáciles” para nuestro país debido a los efectos del Fenómeno El Niño extraordinario, también sabe de lo que “somos capaces los peruanos”.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-en-mensaje-a-la-nacion-por-navidad-se-que-no-seran-tiempos-faciles-pero-tambien-se-de-lo-que-somos-capaces-los-peruanos-fenomeno-el-nino-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/WSXO3VNFA5BIPHRXKSYL7U665Q.jpg?auth=4d36e2cc46788a574e0a8ed097f4a49589a6a4aa0d3691c0a0cf766fb07917e5&smart=true&width=768&height=512",
-        "publishedAt": "2026-12-25T15:52:25.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Callao y el plan que le cambiará el rostro: nuevas zonificaciones y más de 20 proyectos",
-        "summary": "Desde hace varios años, el Callao experimenta una serie de transformaciones en sus dinámicas urbanas, logísticas y de transporte, derivadas de las megainversiones que viene recibiendo en el sector aeroportuario (nuevo Aeropuerto Internacional Jorge Chávez y los proyectos de ampliación portuaria) y de su ubicación estra",
+        "title": "Compras de último minuto: las tendencias de compra online en diciembre",
+        "summary": "¿Quiénes gastan más? Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/callao-alista-nueva-zonificacion-integral-y-atrae-mas-de-20-proyectos-industriales-y-logisticos-noticia/",
-        "image": "https://gestion.pe/resizer/v2/L3PSGL7YEVFQ5A637XC7PSKW7Q.jpg?auth=700f8b92df483b0ce9e570be6a291f6b6fa229f2d94c4f4dafad140761099d20&smart=true&width=900&height=504",
-        "publishedAt": "2026-12-25T23:46:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/",
+        "image": "https://gestion.pe/resizer/v2/HKZOSW7UIVDNDJAM43E4UOIPS4.jpg?auth=8c9e8d6657ee77f2629524e14fa903defcaa5f018c6c9b151aab641cea23089c&smart=true&width=1500&height=1000",
+        "publishedAt": "2026-12-26T05:22:00.000Z"
       },
       {
         "title": "Chancay, a “full operación” en cinco años: la apuesta de Antares Logistics rumbo al 2027",
@@ -95,7 +95,15 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/empresas/antares-logistics-del-grupo-transmeridian-va-por-s-87-millones-que-negocios-prepara-noticia/",
         "image": "https://gestion.pe/resizer/v2/MLZ2O2X24ZDMXO5HJJTOFWRPBQ.jpeg?auth=8ee853712113b04e35797d13a9ced88ac25eb7edfd2d898ee8558f29be8f3ecc&smart=true&width=2000&height=1333",
-        "publishedAt": "2026-12-25T23:34:50.000Z"
+        "publishedAt": "2026-12-26T04:34:00.000Z"
+      },
+      {
+        "title": "Callao y el plan que le cambiará el rostro: nuevas zonificaciones y más de 20 proyectos",
+        "summary": "Desde hace varios años, el Callao experimenta una serie de transformaciones en sus dinámicas urbanas, logísticas y de transporte, derivadas de las megainversiones que viene recibiendo en el sector aeroportuario (nuevo Aeropuerto Internacional Jorge Chávez y los proyectos de ampliación portuaria) y de su ubicación estra",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/empresas/callao-alista-nueva-zonificacion-integral-y-atrae-mas-de-20-proyectos-industriales-y-logisticos-noticia/",
+        "image": "https://gestion.pe/resizer/v2/L3PSGL7YEVFQ5A637XC7PSKW7Q.jpg?auth=700f8b92df483b0ce9e570be6a291f6b6fa229f2d94c4f4dafad140761099d20&smart=true&width=900&height=504",
+        "publishedAt": "2026-12-25T23:46:00.000Z"
       },
       {
         "title": "MEF aprueba crédito suplementario de S/ 90 millones para el Ministerio de Salud",
@@ -136,14 +144,6 @@
         "url": "https://gestion.pe/economia/cas-gobierno-nacional-ahorraria-s-352-millones-en-2026-por-vencimiento-de-estos-contratos-noticia/",
         "image": "https://gestion.pe/resizer/v2/3647WPF7UJGCLH4D3X22DIQZTI.png?auth=3a637545e8907d7cc6a58165fbb54f804cab0af19746c2181ed592dedd0df8bc&smart=true&width=1672&height=941",
         "publishedAt": "2026-12-25T16:56:00.000Z"
-      },
-      {
-        "title": "Pese a El Niño, 20 de 24 regiones crecerían en 2026, ¿“repetirían el plato” en 2027?",
-        "summary": "El impacto de El Niño se concentrará a inicios de 2027: la economía crecería apenas 1.3% en el primer trimestre.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/pese-a-el-nino-20-de-24-regiones-del-peru-crecerian-en-2026-repetirian-el-plato-en-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CLB7XCY2YBC2VI4CHXKB3M32XM.png?auth=f0a599a0ad91dd701f1c9a35d415baae060ee6fc2f45bf536159aced0c48b943&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-25T15:46:00.000Z"
       }
     ],
     "sociedad": [
@@ -162,14 +162,6 @@
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3h6WnREaTI1RUt3aUZYLVFiQlhZVTVwMVhFRVlVNEFLQWlhcURUQ0lsRUFMeU45T3FVY1Q3RUZ4WGpZRXpaR0xNekY1RDJIZlJfZUtBS1gyMElxX25xWTlBd1BlLWRPZkZaZTFtLVBrQ0VIcUNDSzB2ZGo2VGZtUDFsTTZwYmVsbTB0YjNxSC1jc19hX0xndjdUaXVodnhFYUdTS0dLWUZMakxpZlVxaUJzZFR3N1dWVEFXbXladFFaWHh2N2VHNlkwWVQyb25wbGVQc0t2akF6VnBJbEdXWGE2dUXSAeoBQVVfeXFMTVpfY29HR1lqaUc5Y2ZtN1JDdWFJTVdFVVNRc1d0SEs5TUFobnNhSG84M29DVk9IWXRZN0p2bTVyd2hJaGdZaVlrVnppa3lGTlp0TFM0SFRtSDFUQ1g2UmtwZkJ0NnZhR2g0NHRDdmctTTlnM0lwS1diazA5SDZLaGtLV0lRMXV2NXdYcUJjUVlDYUp2UTgyTUlHMWRmOFNlaDdkcHYzVVpWOXNLNEFLNXFnQVBySXFqTWw2aFhITzVPZmVBeUoyeDhhbnRDaWpBc1FObGt4SWFVLXFNQVBlN3p0eXNkWFlOTl9n?oc=5",
         "image": "",
         "publishedAt": "2026-12-17T12:21:27.000Z"
-      },
-      {
-        "title": "Latinoamérica y la seguridad social - Rebelión",
-        "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelión",
-        "source": "Rebelión",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-08T08:00:00.000Z"
       },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
@@ -210,6 +202,14 @@
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
         "image": "",
         "publishedAt": "2026-10-02T07:00:00.000Z"
+      },
+      {
+        "title": "Adolescentes de alta peligrosidad tendrían módulos especiales: Gobierno propone reformar el sistema de responsabilidad penal juvenil - Infobae",
+        "summary": "Adolescentes de alta peligrosidad tendrían módulos especiales: Gobierno propone reformar el sistema de responsabilidad penal juvenil &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNb3gtYm5wTl9TZ2JDblJraGQ2TFEzeXdCLVVnRm03MjFyVHQ2VG1CbmNKR2tmdXhXY0otbi1LYUlZcndPZDhacGZQcWVOWTRIVVBDUlo0VzhIVDZwSEZGM0hwZ25sdF9Ma3FFOFF4MHJOdU1uZFduM1JnMGVGeFVyc0Y5amlrRU1lcnE0UkU1REVmMFJTbzNZR0FhTTRRMUVfSjhWaE1ZRzJJWmNDeHZvTEI4U1FDV0ZNbEhPaER2Mk14OFc1VUd1LWdDVHZlMUItT1Bta1N4WldBZ3BQVmtJLVR4TF9CVXhwVHVnMGlIVnYxMlFTT3NCUnhIaTlTVG5pX2fSAZwCQVVfeXFMT0h2SHBSUjFJS0ZmbFlHaHhGUzNBRXN6Y2RYRFlTdDRHM1l5SkdPVjRrTEk2Tm10b1lsNGw4d1RLZVJfS3RRSVlYZHBfYk5PQzl2UjJNdjVKUGFOYngzOU02bWtfRU5vSm1od2pZdmlEbGJNVlRNNmtKMlR5dTdwTG5HY0pVWVFnSkc5bFdtN0xaUzZ2UE02dlE0WWVKd3J1WHB4NmFvTGxJSi1LdzdkNkhsUzZEc3Z5N3FHQU4xZGNBNEwtNy13NjFOLUFSbWtxMHJPUm5YSjYwdEV1Tzc4RXdLX3Vpdk5ueGNvZnRlNUFqTFBfTEdiTFVSNHZCcnJtaFNkZEwzTFdVUlY0eV8zbndEX1I1TkQwYktMRzQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-24T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -296,6 +296,14 @@
         "publishedAt": "2026-12-14T15:48:00.000Z"
       },
       {
+        "title": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional - Infobae",
+        "summary": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeW1vSVNBaWdzUHd5SnRmMEpQVzV1LTFoX2ZfNHBJTlBwQ1Jub1p6SThaWlg3TkZ2Y2dNTF8teGZVUjE1cThTQ1NMb2RKRW1PeFJobThROTFZRXVvcXd3TUJCTUN2Q0NIMTVZSFdzQUNDRkVmcFBHRW1pNlU4a1l5Mi10cUFudFZ2WlF0MmgtNjQ1cHFGLWF5ZG9ya2k1NU1MNWtYeWZ0TENLRGYxZVM1SUc3UmtlSm5mOFh3OUNnZEdBclFMNWpCS1NRTDRPbllhVG04OEgwRi1ZWEZMM25VelUxaWhWUHZIRExaTTR4SkhXd9IBjAJBVV95cUxPRG0xMkE0Nk9NcHJOaTZQWW1hSC1NaTRRUTYyUVF2T0I0XzdOcTBTb1RRdVNiMzlmMzJpcGpLX05tT0s0U3pnWXJuMHNRaEFiR2tpM0VPLUtjZWYzZHpzSEtfUF9GOEdrVGZzcGpURDRFR3JjOFdtN3ZHNjFwQTZyaUZLRFpJeFczXzV5cFdjYWhYT0c3ZjJuSEhsTXlGandxcVloYTJvWkhYWHA5b3JsSDRkYmpMejRRWGtPQlFZWEctZXFPX3FBbGlHZE5neXZuc1BmTDRGVUdjU2RHNkUyaWFKOUIwNnMyaWpTQmd4VzZ0bFhqT21ka1VwNzQ4ZHAycHBib1lGYXlwZm81?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
+      {
         "title": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas - Business Empresarial",
         "summary": "De ideas innovadoras a negocios tecnológicos: conoce a estas emprendedoras peruanas &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
@@ -334,17 +342,17 @@
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
         "image": "",
         "publishedAt": "2026-10-05T07:00:00.000Z"
-      },
-      {
-        "title": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional - Diario UNO",
-        "summary": "De los Andes al mundo: Dheivis Jara, el becario que convirtió sus ideas en tecnología de alcance internacional &nbsp;&nbsp; Diario UNO",
-        "source": "Diario UNO",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjYxUUxNV1dqcXRBRzRyY1BNcm5UZE5abG00MVNLSWNWd2xkMVVhUkhTQVMyQ3U1dEFKeWdyTG5NX1hRRlJiTXJjRWppU2hmMnFKdXJkZHVKNW5GZWR4V1ZfZ2pBZW56T0d4Yk4zR3FJSHZEU1hYblNoZm1VQXFUYUN4RFpoRTloVF84OEt0VEtNcjBwM3JjemdQTnQtQ1dpa2tDZ0haTjg3OHNrNmtsMXdaaVBwaFpfUWhRbS04UWRFRFo5UDF2UjZGNGd4WFEwYkJLWW5GUzHSAdgBQVVfeXFMTzI2MVFMTVdXanF0QUc0cmNQTXJuVGROWmxtNDFTS0ljVndsZDFVYVJIU0FTMkN1NXRBSnlnckxuTV9YUUZSYk1yY0VqaVNoZjJxSnVyZGR1SjVuRmVkeFdWX2dqQWVuek9HeGJOM0dxSUh2RFNYWG5TaGZtVUFxVGFDeERaaEU5aFRfODhLdFRLTXIwcDNyY3pnUE50LUNXaWtrQ2dIWk44NzhzazZrbDF3WmlQcGhaX1FoUW0tOFFkRURaOVAxdlI2RjRneFhRMGJCS1luRlMx?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-19T07:00:00.000Z"
       }
     ],
     "ia": [
+      {
+        "title": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian - Serperuano",
+        "summary": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVXFHWVhFem52R0ZmdHB2WURBOTVaNVBPZWZBYVF2RHpxamdyZnpOWVBPLTZnYWgzVk1nWGZBM203S2lnM056U1dwTk83UTk5Z01Rc01WZGIzME54enJrRy01bm1TYnNDdEttRlpMTzdkdC1rMWFTUnZOVTJFRE15SlIzVGpUYnp1ei0wcmpYRmJQUy1SZDNiT3pMNG5INUF6OWNtRm14REhFQVd6WmVaT3FZRzBIUVNKclpJUkZ4a1hTU1VrU3RBNXhNQXg5SlRaaWpPYWx6V0lFLWVOdmFPcVVR?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-24T14:20:58.000Z"
+      },
       {
         "title": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 - El Peruano",
         "summary": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 &nbsp;&nbsp; El Peruano",
@@ -400,14 +408,6 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM293WV9kSXg2QURycDkwMEVpWWswOFNyU1Nob0l4cUhyT1hVcnFSbEJudjFXOXVnQ1g3WGFvdVRQXzJCck11bjZlZEQ1eW5qc1FneUpsWnQxS3YtNW1BYkE2blBsTUhUaVZIclI2VFN2TXFKMmhTWmRBYzB2dEY4cGFjT1p2bGs4dUtERXVKZE0?oc=5",
         "image": "",
         "publishedAt": "2026-12-18T16:33:58.000Z"
-      },
-      {
-        "title": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para pr",
-        "summary": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas demandas del mercado laboral. Asimismo, planteó implementar un plan piloto en una institución educativa",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-16T16:07:45.000Z"
       }
     ],
     "tendencias": [
