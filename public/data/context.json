@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:05:48.920Z",
+  "generatedAt": "2026-12-27T20:37:54.787Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,6 +24,46 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
+        "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
+        "summary": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, dijo que “no se ha considerado todavía” recortes de luz, porque desde el gobierno creen que con las medidas adoptadas por el sector público se conseguirá estabilidad en la distribución y consumo energético.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BWU66FZLG5AVFBLN4YHCHZR2XQ.jpg?auth=429d2a63f0c26f170643fe25ab3fad549569da24b5e6540b2f80194107bc19f0&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-27T20:25:00.000Z"
+      },
+      {
+        "title": "Lucho se va a la guerra, una crónica de Fernando Vivas sobre Galarreta y la cita del ‘Escudo de las Américas’",
+        "summary": "Keiko anunció que en su lugar irá Luis Galarreta a la cena del ‘Escudo de las Américas’ convocada por Trump para el martes 29. Es el primer viaje de alto nivel que le toca.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/lucho-se-va-a-la-guerra-una-cronica-de-fernando-vivas-sobre-galarreta-y-la-cita-del-escudo-de-las-americas-donald-trump-estados-unidos-keiko-fujimori-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/R2UTCGRSFFF2XK55PPMB2TQQGY.jpg?auth=803faf0926e4854547c146cadb5e3ec93e609fde2169912423392bb852755c09&smart=true&width=1920&height=1080",
+        "publishedAt": "2026-12-27T17:35:00.000Z"
+      },
+      {
+        "title": "Congreso bicameral 2027: La recomposición del TC, la reconfiguración del bloque opositor y otros temas claves tras el receso parlamentario",
+        "summary": "El Parlamento también deberá elegir a nuevas mesas directivas, donde el control del Congreso pasa a manos de Diputados. Además toca ver si el bloque opositor logra reconfigurarse en medio de pugnas internas.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso-bicameral-2027-la-recomposicion-del-tc-la-reconfiguracion-del-bloque-opositor-y-otros-temas-claves-tras-el-receso-parlamentario-senado-diputados-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/FFVJAB5G2FDLFKRH7XYQDO3OGA.png?auth=eb5e28c3cbc085769d4bd8a39b15cc9cbc7e5c5719bcc4a9f1aef760c5857e67&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-27T17:10:00.000Z"
+      },
+      {
+        "title": "Chocolatería, restaurantes, peluquerías y supermercados: ¿En qué se habría gastado Susana Villarán parte del presunto dinero ilícito de OAS y Odebrecht?",
+        "summary": "Susana Villarán habría usado el dinero ilícito que le quedó de los pagos que realizó OAS y Odebrecht en chocolates, restaurantes, peluquerías, supermercados, pagos de seguro y disposición en efectivo.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/chocolateria-restaurantes-peluquerias-y-supermercados-en-que-se-habria-gastado-susana-villaran-el-presunto-dinero-ilicito-de-oas-y-odebrecht-con-el-que-se-hubo-quedado-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/BRPYLE22ENFTTKWJXMP4NOBFFQ.png?auth=ca99843771121aeeefa8ac0c8d8a87605505f690dc28d08dc11cc489ea2e3e77&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-27T16:45:00.000Z"
+      },
+      {
+        "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
+        "summary": "",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/no-cuenta-con-poderes-vigentes-onpe-rechaza-otorgar-mas-de-s1-millon-de-financiamiento-publico-a-obras-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/5DUNULIDY5ELLH2MQCF6SHFCUI.jpg?auth=2d098d595d16cac827a98888e1d44dd96d15dfb88a4297c430ac0f432bc323d1&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-27T16:15:00.000Z"
+      },
+      {
         "title": "El mal cierre de Juntos por el Perú: Estas son todas la derrotas y pugnas del grupo izquierdista en el Congreso",
         "summary": "Grupo izquierdista no pudo manejar su mayoría en Diputados, ni bloquear la delegación de facultades ni tumbar a ministros. Analista sostiene que el principal perdedor es Roberto Sánchez.",
         "source": "El Comercio Perú",
@@ -38,56 +78,24 @@
         "url": "https://elcomercio.pe/politica/gobierno/exministra-maritza-canales-es-designada-agregada-del-peru-en-italia-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/Y5TWD6OEE5CUJMIHFAN7TRCERI.jpg?auth=9b1ff0cb7e4c38e2e9de0b4015f5a36430aa388d1651a746f0f789fb020571c4&smart=true&width=1200&height=801",
         "publishedAt": "2026-12-27T15:46:34.000Z"
-      },
-      {
-        "title": "Del Tren de Aragua a Jolín Bazán: a más de 100 días del “Escudo de las Américas”",
-        "summary": "A más de 100 días de la incorporación del Perú al Escudo de las Américas, conoce los operativos con apoyo de agencias de EE.UU. y los desafíos de la cooperación contra el crimen organizado.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/del-tren-de-aragua-a-jolin-bazan-a-mas-de-100-dias-del-escudo-de-las-americas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/7Q42TDAE55GBRNNAIXIPVI3WGE.jpg?auth=0729e31ef826f0cd667ab84fa4ab954ea257297a85bfb88f5daf9d572f8d1bc2&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-27T15:35:00.000Z"
-      },
-      {
-        "title": "El Niño y la ‘China’, una crónica de Fernando Vivas sobre el fenómeno climático y el gobierno",
-        "summary": "“Tan dividido está el año que el mismo partido que nos gobierna, Fuerza Popular, se la pasó el primer semestre ayudando a horadar el Estado con una farra fiscal legislativa; el segundo semestre, reparando sus efectos”.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/el-nino-y-la-china-una-cronica-de-fernando-vivas-sobre-el-fenomeno-climatico-y-el-gobierno-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/IEEGFLUQORBYHPTSIY5SERUHBI.jpg?auth=bdffc5fe9c8e7131eedfeac554bc730baa5cab6583b26b6c61e45e5e34d8d13b&smart=true&width=4095&height=2730",
-        "publishedAt": "2026-12-27T15:15:00.000Z"
-      },
-      {
-        "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
-        "summary": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, dijo que “no se ha considerado todavía” recortes de luz, porque desde el gobierno creen que con las medidas adoptadas por el sector público se conseguirá estabilidad en la distribución y consumo energético.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/BWU66FZLG5AVFBLN4YHCHZR2XQ.jpg?auth=429d2a63f0c26f170643fe25ab3fad549569da24b5e6540b2f80194107bc19f0&smart=true&width=1600&height=1067",
-        "publishedAt": "2026-12-27T14:55:00.000Z"
-      },
-      {
-        "title": "2027: un nuevo punto de partida",
-        "summary": "Este año hemos tenido tres presidentes. La elección presidencial más compleja de nuestra historia, con casi 40 fórmulas en competencia. Una segunda vuelta turbulenta, en la que la diferencia final fue de poco más de 49 mil votos. Una elección regional y municipal con miles de candidatos en contienda. Un desenlace inesp",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/opinion/columnistas/2027-un-nuevo-punto-de-partida-por-hector-villalobos-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/RKPQ3XGTKND7HCGUGGINFYUA4Q.jpg?auth=c33a8e5b6902010a69afde873fa2840474916a046139705f4f88dac7c41d4380&smart=true&width=591&height=345",
-        "publishedAt": "2026-12-27T14:40:00.000Z"
-      },
-      {
-        "title": "Una finca en medio de la nada: la historia de los mineros ilegales colombianos que crearon un pueblo en el río Nanay",
-        "summary": "Desde hace unos meses, un grupo de colombianos y peruanos ha empezado a construir un pueblo minero ilegal en el río Nanay, dentro del Área de Conservación Regional Alto Nanay–Pintuyacu–Chambira (ACR). Esta zona protegida fue creada hace 15 años para conservar los bosques sobre arena blanca, especies animales vulnerable",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/actualidad/una-finca-en-medio-de-la-nada-la-historia-de-los-mineros-ilegales-colombianos-que-crearon-un-pueblo-en-el-rio-nanay-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/3TTEP4XV7JD3JPKXV2JL6UHAXQ.jpg?auth=4dbcdc38219cd0c244d3565f5cc944bfa297eb15ee5b519884b0b5e05d6938e5&smart=true&width=1203&height=800",
-        "publishedAt": "2026-12-27T12:07:31.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Perú quintuplicó sus casos de dengue en 2026, ¿dónde están los más afectados?",
-        "summary": "El Perú acumuló más de 194 mil casos hasta la semana epidemiológica 50, según el Minsa.",
+        "title": "El Niño: los alimentos que podrían encarecerse recién en 2027 y 2028",
+        "summary": "El fin del fenómeno de El Niño no significará el fin de sus efectos sobre los precios, advierte un análisis de Fresh Fruit.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/dengue-peru-quintuplico-sus-casos-en-2026-donde-estan-los-mas-afectados-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2FWVWUJ255HQHPTATSAZIG6T24.jpg?auth=f4adba54664d075b375c14afb8771e398abf195e61c570f90cd4eb8635220779&smart=true&width=741&height=414",
-        "publishedAt": "2026-12-27T15:43:01.000Z"
+        "url": "https://gestion.pe/economia/el-nino-estos-son-los-alimentos-que-importa-el-peru-que-podrian-encarecerse-recien-en-2027-y-2028-noticia/",
+        "image": "https://gestion.pe/resizer/v2/H2QKPVVF3ZGMDH6ITRSF5MTHHI.jpg?auth=2fa06681d496b77bc51fb9f87ce95d2fb66051715c6cd752e574d0b36c499713&smart=true&width=924&height=530",
+        "publishedAt": "2026-12-27T19:57:23.000Z"
+      },
+      {
+        "title": "Petroperú: TC “defiende” DU de reorganización, pero pone condiciones para futuros “salvavidas”",
+        "summary": "El Tribunal Constitucional exige al MEF que informe sobre la sostenibilidad fiscal antes de aprobar nuevos recursos a Petroperú.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/petroperu-tc-defiende-decreto-de-urgencia-que-reorganizo-a-petrolera-pero-pone-condiciones-para-futuros-salvavidas-noticia/",
+        "image": "https://gestion.pe/resizer/v2/R3Q6T73X25AS7H7I5GT2BD6V6E.jpg?auth=edd34ecbd78af93f649e0f9afbd9bf9e1787ef631f516bd03e078c50f0612a13&smart=true&width=1200&height=675",
+        "publishedAt": "2026-12-27T19:54:21.000Z"
       },
       {
         "title": "Precio del diésel de uso vehicular e industrial se redujo, ¿podrá mantener tendencia?",
@@ -95,7 +103,15 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/precio-del-diesel-de-uso-vehicular-e-industrial-se-redujo-podra-mantener-tendencia-en-el-peru-noticia/",
         "image": "https://gestion.pe/resizer/v2/7G3T6FVR5NC6VA7CNVJYGE55R4.jpg?auth=d71975e0ec2fc1dc6ee2b6b48886b7d5a20b6c466c3bf89ebf473b510ed968d5&smart=true&width=1200&height=762",
-        "publishedAt": "2026-12-27T15:28:00.000Z"
+        "publishedAt": "2026-12-27T19:43:02.000Z"
+      },
+      {
+        "title": "Fiestas de Año Nuevo en departamentos: ¿puede la junta de propietarios prohibirlas?",
+        "summary": "Conozca si la junta de propietarios puede prohibir fiestas de Año Nuevo, restringir el ingreso de invitados, establecer horarios e imponer multas.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/ano-nuevo-en-departamentos-puede-la-junta-de-propietarios-prohibir-fiestas-o-limitarlas-en-edificios-noticia/",
+        "image": "https://gestion.pe/resizer/v2/3TEAHMPVUFGGVO57JTT3OJGC5Y.png?auth=dae7b3fe0d29f8b5b37766676c7efb00cf3e0e6db8fbe4f999599581029b4e15&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-27T19:42:17.000Z"
       },
       {
         "title": "Demanda de electricidad se “dispara” en el norte peruano, ¿qué esperar ahora en el país?",
@@ -103,7 +119,15 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/demanda-de-electricidad-se-dispara-en-el-norte-mientras-esta-limitacion-afecta-el-sistema-en-peru-noticia/",
         "image": "https://gestion.pe/resizer/v2/2MBOWYXJTNDFBBT6UANND2QQAA.jpg?auth=2d95f00265b3a6bc95bef91180f200a0254bc1b3e6c07839382cd9e5231762b8&smart=true&width=1536&height=1024",
-        "publishedAt": "2026-12-27T15:16:29.000Z"
+        "publishedAt": "2026-12-27T19:16:00.000Z"
+      },
+      {
+        "title": "Bonos ante El Niño: MEF no descarta ampliar el presupuesto si hay un mayor impacto",
+        "summary": "El Ministerio de Economía y Finanzas (MEF) indicó que se podría ampliar el presupuesto para la entrega de bono por el fenómeno de El Niño si se requiere una mayor respuesta.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/bonos-ante-el-nino-mef-no-descarta-ampliar-el-presupuesto-si-hay-un-mayor-impacto-noticia/",
+        "image": "https://gestion.pe/resizer/v2/5RIIIOUZYJBURBT3T24WDOUETU.jpg?auth=8f32e475493ee1af6a94d66653c8c1a87c155621b1a30ef0c314aa51b37fdbf4&smart=true&width=1800&height=1200",
+        "publishedAt": "2026-12-27T19:06:57.000Z"
       },
       {
         "title": "Precios al alza: así demora en pasar de los mayoristas al bolsillo de los hogares",
@@ -111,39 +135,15 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/precios-al-alza-asi-demora-en-pasar-de-los-mayoristas-al-bolsillo-de-los-hogares-noticia/",
         "image": "https://gestion.pe/resizer/v2/H2O62LB2NJFKFEU26YEXI2CUNE.jpg?auth=0dd7b3e550c93651675015e354ddc921a4f99887df15d7cfc70f495979eddb71&smart=true&width=980&height=528",
-        "publishedAt": "2026-12-27T15:14:45.000Z"
+        "publishedAt": "2026-12-27T17:14:00.000Z"
       },
       {
-        "title": "Municipalidades dejaron más de S/ 9,000 millones por año sin ejecutar: esta es la lista",
-        "summary": "Las municipalidades en el Perú no ejecutan más de un tercio de su presupuesto de inversión durante el 2026.",
+        "title": "Bonos: 22 mil mototaxis ya tienen subsidio y ahora se apunta a transporte fluvial",
+        "summary": "“Al comienzo hubo trabas burocráticas, por eso vino el propio ministro de Transportes y Comunicaciones, [Angello Tangherlini], para facilitar las cosas. Así, hoy ya los mototaxistas tienen sus S/ 200″, resaltó Keiko Fujimori ante población de Loreto.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/municipalidades-de-peru-dejaron-mas-de-s-9000-millones-anuales-para-proyectos-sin-ejecutar-esta-es-la-lista-noticia/",
-        "image": "https://gestion.pe/resizer/v2/6I5WBEDBPZAFJNC7UEMKRIXHHM.webp?auth=f055d4f5628f960402e1f9b4372b53b28d3ea96293dc448ecee5248cee1b1603&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-27T14:51:17.000Z"
-      },
-      {
-        "title": "Sistema eléctrico en emergencia: ¿qué efectos tendrá en los usuarios y empresas?",
-        "summary": "El Gobierno declarará en emergencia el sistema eléctrico desde el 1 de enero. Esto no implica cortes de luz, pero las grandes empresas enfrentan mayores costos.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/sistema-electrico-es-declarado-en-emergencia-que-efectos-tendra-en-los-usuarios-y-empresas-noticia/",
-        "image": "https://gestion.pe/resizer/v2/JLHEOKBGFRFHHJOGCE5XWN2I7E.jpg?auth=1634fa540b7cc538f7c95d685044adc2eaa497c677e4cef3a46495df207da952&smart=true&width=800&height=600",
-        "publishedAt": "2026-12-27T13:42:17.000Z"
-      },
-      {
-        "title": "Traslado de feriados al lunes afectará a un grupo de trabajadores, ¿a quiénes?",
-        "summary": "Hasta un total de seis feriados al año podrían trasladarse a los lunes, según el proyecto de ley presentado por el Gobierno.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/management-empleo/traslado-de-feriados-al-lunes-afectara-a-un-grupo-de-trabajadores-a-quienes-noticia/",
-        "image": "https://gestion.pe/resizer/v2/5OGJXIOJH5C2DJ5WLVYYQTEADU.jpg?auth=ce390d4f4dfd5381374d21cc587ff873dccb48273eb39777b0e0d2519f3f0e35&smart=true&width=1169&height=664",
-        "publishedAt": "2026-12-27T13:22:33.000Z"
-      },
-      {
-        "title": "Diario Gestión refuerza su apuesta en YouTube: así será su parrilla completa el 2027",
-        "summary": "Diario Gestión refuerza su apuesta en Youtube con programas streaming. Diálogos, Líderes sin guion, Expertos Responden, Bajo La Lupa, Ojo con Esto, Caso de Estudio, La Nota del Día y Top 5 noticias forman parte de la parrilla.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/peru/diario-gestion-refuerza-su-apuesta-youtube-asi-sera-su-parrilla-completa-el-2027-horarios-y-programas-streaming-de-gestion-peru-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GS7HU3GLSBELXOM7KARTIX4WXY.jpg?auth=b041aee334d526b2a6359d151f194d483dca9b27411bc8ede506ddea4ee4da34&smart=true&width=2000&height=1200",
-        "publishedAt": "2026-12-27T13:21:51.000Z"
+        "url": "https://gestion.pe/economia/bonos-de-transporte-en-peru-22-mil-mototaxistas-ya-tienen-subsidio-y-ahora-se-apunta-a-transporte-fluvial-noticia/",
+        "image": "https://gestion.pe/resizer/v2/65GFQY333REALARCY6WNR74LR4.jfif?auth=84483bcc5e2311da1f37f1f9aa4ea5efb1b4450c6a274dbde950c3b2ba15b5e6&smart=true&width=1200&height=799",
+        "publishedAt": "2026-12-27T16:41:27.000Z"
       }
     ],
     "sociedad": [
@@ -156,20 +156,12 @@
         "publishedAt": "2026-12-19T08:00:00.000Z"
       },
       {
-        "title": "Trabajo infantil en el Perú: Cuando la infancia se ve obligada a crecer demasiado pronto - Actualidad Laboral",
-        "summary": "Trabajo infantil en el Perú: Cuando la infancia se ve obligada a crecer demasiado pronto &nbsp;&nbsp; Actualidad Laboral",
-        "source": "Actualidad Laboral",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3h6WnREaTI1RUt3aUZYLVFiQlhZVTVwMVhFRVlVNEFLQWlhcURUQ0lsRUFMeU45T3FVY1Q3RUZ4WGpZRXpaR0xNekY1RDJIZlJfZUtBS1gyMElxX25xWTlBd1BlLWRPZkZaZTFtLVBrQ0VIcUNDSzB2ZGo2VGZtUDFsTTZwYmVsbTB0YjNxSC1jc19hX0xndjdUaXVodnhFYUdTS0dLWUZMakxpZlVxaUJzZFR3N1dWVEFXbXladFFaWHh2N2VHNlkwWVQyb25wbGVQc0t2akF6VnBJbEdXWGE2dUXSAeoBQVVfeXFMTVpfY29HR1lqaUc5Y2ZtN1JDdWFJTVdFVVNRc1d0SEs5TUFobnNhSG84M29DVk9IWXRZN0p2bTVyd2hJaGdZaVlrVnppa3lGTlp0TFM0SFRtSDFUQ1g2UmtwZkJ0NnZhR2g0NHRDdmctTTlnM0lwS1diazA5SDZLaGtLV0lRMXV2NXdYcUJjUVlDYUp2UTgyTUlHMWRmOFNlaDdkcHYzVVpWOXNLNEFLNXFnQVBySXFqTWw2aFhITzVPZmVBeUoyeDhhbnRDaWpBc1FObGt4SWFVLXFNQVBlN3p0eXNkWFlOTl9n?oc=5",
+        "title": "Latinoamérica y la seguridad social - Rebelión",
+        "summary": "Latinoamérica y la seguridad social &nbsp;&nbsp; Rebelión",
+        "source": "Rebelión",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16SGNzYVdJem8zWmg0VURrS3BjTUVxTGZkNGVtMHVsbXM1MGIzeUxlOXlRU2daMDg0NHhVYkpKSEh4TDVYbzA4VWxWeGhPODJOUHROaHVpdmVOQ2cyLVpJa2Y3eDhtdE5s?oc=5",
         "image": "",
-        "publishedAt": "2026-12-17T12:21:27.000Z"
-      },
-      {
-        "title": "Alerta por gasto en eventos distritales en Bogotá: bancada de Mira pide revisar contratos millonarios de logística y publicidad - Infobae",
-        "summary": "Alerta por gasto en eventos distritales en Bogotá: bancada de Mira pide revisar contratos millonarios de logística y publicidad &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX2NTRXZiWHpRdkFtSk05TUZ4eTV1NXppWWlyRlpNV2hKcUx5LXZuVDFZS21CZ3R1bi04eE13Ykh3ZUk1aW54R25NZ0hELXpDSDJBV2pacW9yM3JHbEE4cG1OTkNMY0tEc3VfUVA5V0VhN254NURKeU4tNkZ1bkoxWDlfeHlDcGtiU3htNklvU3RTOV9TSGFWWTRmcjZkWmZ5SUFjNVJndi03cWlJd1BxRXAzTkVWU0Y0YVM3MUFaNEFNdEpFTTlod3pUVktaSk15X1h1ZHdvU3NERlNBRXlJdnVtRW1ENnEyVHA3QTFTbkVZVkZLLWloNkhWNHdjZ2kt0gGbAkFVX3lxTE8wWWV6SWdneG9SemVlZG0wYVljN1lrM3dHSENzMndLZDBUeWxGRzVnR2h3dzY0STBqYlNGT1IwZi1nUDNnWXJtUjNmRzItcGt0Z3Z6T3VKRjNhZUEtSC0ySUk5ZV9Ya1EyRlR3aGktSGZpcjA2NTFLb0RsZ2VzN2FzQmFOdEtZdkhySWduX1YybThUaHVDa1pmUVJzUkhqUXBPZ2VRd2w1eUZiaXBnZ0VxeEw0aGFtR0haSzBrMndlYXRwM013UUNqeUs0ZDNEYzF4ZWIxOGE5cHhKSWlJQ2tCNl9DYU5LMW9NQTNvN3FQOExDM1hkN21naHJfY1FRRWREUHdra0xmcUpqYU1JM3ZzN2tRN1U2OVNlNDA?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-07T08:00:00.000Z"
+        "publishedAt": "2026-12-08T08:00:00.000Z"
       },
       {
         "title": "DL 1748: reforman el sistema penitenciario nacional para fortalecer la seguridad, la inteligencia y la reinserción social - LP | Pasión por el Derecho",
@@ -210,6 +202,14 @@
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdHlxN3pWUU9DenhObS0temJHTWt6UGoxWThSTEVydk5Sa2U0T0tGZm00VDdEbUJIMnlUQlg4bnR4WEQzME41cnhTUWdYT2VfanpPa3VIS080Q1UycHB6eWtpZEF2ZnM0dDV0bkhmNUtfRzByY202dWt1d2hsWWlrUUdCaGsyZHJNcU1ydWNuOFdPUGcwb2gtSW9TbElROW9nakxmcm03cUFDMEZLT0pXbVpIMlNXdUQ2a0Q2UEw3WkNoVXBjYVc4ZUlFRXRfUVR5alRydkJ1dG5KUkxnQkVEVklGb1RDTWVsMFHSAe8BQVVfeXFMTURTcmlRY1NnMm1abmptUHIwOW1GN2lzc1Z6c29EZFN3bUFUOE50MlQ3MzNSdFhIY2o0X3JveTI2WnRqajNwOEljMU5TblZvbHhZUnMzVk5OaGdNelV6dmp2LWYzQl9ndWNjd0tFWnMyMEIxb2xlMm1nc0s2TEc3SlFrVlIyYTJ2aXl2N2NoZVRNZ1JkcjNhRVJuLWtGeThCQ2hMUUpiYWZfcTZaOEQwcm84TmNwSzlMbGY4dl9ObWNXMVFBbmVpSEdyS05XeG9VLWVGcjNZTDE2Tms1TTVfMWFXWmRrM1l3Tlg1N3JDVmc?oc=5",
         "image": "",
         "publishedAt": "2026-10-02T07:00:00.000Z"
+      },
+      {
+        "title": "Adolescentes de alta peligrosidad tendrían módulos especiales: Gobierno propone reformar el sistema de responsabilidad penal juvenil - Infobae",
+        "summary": "Adolescentes de alta peligrosidad tendrían módulos especiales: Gobierno propone reformar el sistema de responsabilidad penal juvenil &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNb3gtYm5wTl9TZ2JDblJraGQ2TFEzeXdCLVVnRm03MjFyVHQ2VG1CbmNKR2tmdXhXY0otbi1LYUlZcndPZDhacGZQcWVOWTRIVVBDUlo0VzhIVDZwSEZGM0hwZ25sdF9Ma3FFOFF4MHJOdU1uZFduM1JnMGVGeFVyc0Y5amlrRU1lcnE0UkU1REVmMFJTbzNZR0FhTTRRMUVfSjhWaE1ZRzJJWmNDeHZvTEI4U1FDV0ZNbEhPaER2Mk14OFc1VUd1LWdDVHZlMUItT1Bta1N4WldBZ3BQVmtJLVR4TF9CVXhwVHVnMGlIVnYxMlFTT3NCUnhIaTlTVG5pX2fSAZwCQVVfeXFMT0h2SHBSUjFJS0ZmbFlHaHhGUzNBRXN6Y2RYRFlTdDRHM1l5SkdPVjRrTEk2Tm10b1lsNGw4d1RLZVJfS3RRSVlYZHBfYk5PQzl2UjJNdjVKUGFOYngzOU02bWtfRU5vSm1od2pZdmlEbGJNVlRNNmtKMlR5dTdwTG5HY0pVWVFnSkc5bFdtN0xaUzZ2UE02dlE0WWVKd3J1WHB4NmFvTGxJSi1LdzdkNkhsUzZEc3Z5N3FHQU4xZGNBNEwtNy13NjFOLUFSbWtxMHJPUm5YSjYwdEV1Tzc4RXdLX3Vpdk5ueGNvZnRlNUFqTFBfTEdiTFVSNHZCcnJtaFNkZEwzTFdVUlY0eV8zbndEX1I1TkQwYktMRzQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-24T07:00:00.000Z"
       }
     ],
     "negocios": [
@@ -312,14 +312,6 @@
         "publishedAt": "2026-11-18T08:00:00.000Z"
       },
       {
-        "title": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú - Diario Correo",
-        "summary": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú &nbsp;&nbsp; Diario Correo",
-        "source": "Diario Correo",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0poQURJU3pFU1hEWkgyeWljNzJrZGJvNXRZaExvaDZtbHVJdi0zRnJSSFBVV0tIakRhdWkxbWdBTTRWZklrVzRDd2x4VjR4MjRPb2xPVDExNGhCYmhKSWYyQzRERV9PR0h5UlM0X0k4YXhtYUFLMTYzbC1EX3lCUUtiTnN1c2xiMXBmVU93ZHZRSkZvN2NFUHcyU1E0TFAyUXZ3R1lrWk5lTkk4TWs4REhhdFFyNlNEZEJ2MEFDQl_SAdQBQVVfeXFMTkpZTkpPS1J5VkZXRW1MMHpxZFNfSXBfZ3RHM01Ld242bE9ZQnZiQ2FmTVVnVmtQcF9haG42R2dhM011a0tpVlFiUnYzcVpLa0FManVDOVhXd0VrUVdDMnFHZXpuamJQcUNKMUxFVmVxUkpycEx5YzlXX0FSLWJUSXVYakpCMjBWQVMyZXVOaU5BYlpvTF9TajB0MFBySTE1UmVmMFpvUEtxOWQ4MnZuQjd1U2lhZTdUbFVTbVJvaWhHclNmMkhrbGhnVlpReGpjTG9NcE4?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-17T08:00:00.000Z"
-      },
-      {
         "title": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático - Business Empresarial",
         "summary": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
@@ -334,6 +326,14 @@
         "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPOF9kU3hOczFWbWJjOTM1Q0hOQVFMRUNXV1NNbkFHZG9zMEluVXU5QWItUGRET0FPNi1jOEZ5WkdNOXBqbDcyRENxLWI4a0lCQUJXcTJjRFd5bFc3Wi1tYllXcHU1c0pZc0pCMTNFcU84WkpVeldHam1ZdDlOc2UzNnNUajN4c0NMLXZKM0k2cnZFSERaU0Rwc2Ntb2dYUFZDUUs5UXVTZ25tRUp3Mmhxbl9Ub2R0V2N4ZDRCSEViVDk2TFdaYXgweWM3WXJIMzBMbDE0RXhTQWo1bHF1NFhhbExwT1p2RktfcF9BYTZESk5nanU1UE5Ha3ZSd3IzUk9tQkVvVVcyNHEyZFBObDF5eVBsNFMtR0VLMG9RdzZ0VjfSAbsCQVVfeXFMTUVhdGFGRU13WTZZYmhTZlZJTEtQamQwdklheTlIM2dmSWpLbFJseFNsaHppUnFXeEFZc1BRTjVLRFRJa3N2MzkwcDNUNmtmZkxSdFpCSGFiRXFBdEtHbFZGTWlsb2JmVVc1ckt3UTVqa3VhbkpCY2lQaFRpWUk0dVM3b0p5N0UwbTI3NU9WcmFYalp1SHBOSFM0eHdJOTBDTnE2YmdBcVNXRFpCNmJzX0Q1S3pGek9lT1BxZDdNLVJFZ09DQlZJNzhjSHh5RXJfRFM1WDM1S0x2c2N2VGRYcUUxR1pTb25zVVhnNDdRd3FPaUczWV84S3U2YkhJN04yb3FSNGx2M2hxdTJ4YVQ1R3l1NU9DeVpXUmIySjd5QmxzOXdsa1hMTUVNWXlEUF9FR1JoUUJncHplemFJ?oc=5",
         "image": "",
         "publishedAt": "2026-10-26T07:00:00.000Z"
+      },
+      {
+        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
+        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
+        "source": "Revista ProActivo",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-16T07:00:00.000Z"
       },
       {
         "title": "Perú Business Fest 2026: innovación, inteligencia artificial y oportunidades para emprender - Trome.com",
@@ -378,14 +378,6 @@
         "publishedAt": "2026-12-24T17:21:00.000Z"
       },
       {
-        "title": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian - Serperuano",
-        "summary": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian &nbsp;&nbsp; Serperuano",
-        "source": "Serperuano",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVXFHWVhFem52R0ZmdHB2WURBOTVaNVBPZWZBYVF2RHpxamdyZnpOWVBPLTZnYWgzVk1nWGZBM203S2lnM056U1dwTk83UTk5Z01Rc01WZGIzME54enJrRy01bm1TYnNDdEttRlpMTzdkdC1rMWFTUnZOVTJFRE15SlIzVGpUYnp1ei0wcmpYRmJQUy1SZDNiT3pMNG5INUF6OWNtRm14REhFQVd6WmVaT3FZRzBIUVNKclpJUkZ4a1hTU1VrU3RBNXhNQXg5SlRaaWpPYWx6V0lFLWVOdmFPcVVR?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-24T14:20:58.000Z"
-      },
-      {
         "title": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 - El Peruano",
         "summary": "Inteligencia artificial en Perú: cuatro tendencias para las empresas en 2027 &nbsp;&nbsp; El Peruano",
         "source": "El Peruano",
@@ -408,6 +400,14 @@
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNTNuNmtNODJfS2ttTkh3bUpJbkp2clBXX0M3Y3dYUVRsQW5BUlNzMGIwUGRLSlUzelpQdnltZEhSbFhVR2h2N2pCV1IySEx2S0MzY0F4WGlYTUpMZVdqenVXZUM4SVRCNDdxU2Z0dTZYZktwRkFGQzNWektIcTRmaEZ2Zmx5RU1vR3NPQU56N2ctbDhtMDZma3NDOGl1YnVJcVJmTXBhbEx3TmIwQUd2bXNKSXNrUmx0TEFRcXREQWFETk5kenp6WV8tQnVoaFlC?oc=5",
         "image": "",
         "publishedAt": "2026-12-21T16:00:46.000Z"
+      },
+      {
+        "title": "Inteligencia artificial: ¿por qué fracasan los proyectos de IA en las empresas? - El Peruano",
+        "summary": "Inteligencia artificial: ¿por qué fracasan los proyectos de IA en las empresas? &nbsp;&nbsp; El Peruano",
+        "source": "El Peruano",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0NKaXBiSmJRMUtXMDhyWFRGRW10SjhJS1BiMzVpY3YzTHNnRkkwckN1bFFvOThJUkFuSWYxaHJYTnZBS3l0NVhZSUlkQUdiSFFlb1VzSHcxWjlrM25lekw1Z21MbXBBWGM0X3d4WkJUcy13NlY0bFJyWVZncFlUV05nZVVkM2ktUFBIdWRFYVlpYkNPc0NhUjVuZWZfT3RyNDgtVGE0TnpIUS15eTBJZlFR?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-21T12:38:00.000Z"
       }
     ],
     "tendencias": [
