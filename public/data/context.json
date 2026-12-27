@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T21:43:56.027Z",
+  "generatedAt": "2026-12-27T01:27:48.484Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -82,6 +82,14 @@
     ],
     "economia": [
       {
+        "title": "Traslado de feriados al lunes afectará a un grupo de trabajadores, ¿a quiénes?",
+        "summary": "Hasta un total de seis feriados al año podrían trasladarse a los lunes, según el proyecto de ley presentado por el Gobierno.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/management-empleo/traslado-de-feriados-al-lunes-afectara-a-un-grupo-de-trabajadores-a-quienes-noticia/",
+        "image": "https://gestion.pe/resizer/v2/5OGJXIOJH5C2DJ5WLVYYQTEADU.jpg?auth=ce390d4f4dfd5381374d21cc587ff873dccb48273eb39777b0e0d2519f3f0e35&smart=true&width=1169&height=664",
+        "publishedAt": "2026-12-26T22:54:00.000Z"
+      },
+      {
         "title": "El Niño: 65% de ejecutivos registra impacto sobre operaciones, ¿cuál es el principal golpe?",
         "summary": "El enfriamiento de la economía peruana asociado al FEN que se anticipaba desde la consultora ya comenzó y, al cierre del año, las diferencias en el desempeño económico entre sectores, niveles socioeconómicos y regiones se están acentuando.",
         "source": "Gestión",
@@ -128,14 +136,6 @@
         "url": "https://gestion.pe/economia/alpacas-de-peru-de-la-aristocracia-a-star-wars-la-travesia-economica-de-este-camelido-noticia/",
         "image": "https://gestion.pe/resizer/v2/CA25UDIE3JFMRLPOSBW5TG2ZWY.jpg?auth=0ad97dea07f9503d35da67992f72ba4b85ee0d94b987046fed3f4e1da1ac50c5&smart=true&width=5380&height=3586",
         "publishedAt": "2026-12-26T19:46:00.000Z"
-      },
-      {
-        "title": "Fiestas de Año Nuevo en departamentos: ¿puede la junta de propietarios prohibirlas?",
-        "summary": "Conozca si la junta de propietarios puede prohibir fiestas de Año Nuevo, restringir el ingreso de invitados, establecer horarios e imponer multas.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/ano-nuevo-en-departamentos-puede-la-junta-de-propietarios-prohibir-fiestas-o-limitarlas-en-edificios-noticia/",
-        "image": "https://gestion.pe/resizer/v2/3TEAHMPVUFGGVO57JTT3OJGC5Y.png?auth=dae7b3fe0d29f8b5b37766676c7efb00cf3e0e6db8fbe4f999599581029b4e15&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-26T18:54:00.000Z"
       },
       {
         "title": "El Niño pone a prueba acceso a bebidas: bodegas esperan incluso más de una semana por pedidos",
@@ -312,14 +312,6 @@
         "publishedAt": "2026-11-18T08:00:00.000Z"
       },
       {
-        "title": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú - Diario Correo",
-        "summary": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú &nbsp;&nbsp; Diario Correo",
-        "source": "Diario Correo",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0poQURJU3pFU1hEWkgyeWljNzJrZGJvNXRZaExvaDZtbHVJdi0zRnJSSFBVV0tIakRhdWkxbWdBTTRWZklrVzRDd2x4VjR4MjRPb2xPVDExNGhCYmhKSWYyQzRERV9PR0h5UlM0X0k4YXhtYUFLMTYzbC1EX3lCUUtiTnN1c2xiMXBmVU93ZHZRSkZvN2NFUHcyU1E0TFAyUXZ3R1lrWk5lTkk4TWs4REhhdFFyNlNEZEJ2MEFDQl_SAdQBQVVfeXFMTkpZTkpPS1J5VkZXRW1MMHpxZFNfSXBfZ3RHM01Ld242bE9ZQnZiQ2FmTVVnVmtQcF9haG42R2dhM011a0tpVlFiUnYzcVpLa0FManVDOVhXd0VrUVdDMnFHZXpuamJQcUNKMUxFVmVxUkpycEx5YzlXX0FSLWJUSXVYakpCMjBWQVMyZXVOaU5BYlpvTF9TajB0MFBySTE1UmVmMFpvUEtxOWQ4MnZuQjd1U2lhZTdUbFVTbVJvaWhHclNmMkhrbGhnVlpReGpjTG9NcE4?oc=5",
-        "image": "",
-        "publishedAt": "2026-11-17T08:00:00.000Z"
-      },
-      {
         "title": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático - Business Empresarial",
         "summary": "INIA llevará innovación tecnológica a regiones del norte y sur del Perú para enfrentar el cambio climático &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
@@ -342,9 +334,25 @@
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
         "image": "",
         "publishedAt": "2026-10-16T07:00:00.000Z"
+      },
+      {
+        "title": "Escolares crean prototipos con ABB y Junior Achievement Perú - Revista ProActivo",
+        "summary": "Escolares crean prototipos con ABB y Junior Achievement Perú &nbsp;&nbsp; Revista ProActivo",
+        "source": "Revista ProActivo",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFpsckRsTVE5YXZPTVZJVnR3djRPeUhnSDdRVU9ubHhzNDJPbEpiU2FNbkpNMlp6VVZKMXQyYjY5akxxRnRRNlJMVE5SVENyQ1QxWFdndzJJNGREVHR3LWlwWTZyTkFwRDFwZFpXT0NsOEtGUW85SW5nNzhvZmZ2YzNjRkd4eTZMYnVRT3pXZw?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-16T07:00:00.000Z"
       }
     ],
     "ia": [
+      {
+        "title": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos - El Comercio Perú",
+        "summary": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos &nbsp;&nbsp; El Comercio Perú",
+        "source": "El Comercio Perú",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOEVPWjVCSjBKS1dSdkNWZVgyWF9DeXlrSDh0OVJQUk1hdkJUYVJNVW5weGNISnhTOUlFSDlVWURfZFRHbkJISXQ3YlVyTlhrQXBESXJueXV2MFBVT3J0Unh1dzlZMDBLeUN0TDl3NFBVQXVEWWJqdERmV0k0YjVrSkdZN2VEc2NjZVFqM3FLOXZmS1ZSWC1NNW96Vl9PaWw2ZW4tRG85ZGVIbmJpLUV0eDRXVGJhSVhjZTBEUGZtTm1sZWhscVZjR05wMktZb3JBWUpTXzVEQ3pFMC1zUlpV0gHzAUFVX3lxTE5FdnlNMXpNNE1jeW42MFItU3lRdTFkRjdCZHFjZ3ZONnpHWDFVQmJiM1hFcUttWEdtUUhubDNvbUduRS1vR2VyR1pKWnRsa2FsWFB3M0FZZ3RlTWhEZDJ6VXhXT0ZKQ1hEYWMxNHhHQVB1eTBqNmNSZzREelRMUnN0Mm9rOHJqTkZoaHhObmJ2TjJuaEpPSWhUZ2NkUmFZb2pxUnU3Z3JDUzF4NmM1X19Fb3U2U0ROODdQejhhNXZYVEJTVzcydnB2aTNpNlM5dWQ1MlRvb2FNNzdDVVphWjJTOGs4U0ZOVTFscXV3RENfd0tRbw?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-26T18:40:54.000Z"
+      },
       {
         "title": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales - El Comercio Perú",
         "summary": "La tecnología en el 2027 y un reto para la inteligencia artificial: resolver problemas reales &nbsp;&nbsp; El Comercio Perú",
@@ -360,14 +368,6 @@
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkJnVjJOTUFJNFpXdzBsODUtbVRKTW81bjBEM2w2N2lSU0s3N0F6N0Q0d1ZnR214c2xsNEw5UlBiaFFiUHBfRlBvd1FFTXc0ZU1CcHRPZkozTlFUeTZrd0I1TjB3VGZVRF9JbjdZclVfOUdBRUpaZmdCb0lxV2tVbGhwRzlmaUlYSHdPZFU1TkJ0ZFQxd3NuNWtnZmIwRTAzRjhqNnYtZkZLRUZLMG9ZbEdXWHNNaWxjMzc5cjFib2RDZXJa?oc=5",
         "image": "",
         "publishedAt": "2026-12-26T14:40:43.000Z"
-      },
-      {
-        "title": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos - El Comercio Perú",
-        "summary": "¿Qué nos espera con la IA en el 2027? De asistentes a sistemas que toman decisiones solas: el análisis de tres expertos peruanos &nbsp;&nbsp; El Comercio Perú",
-        "source": "El Comercio Perú",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOEVPWjVCSjBKS1dSdkNWZVgyWF9DeXlrSDh0OVJQUk1hdkJUYVJNVW5weGNISnhTOUlFSDlVWURfZFRHbkJISXQ3YlVyTlhrQXBESXJueXV2MFBVT3J0Unh1dzlZMDBLeUN0TDl3NFBVQXVEWWJqdERmV0k0YjVrSkdZN2VEc2NjZVFqM3FLOXZmS1ZSWC1NNW96Vl9PaWw2ZW4tRG85ZGVIbmJpLUV0eDRXVGJhSVhjZTBEUGZtTm1sZWhscVZjR05wMktZb3JBWUpTXzVEQ3pFMC1zUlpV0gHzAUFVX3lxTE5FdnlNMXpNNE1jeW42MFItU3lRdTFkRjdCZHFjZ3ZONnpHWDFVQmJiM1hFcUttWEdtUUhubDNvbUduRS1vR2VyR1pKWnRsa2FsWFB3M0FZZ3RlTWhEZDJ6VXhXT0ZKQ1hEYWMxNHhHQVB1eTBqNmNSZzREelRMUnN0Mm9rOHJqTkZoaHhObmJ2TjJuaEpPSWhUZ2NkUmFZb2pxUnU3Z3JDUzF4NmM1X19Fb3U2U0ROODdQejhhNXZYVEJTVzcydnB2aTNpNlM5dWQ1MlRvb2FNNzdDVVphWjJTOGs4U0ZOVTFscXV3RENfd0tRbw?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-26T11:44:31.000Z"
       },
       {
         "title": "El 68 % de las instituciones financieras ya usa agentes de IA para evaluar créditos, según estudio global de Experian - Serperuano",
