@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T22:01:45.467Z",
+  "generatedAt": "2026-12-31T02:36:08.405Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,20 +24,12 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "“El desplazamiento de [Heber] López constituyó una fuga”: Juez Checkley advierte que Fiscalía no calificó penalmente huida de diputado",
-        "summary": "Magistrado del Juzgado de Supremo de Investigación Preparatoria asegura que subsisten aspectos “de relevancia penal” que “no fueron objeto de una evaluación jurídica”.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/el-desplazamiento-de-lopez-constituyo-una-fuga-juez-juan-carlos-checkley-advierte-que-fiscalia-no-califico-penalmente-huida-del-legislador-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/7SOUWSMHTRG23NAACENSRNPBCU.jpg?auth=f77535a86ee65727e5e4a304dd79a99d9a4fcab55e2e7be7b13404770cee7345&smart=true&width=1200&height=647",
-        "publishedAt": "2026-12-30T20:39:00.000Z"
-      },
-      {
         "title": "Gobierno busca ampliar plazo de detención para extranjeros con antecedentes: esto es todo lo que se sabe",
         "summary": "Dentro del marco de la delegación de facultades, el gobierno busca ampliar a ocho días el plazo de detención temporal de extranjeros en situación irregular en el país. La medida, según refirieron fuentes cercanas al Ejecutivo, permitirá a la Policía Nacional y a los órganos de inteligencia determinar si la persona apre",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/gobierno-busca-ampliar-a-ocho-dias-plazo-de-detencion-para-extranjeros-con-antecedentes-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/DEOMCM454NAULDLDL5YSZCQ25E.jpeg?auth=bed99240c8e162cbc368f72c1bcd7ed3830fd4f3162685d7d5c6abc67c91b96b&smart=true&width=1152&height=864",
-        "publishedAt": "2026-12-30T19:16:00.000Z"
+        "publishedAt": "2026-12-31T01:34:13.000Z"
       },
       {
         "title": "Nuevo jefe de la ONPE: Expertos responden ¿qué cambios necesita el organismo electoral tras las fallas del 12 de abril?",
@@ -45,7 +37,31 @@
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/actualidad/nuevo-jefe-de-la-onpe-que-cambios-necesita-el-organismo-electoral-tras-las-fallas-del-12-de-abril-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/27KKTAQ6XFDWBFHPM57PLJLY5I.jpg?auth=7d89612ef8049def37daf0e0117c4535695e32adaac00e338023c08d9b611ffd&smart=true&width=1280&height=853",
-        "publishedAt": "2026-12-30T19:15:00.000Z"
+        "publishedAt": "2026-12-31T01:33:40.000Z"
+      },
+      {
+        "title": "Presidente de la Cámara de Diputados exhorta al Gobierno a adoptar siete medidas ante emergencia por fenómeno de El Niño",
+        "summary": "El presidente de la Cámara de Diputados, Óscar Reto Otero, planteó siete medidas al Ejecutivo para atender la emergencia por el fenómeno de El Niño. Entre sus propuestas figuran acciones para asistir a los damnificados, mejorar los pronósticos climáticos y prevenir incidentes en las carreteras.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/congreso/presidente-de-la-camara-de-diputados-exhorta-al-gobierno-a-adoptar-siete-medidas-ante-emergencia-por-fenomeno-de-el-nino-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/ELXS4CXLFRFGZG6LFIJJUPGYNU.jpg?auth=677604ddf5bfec662b8ea70be04cf297ffdb642510024c3b929aa68a8c8fd344&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-31T01:13:45.000Z"
+      },
+      {
+        "title": "Ministerio de Educación le retira las palmas magisteriales a condenado expresidente Martín Vizcarra",
+        "summary": "El Ministerio de Educación (Minedu), a cargo de José Antonio Chang, decidió retirarle las palmas magisteriales al expresidente Martín Vizcarra, reconocimiento que le fue otorgado en calidad de amauta en el 2014 por los resultados que tuvo su administración en el gobierno regional de Moquegua (2011-2014) en el sector.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/WLIAUYIUNJAT5DH623MT46H5LM.jpg?auth=851e1eb3de4285aee331dba034a69a038ae2669bfdf8286e0e0e96e0fb45c4d3&smart=true&width=1600&height=1067",
+        "publishedAt": "2026-12-31T00:32:13.000Z"
+      },
+      {
+        "title": "“El desplazamiento de [Heber] López constituyó una fuga”: Juez Checkley advierte que Fiscalía no calificó penalmente huida de diputado",
+        "summary": "Magistrado del Juzgado de Supremo de Investigación Preparatoria asegura que subsisten aspectos “de relevancia penal” que “no fueron objeto de una evaluación jurídica”.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/el-desplazamiento-de-lopez-constituyo-una-fuga-juez-juan-carlos-checkley-advierte-que-fiscalia-no-califico-penalmente-huida-del-legislador-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/7SOUWSMHTRG23NAACENSRNPBCU.jpg?auth=f77535a86ee65727e5e4a304dd79a99d9a4fcab55e2e7be7b13404770cee7345&smart=true&width=1200&height=647",
+        "publishedAt": "2026-12-30T20:39:00.000Z"
       },
       {
         "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
@@ -62,64 +78,16 @@
         "url": "https://elcomercio.pe/opinion/columnistas/semana-de-relajo-por-martin-hidalgo-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/W4ZKNE6EZVDMTFRF2OT7B6LU2M.jpg?auth=e8b9e92852d0a9765c63ad6b38fdfb55897dd779ff1472f2b79878c3ab4a96a7&smart=true&width=1202&height=648",
         "publishedAt": "2026-12-30T17:40:26.000Z"
-      },
-      {
-        "title": "Canciller Carlos Espá viajará a Brasil para ceremonia de toma de posesión de Lula da Silva",
-        "summary": "",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/internacional/canciller-carlos-espa-viajara-a-brasil-para-ceremonia-de-toma-de-posesion-de-lula-da-silva-ultimas-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/QRUSBJBDPFCPLOCRZQKSPO4GIU.png?auth=11e80224bdd3f7666d753ed3f5c035410c0209b9b281dc2d05d22542675a5741&smart=true&width=1200&height=800",
-        "publishedAt": "2026-12-30T17:15:22.000Z"
-      },
-      {
-        "title": "Escenario político 2027: Estos son los casi 40 partidos perderían la inscripción y los 20 que mantienen vigencia",
-        "summary": "Especialista José Tello advierte que podemos volver a escenas del pasado de ver a agrupaciones ofrecer productos a cambio de firmas, o que se podrán ver casos de compras de membretes legales vigentes.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/partidos/escenario-politico-2027-estos-son-los-casi-40-partidos-perderian-la-inscripcion-y-los-20-que-mantienen-vigencia-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/NJIDGTA5WRHPVJBVZ7AWEGP7OA.jpeg?auth=4547565fe3638816d920421505510e317055c7ea36c333e749d128cc36b7bf61&smart=true&width=1248&height=831",
-        "publishedAt": "2026-12-30T17:15:01.000Z"
       }
     ],
     "economia": [
       {
-        "title": "Bono Moto 200: ¿cómo saber si eres beneficiario y dónde consultar con tu DNI?",
-        "summary": "El Gobierno inició la entrega del bono extraordinario de S/ 200 para los conductores de motocicletas, mototaxis y trimotos de tres regiones del país.",
+        "title": "Empresa que opera sedes de los Panamericanos busca crecer en colegios, hospitales y minería",
+        "summary": "Equans busca ampliar su negocio de mantenimiento de infraestructura en Perú y apunta a nuevos mercados como colegios, hospitales y minería.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/bono-moto-200-como-saber-si-eres-beneficiario-y-donde-consultar-con-tu-dni-noticia/",
-        "image": "https://gestion.pe/resizer/v2/MQLOTI7I6REFRC3BGNWTG7EH6Y.webp?auth=7e39028f6c444a533b60cf53bfafb1b1a28a8ff4fe0b3cedb68d2e0db22b8ab7&smart=true&width=1800&height=1200",
-        "publishedAt": "2026-12-30T21:25:36.000Z"
-      },
-      {
-        "title": "Latam suspenderá ruta Lima-Rosario: ¿cuántos destinos al exterior ha retirado desde Perú?",
-        "summary": "A horas de terminar el 2026, Latam Airlines Perú anunció que dejará de operar la ruta aérea entre Lima y Rosario (Argentina) a partir del 2 de mayo de 2027, como parte de una revisión de su red de destinos y ante el desempeño comercial registrado en este servicio. ¿A qué responde esta decisión?",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/latam-suspendera-vuelos-entre-lima-y-rosario-desde-mayo-de-2027-noticia/",
-        "image": "https://gestion.pe/resizer/v2/EVZZZSMN6JAMLE4FUF6NQ3REXU.jpg?auth=100f449e6bb6a5da115a2b30478605a3f8bd9a9b7e4f37fbf08d3aef03c95753&smart=true&width=1200&height=825",
-        "publishedAt": "2026-12-30T21:24:00.000Z"
-      },
-      {
-        "title": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-        "summary": "Las empresas privadas en Perú multiplicaron por 2.4 la exigencia de conocimientos en inteligencia artificial en sus ofertas laborales durante 2026.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/ia-y-empleo-en-peru-avisos-que-exigen-competencias-en-inteligencia-artificial-se-triplican-y-estas-areas-son-la-clave-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2AVKQH3NYRB3RCV7MZD2DTQWP4.jpg?auth=f5edb8ae25e916e23c7996de13e2a22a9dad69ded9bb7ab26d3c687e05a3ec93&smart=true&width=6016&height=4016",
-        "publishedAt": "2026-12-30T21:22:23.000Z"
-      },
-      {
-        "title": "Aeropuerto Jorge Chávez: cuestionan reciente alza de tarifas, ¿qué responde Ositrán?",
-        "summary": "El Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público (Ositrán) publicó el último 26 de diciembre un ajuste a las tarifas del Aeropuerto Internacional Jorge Chávez (AIJCH) desde el 2027.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/aeropuerto-internacional-jorge-chavez-aerolineas-y-ccl-cuestionan-reciente-alza-de-tarifas-que-responde-ositran-noticia/",
-        "image": "https://gestion.pe/resizer/v2/RB2J6G76YRCN7B4YYOVDZR55DI.jpeg?auth=f16a958686b0806354577b3ec7d5a55f4ada25cdbbed7e4c011bafc6e73cac73&smart=true&width=1280&height=853",
-        "publishedAt": "2026-12-30T21:19:00.000Z"
-      },
-      {
-        "title": "Perú no superará cifra de turistas internacionales prepandemia, según el IPE: las razones",
-        "summary": "Turismo receptivo: Llegada de visitantes internacionales cerraría sin avances en 2026, estima el IPE.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/peru-no-superara-cifra-de-turistas-internacionales-prepandemia-segun-el-ipe-noticia/",
-        "image": "https://gestion.pe/resizer/v2/62OGOGBX4NC67IG2GUWKH5BUPQ.jpg?auth=71447dbc0784c812e476264ae3ec6179abc7e2d5ee5a848a673f4efb49fc0302&smart=true&width=533&height=356",
-        "publishedAt": "2026-12-30T20:36:05.000Z"
+        "url": "https://gestion.pe/economia/empresas/tras-los-panamericanos-equans-busca-crecer-en-colegios-hospitales-y-mineria-noticia/",
+        "image": "https://gestion.pe/resizer/v2/QIQO2D64XBAU5L6PKDJOWUVBLY.png?auth=a409b6b30c96883db5847de81bb407db1a46d4908e367b07d1232af4568687e1&smart=true&width=640&height=427",
+        "publishedAt": "2026-12-31T02:30:00.000Z"
       },
       {
         "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
@@ -127,23 +95,55 @@
         "source": "Gestión",
         "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
         "image": "https://gestion.pe/resizer/v2/FNF6BV2WMFH2DKB42VU7GZETGQ.png?auth=844fe63430a4ba0c22493471f0a76279799f2d66d376c4b298846fe8f0b00114&smart=true&width=1672&height=941",
-        "publishedAt": "2026-12-30T20:19:15.000Z"
+        "publishedAt": "2026-12-31T02:15:00.000Z"
       },
       {
-        "title": "Lluvias por “El Niño” despiertan la alerta en Gamarra, Mesa Redonda y Jirón de la Unión",
-        "summary": "Las lluvias empiezan a poner a prueba la infraestructura de algunos de los principales conglomerados comerciales de Lima. En Mesa Redonda, la afluencia de compradores ya habría caído alrededor de 20%, mientras que en el Jirón de la Unión se reportaron locales afectados por filtraciones e inundaciones. En Gamarra, los e",
+        "title": "Corte de EE.UU. autoriza distribuir US$ 150 mlls. a 1,387 peruanos que demandaron a Doe Run",
+        "summary": "Una corte federal de Estados Unidos autorizó la distribución de US$ 150 millones entre 1,387 demandantes peruanos de La Oroya, quienes llevaron a juicio a Doe Run Resources, compañía minera y metalúrgica estadounidense, su matriz The Renco Group y el empresario Ira Rennert por daños a la salud que atribuyeron a la expo",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/empresas/impacto-de-el-nino-lluvias-ponen-en-alerta-a-gamarra-mesa-redonda-y-jiron-de-la-union-por-perdidas-millonarias-noticia/",
-        "image": "https://gestion.pe/resizer/v2/2S4BMBTQBRBL7CT2IPPPRZBF7A.jpeg?auth=e43197b1f8fba3cfba3011e5c1283dd0078bdb0e83941bf28e83dec4a9dcc080&smart=true&width=1280&height=853",
-        "publishedAt": "2026-12-30T19:57:00.000Z"
+        "url": "https://gestion.pe/economia/empresas/corte-de-eeuu-autoriza-distribuir-us-150-millones-a-1387-peruanos-que-demandaron-a-doe-run-resources-por-intoxicacion-con-plomo-en-la-oroya-noticia/",
+        "image": "https://gestion.pe/resizer/v2/HG3CJYL4BVB7LNRYT6ZKYBKLAY.jpg?auth=89fad18ceda09dfcf9e6ad21b1a50becd6ef77af3da7e96397903b6be9eba6a0&smart=true&width=1200&height=800",
+        "publishedAt": "2026-12-31T02:00:00.000Z"
       },
       {
-        "title": "El Niño pondrá a prueba la resiliencia financiera de agroexportadores de palta en 2027",
-        "summary": "“El FEN, de magnitud extraordinaria, será uno de los principales factores de riesgo para la industria agroexportadora de palta peruana en el 2027″, advirtió Moody's Local en un reciente comunicado.",
+        "title": "El Niño cambiaría la demanda de ejecutivos en 2027: ¿qué sectores contratarán más y menos?",
+        "summary": "Un estudio de Ronald Career revela que el 87.5% de los ejecutivos encuestados prevé algún impacto del fenómeno El Niño en la generación de empleo. Sin embargo, minería, energía, infraestructura y construcción concentrarían las mayores oportunidades de contratación durante 2027.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/el-nino-pondra-a-prueba-la-resiliencia-financiera-de-agroexportadores-de-palta-en-2027-segun-moodys-noticia/",
-        "image": "https://gestion.pe/resizer/v2/YPUQOMIESFHCRGR6VSV6WI3SEU.jpg?auth=4493676a4bbe84d80519b9c9e967884715065537c9ca622543557d349f5c3791&smart=true&width=8192&height=5464",
-        "publishedAt": "2026-12-30T19:49:28.000Z"
+        "url": "https://gestion.pe/economia/empresas/el-nino-y-empleo-ejecutivo-que-sectores-contrataran-mas-personal-en-peru-durante-2027-noticia/",
+        "image": "https://gestion.pe/resizer/v2/IQLSMVI52JGATGGYI4RU5DLIAA.jpg?auth=f19f4404a4b5aede431571187666753f52d2c72388826af556d772a3cbc48d31&smart=true&width=1200&height=675",
+        "publishedAt": "2026-12-31T01:45:00.000Z"
+      },
+      {
+        "title": "Construcción 2027: este grupo moverá la aguja en el norte y un proyecto lo “acompañará”",
+        "summary": "La construcción peruana afrontaría el 2027 con perspectivas positivas, pero a menor velocidad. Estas son las estimaciones de crecimiento para el sector y sus protagonistas.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/construccion-2027-en-peru-este-grupo-movera-la-aguja-en-el-norte-y-un-proyecto-lo-acompanara-noticia/",
+        "image": "https://gestion.pe/resizer/v2/LIYV2P7ILVFXJNXZR6L4JHOQMY.png?auth=6ce7845fe4f97b75d4754a96a93c871327bc2ceefed522e876427084dbd78b35&smart=true&width=1512&height=1040",
+        "publishedAt": "2026-12-31T01:18:56.000Z"
+      },
+      {
+        "title": "Junta de propietarios vs. asociación de consumidores: ¿cuál puede denunciar a inmobiliarias?",
+        "summary": "Indecopi delimita las facultades de las asociaciones de consumidores frente a las inmobiliarias. Conozca qué derechos conservan los propietarios.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/junta-de-propietarios-vs-asociacion-de-consumidores-cual-puede-denunciar-a-inmobiliarias-por-defectos-en-las-areas-comunes-y-mas-indecopi-responde-noticia/",
+        "image": "https://gestion.pe/resizer/v2/UN4V6NVR4VFQPPWFCOAMTNY7F4.png?auth=2afe34db12db183ef0d55454871cad1bb2b28ff15f9ca268387aba60aa8abf37&smart=true&width=1672&height=941",
+        "publishedAt": "2026-12-31T01:18:33.000Z"
+      },
+      {
+        "title": "Construcción informal “impulsó” gran parte de ingresos por ventas de materiales en 2026",
+        "summary": "En el último semestre, Capeco informó que tanto los insumos de construcción como el precio final de las viviendas aumentaron un 3.8%, lo que habría presionado la comercialización de inmuebles formales.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/construccion-informal-en-peru-impulso-gran-parte-de-ingresos-por-ventas-de-materiales-en-2026-noticia/",
+        "image": "https://gestion.pe/resizer/v2/KD44IL4CCJFU7DKI4RNT3NQJ2M.jpg?auth=b31a91d90b98bde4214c54bedf376de0a0ed251bca5bbfacb1daf2bc5febb210&smart=true&width=1200&height=900",
+        "publishedAt": "2026-12-31T01:18:09.000Z"
+      },
+      {
+        "title": "Más de 30 alertas por vías bloqueadas, mientras camiones pierden US$ 1 millón al día",
+        "summary": "Varias vías permanecen restringidas por fenómenos climáticos, lo cual puede afectar la producción y generar presiones sobre los precios de los alimentos.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/lluvias-y-huaicos-por-el-nino-mas-de-30-alertas-por-vias-bloqueadas-mientras-camiones-pierden-us-1-millon-al-dia-noticia/",
+        "image": "https://gestion.pe/resizer/v2/SRNKPL2JFJBK3JXHIBBN3FKPGM.jpg?auth=4d9f3f8cfd7e41aef28a189799c90eac3ed4dbbfaf91895de50bf5e4c0f341b8&smart=true&width=1200&height=717",
+        "publishedAt": "2026-12-31T01:10:00.000Z"
       }
     ],
     "sociedad": [
@@ -188,6 +188,14 @@
         "publishedAt": "2026-11-21T08:00:00.000Z"
       },
       {
+        "title": "Gobierno aprueba Política General 2026-2031 para recuperar la seguridad y destrabar el crecimiento - tvperu.gob.pe",
+        "summary": "Gobierno aprueba Política General 2026-2031 para recuperar la seguridad y destrabar el crecimiento &nbsp;&nbsp; tvperu.gob.pe",
+        "source": "tvperu.gob.pe",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFhmTkxTV0lrX043M2FjQ2pwU25kVzJVNWZaYVlacVhCcVdYcVpwdGMyd1dRN19td1dKRDVhRU1WZUlBWHdZRTItTWFmNHRVdFlrTHJQZXgyNy1nVUFIcU5vZ2REZWpaVi1iemd0M2RhS0c4N3d6bUtKSXc4X2F3c2xSX2hWUVlON2JUNVJ0Ry1Lci1YZllXRTF4cXJuV3dnaHZORE93NXZma3oxbjVhaHZ4aE9jVW5mWkt3eDlaYlBaZC0taVQyTzJNMkVuU0tOR3dBWHF6T0ZPZw?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-12T16:22:08.000Z"
+      },
+      {
         "title": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN - La República",
         "summary": "Gobierno pide crédito suplementario por S/8.228 millones: aviones caza, pensiones, seguridad, salud y FEN &nbsp;&nbsp; La República",
         "source": "La República",
@@ -202,17 +210,74 @@
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2x4NndiTVA4bUlRNXVjbHlRQVhsZmF6ZVlNTDQ3eFlzLUd1YTFGTDllMFlSOG1kdlllNFFDM3ltcThJbXJVbXJlVWV1amhzV05CTzZTcmxkczg3TlY1bW5JLUVWWVR0UktOWVp0dTcwR3hHSkxBWVFnbC1iTmJ2MlQzcjRJZjBfQkZ5RS12Qm9hVWdQNU4ydExiU2huSDIxVmlYb3BlUjVOZkg3YXhHTVBBQzV2WU1SRmlGbzZnN3l1Y0tPTDdCU0w0S2FxNDVFeGUtcnA4OXk2RlJ3NlVrX9IB-wFBVV95cUxQb3hrbHpSeVhpankxdWdERnpPNlpPOV9MS2ZPZjFKd0w0el9xS25jSld0akJJdkhiZ3BoNFVTME5fOHplb3ZnczdGNXVhSkkwSGhSSk9MZEM0N3lseVc3dVZvUjZRX3dnMUVKTGY4UlhaSk9sZERUMnkwSXo1MkpNdVd0T3ZoeVMxMTN2QVo1S2w1X3Vpa25GU1lEMmRTTHB0T2Y3dm9GUTZVMk9jNmR0UFdiNUVuYldpNEp6dFZoTFpIZVh3Yi1pQy0tWldDYldXbjlFWXlPM2JQVHVxTFZNOTczNzRaT1lHSDFoWUdySWtuR2lsM1FSRzVhOA?oc=5",
         "image": "",
         "publishedAt": "2026-09-21T07:00:00.000Z"
-      },
-      {
-        "title": "Minería ilegal: un tema de derechos humanos - ComexPerú",
-        "summary": "Minería ilegal: un tema de derechos humanos &nbsp;&nbsp; ComexPerú",
-        "source": "ComexPerú",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTG9xVGxWRmg2R1BwNlFscFlBM0lfZGlSRzZpXy1BVHF4UHNseS1GYlA4Y3VNOFJ3NGo0VXFYNnZTZGl3NUliQUdJMmVNQkRta25zWFA3UmNBNHI4TXF0UEx2Y2hNYlNPVFl4Q1pQbEN2cHhmUzAzUlB1MklNTGhZUHBZSkRUQ0k?oc=5",
-        "image": "",
-        "publishedAt": "2026-09-18T07:00:00.000Z"
       }
     ],
-    "negocios": [],
+    "negocios": [
+      {
+        "title": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores - Business Empresarial",
+        "summary": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores &nbsp;&nbsp; Business Empresarial",
+        "source": "Business Empresarial",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSXBYUVh3U0c0UUJYUEs4amNDR0hlZ0p1MUtnZ3Zwd0RaZE1tQ3dkU1hTYXZIaDhYM0tQTFlYNW95NHBGUEJxYmIxX05uWGwyRzZyYWZubEhwUVJqc1hyV1R3di1VNWVEWEhNUmF1M1hWbkMtX3FnampPaEFVZW9jTzM3WDZjTmNUQkxMMVBqUlY2WEYxYU42N0Q1NFFjLUpzZzZMazlDVGxwMVFxOHBYVGdwUUZybElzN2tubFBIdmQ4Y2VuMkdVYVNrNURBd3FfeldlNU9sRDFJMUJDQ0E?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-30T04:10:27.000Z"
+      },
+      {
+        "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
+        "summary": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios &nbsp;&nbsp; Gestión",
+        "source": "Gestión",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDFlVmlNcU9PdDBlZTJUZlIyenU0RTdxU2RvbGFNcDFIRFdzTUJYdnRwRHNNYlZpNWpEd2RHTE4tZ0hXTm04TXFvOFM4REdTWldCbWVmUGNGNzU3bmR0Q2JhLXo4ZkM3MFNYUFpvWTkyMlNIcXV5S3hUSHRCRlJWS09PRWdxdWplSld5cVNUcHY4bkhIRXNVeGxmSFliUFRrWDVWRnN4SFd6YWlZdzhzQkNRWVByMjRjTzh1djIweDNmb2R6akVpbkpaTQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-30T07:00:00.000Z"
+      },
+      {
+        "title": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre - Infobae",
+        "summary": "EE.UU. ofrece becas con todos los gastos pagados a emprendedores peruanos: postula hasta el 8 de noviembre &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzA2b01wR1BJaTJsN08xN2hEa3JtczFNOUlkQlZPNGZMNW41M3Q3THFJWjlyRlBwMWNna1NHZTg3UnZQTkJnMENlbEpsZkh2Z2VPR0JyWEZfN0JIYnVqLXlSR1BlX1VfeHZsVmc3NU9KN19UT3FERklkelhiOXFYaTBxZ1NTYjB5VmhIc0pmdTZXRnRuTjhfelZ3c1hKX1BqRG9zTTh2WHFBNVppSTEyWGRpZnlqY2I3VUhHR3cxa3o1a1dtMHJFeXVoRC1KaS1vSEMxdGxWQTBPTHY00gH3AUFVX3lxTE51TEhLQzhPbkVxUl9wVldwZXBISkx2aUdac2ZXbUlUUXZ0T2ZOek0tZ0l5WVdlMHgyQjZhTTZOdVFOTW1qLWpmVFVqdmplNUY1NzI4ZktTbDVmNXhzSGNqR0FaZXJOSEg1b211VlNkeThQR2Z6Uk1wcTJZaDRhZTZJckZRdUZhRWdKRjJJeHlmT2E4dUVsRTBWeGI5ajVyVzJDSzB4Ri1oWTBYQ0RGaTB6ZUdHeHJYWFRyNkdMMTdMY3hKa0xwbWFNaUxTdktGbjB4MmpzdnphaHpzelJHc2lPOFd5NXhKdjRla2pfbDh5YnpSMmlNcGM?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-28T07:00:00.000Z"
+      },
+      {
+        "title": "Egresados de Administración de Empresas ganan en el Perú Business Fest - Universidad de Piura - UDEP",
+        "summary": "Egresados de Administración de Empresas ganan en el Perú Business Fest &nbsp;&nbsp; Universidad de Piura - UDEP",
+        "source": "Universidad de Piura - UDEP",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHhKWlRtTHJpVWtMOU80RUxGNXl3UGJDMmI3QTd2dXBpbDduM29xSUVVd1l3cXFJMjI5N25Cc1JpLWhkSTFOYl9RRkdQNHpXeHVXX0VlU2RHZm9FYUcyWGtRNzM2Zm1ZTWFRa1Z4Tm5oT2VrNWp2TlY1NWQ4YlBrRkdsaV9CZjhpdF9Rd01HWjlKQ1czS0lib0ZZNW8zdzVXX1lnVi10U0RFQ1k?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-19T07:00:00.000Z"
+      },
+      {
+        "title": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio - Trome.com",
+        "summary": "Perú Business Fest 2026: cómo acceder a financiamiento, asesoría y tecnología para hacer crecer tu negocio &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORk04NFNkNFAzWTFTRTBmaXBPZ3VTY3pSelpWRjF0Rnh4Y3dJbDl2RVB2U05CSmdBcnJDdUE5U2tqVVpNQmxTMjJUbmNHdm1nem1EYUdMWlRvNEhGU2d0Q3lvUExOZ29CSVMyM01KSEwxak5GazBzekl2cTF5dXI5YmZ0RFFDWW1iOGgzaGUxaFVrQmM3RE9vWVQyOVRibDNvRHphYkpjVjNWWXpzS05VRnV2czExNXdoRTVaMlViWjJvMnJoRkNQTGRTbzQySjBLWXM0WVQ3al9xSkJrdU96OE9yVlQ0NVdfamZHUzc5cXluR0hfLWfSAYoCQVVfeXFMTlB6cm0wQnFpcnl6NTRqdS1hME1DV2lOSUsxSzYzWUV0LUxNU0NPZFJYTG1VdkVmTGxOd1FKaHlGTjctSnlKdWF1c1liZjdYdHJKeU0xZUhxYWY1Z3FoZTZQV2pxQ1Mwak0teXg4S3E4QW9LVkROdzg2cllCeWhoS1EyQzhjTDdvdEJTc2ZLVXpHUFZDQjc3ekYxUVQtcDYtd0wzRkpORnBoY0FoLVhhSVQ1SEdxWmtMbU5wdDR2aGd6T3pNaC1wUm5uX2hOa1dkeU1wejR0dWNwRm56eVcxS1g2bDdkeVFHZmRHRTFaR2dpMXMxc2M5SmU2aWFxbFRWMnZMeDdJTkxjdHc?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-13T07:00:00.000Z"
+      },
+      {
+        "title": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima - Latina Noticias",
+        "summary": "Perú Business Fest 2026: Cofide impulsa el ecosistema emprendedor y la inclusión financiera en Lima &nbsp;&nbsp; Latina Noticias",
+        "source": "Latina Noticias",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFJjYzhEVGVBdGJDdUdsaGMwa2FmT3RNeDdyanh2UVI5VG5Scko0ay0weGFwY1FnZGpPOGxOYTk5UXRFWHd2ZnRjWmJYOHRBTUdSWjd4TFdZenI4Nkd0ZEYtSW9yM3F3Vi1rRDV5MXZydW1nb2FnTVBac0lqWWRQbkFCX0RXUkczcFNoamtfWXFRVndkWDUwUDFQOHRVUWdDNVJTNGlwb1RSNDR0VUd6d29ScHh3R25MNEZraHl4alUzb0dXVFpxaXNGMThCV2dlQVh2WWpyY0FVbU9wb2c?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-13T07:00:00.000Z"
+      },
+      {
+        "title": "Perú emprende, pero le cuesta escalar: por qué pocas empresas logran dar el salto y crecer fuera del país - Infobae",
+        "summary": "Perú emprende, pero le cuesta escalar: por qué pocas empresas logran dar el salto y crecer fuera del país &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHllRDRMOGRoQzh2R0E1UEJ6VVBVWFlMOTVxM0dFQjdSblpNQ3NhQUkxQjB1TjRRV216UHFMbk42NVB6b2NMUnlJODZpX3lNWGdKRkd6bVZYbno1VnRqN250eXlYWXdSZDlrb3hDeENSRDVxdFdvcVVFZDhlNWZBUGRuUHNocnBkV1Q2OU1iem95SEZ6VFIzWHM0N2xvUk5jLWh0U2RSakhzcXhWWnhha3JINm5QYUg0cW1VYXVPWFg0bFZFTFlFaGlvOElnNlNRRTRMdmpaeEVFRkll0gH3AUFVX3lxTFB2U0JzMldwQ0NwalFlME5FSWZjRl85Y29ZQW5ZNmJBTWRCY2FFb193M1BUekd0RzE0MGkzeUgtaVpBUWFnSVVOR1FraEExNlFabTJuVWRnTWI2cy16ZEc1NV9XWG90WE9QZ29BTC1qVVJid01NN2lRSFdxUl9weDZvQmd6M3lWT3NNOGlQQ0ozYmZGRTdXdUFwYzhKUk1fQXJmRjNUTVNMV2stV0ROdmxUaTIyZ21mT21ISnZrc1RmWk51Qlh4YTFLbnhTMHd0NXRKMTE1dGVqeFBSUjVURGhENFB5cnozV25tYnp2enBULThQNlVhSWs?oc=5",
+        "image": "",
+        "publishedAt": "2026-10-09T07:00:00.000Z"
+      },
+      {
+        "title": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones - Radio Oxigeno",
+        "summary": "Perú Business Fest (PBF) 2026: Financiamiento, Tecnología, Gestión y Conexiones &nbsp;&nbsp; Radio Oxigeno",
+        "source": "Radio Oxigeno",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2QxaWkwV1dtOGpYZzJpNVF2UWNRZVRCeGpRSFZaQ1FuUVFsUmQ0N1MxTjlDclluNUJDc1hTODhKMTZURjd5STZTemFxRXhMSDNoUEd2U0x5VEFqNlFFQ2s4QkJfeVVzcjAtZWNLTWNPQmpsd2VyeDRlSkpCT3doQVlnc0ViYzVRUHJCUjZ3XzFMUEJSSVZYVmw5ZldhVGdaV2xTUEdZdzJUMFVnR21MaHVRQ2tSU1lCdnVVbm1Hc0x6U1U?oc=5",
+        "image": "",
+        "publishedAt": "2026-09-30T07:00:00.000Z"
+      }
+    ],
     "ideas": [
       {
         "title": "¿Cómo impulsa ABB la igualdad de oportunidades en el agro peruano? - (VIDEO) - Agraria.pe",
@@ -223,20 +288,20 @@
         "publishedAt": "2026-12-14T08:00:00.000Z"
       },
       {
+        "title": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional - Infobae",
+        "summary": "Plataforma educativa peruana que ha atendido a más de 100.000 estudiantes recibe reconocimiento internacional &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeW1vSVNBaWdzUHd5SnRmMEpQVzV1LTFoX2ZfNHBJTlBwQ1Jub1p6SThaWlg3TkZ2Y2dNTF8teGZVUjE1cThTQ1NMb2RKRW1PeFJobThROTFZRXVvcXd3TUJCTUN2Q0NIMTVZSFdzQUNDRkVmcFBHRW1pNlU4a1l5Mi10cUFudFZ2WlF0MmgtNjQ1cHFGLWF5ZG9ya2k1NU1MNWtYeWZ0TENLRGYxZVM1SUc3UmtlSm5mOFh3OUNnZEdBclFMNWpCS1NRTDRPbllhVG04OEgwRi1ZWEZMM25VelUxaWhWUHZIRExaTTR4SkhXd9IBjAJBVV95cUxPRG0xMkE0Nk9NcHJOaTZQWW1hSC1NaTRRUTYyUVF2T0I0XzdOcTBTb1RRdVNiMzlmMzJpcGpLX05tT0s0U3pnWXJuMHNRaEFiR2tpM0VPLUtjZWYzZHpzSEtfUF9GOEdrVGZzcGpURDRFR3JjOFdtN3ZHNjFwQTZyaUZLRFpJeFczXzV5cFdjYWhYT0c3ZjJuSEhsTXlGandxcVloYTJvWkhYWHA5b3JsSDRkYmpMejRRWGtPQlFZWEctZXFPX3FBbGlHZE5neXZuc1BmTDRGVUdjU2RHNkUyaWFKOUIwNnMyaWpTQmd4VzZ0bFhqT21ka1VwNzQ4ZHAycHBib1lGYXlwZm81?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
+      {
         "title": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica - La República",
         "summary": "Universidad Continental estrena “El sueño maker: creando contigo”, documental sobre proyectos de innovación tecnológica &nbsp;&nbsp; La República",
         "source": "La República",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXN3ck5mcUg4Q1d0bzMxX1I3Q3R6emRfeV9ZWE1GQjhsVEdwOTdCV1FQV0dER0RqXzJVdVFudzgzbHVGeUVHc1hiSm81blgzSjZYdnFoa0VhbktPVnNjZGtMcXh1akpqdElMRWIzMS1HLWZ0Ykt0UkJEZUNBXzAyYURxelJNOEo3UHN5dV93YTZmVzI4WDlWcV9jU09NY3ozdXF5QVhIVFcwcXRGN2ZGRTRmX3Z2MWpGaThMcdIBwgFBVV95cUxNYUhIQzdfN250Z09tMVhLVExueVA4RXlZZFlMR2hrLU5jSUlSZXZNMW8zRy1zOFZQYUVEMS1GVVhuT3Brdl9OTEE5cU91QjVDQm5lUEozeS00b3k1SkdBeDdQMkpDc1dOUkQyWXU3NHVKZUhwZVVWdWVTQm9kVlZQQXhZOXRkcktDSC03Ni1KaG1BRGx6NmtLRmhPSFpodUV3Xy1vTktiS3lURC1tclRubGN2TUR3Ti1IRlhxRUdpOHI1dw?oc=5",
         "image": "",
         "publishedAt": "2026-12-09T08:00:00.000Z"
-      },
-      {
-        "title": "Amazonía Futura reúne propuestas para impulsar el desarrollo económico y la conservación del bosque - Infobae",
-        "summary": "Amazonía Futura reúne propuestas para impulsar el desarrollo económico y la conservación del bosque &nbsp;&nbsp; Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPelFRYjVFaWJxZWhCbVI2enFIVUJaZ2ZENG9mSTdIdDlKa2U0aTNKWHY1VGdIVUFOWlllU25SX2poYjFjNFJUZEQwQkFfN2NrZGNvX2J5NllEOFZRbW1oUXYyZ25RMXRjY3VDTHJBMm9DY2NJaGEwRF8yU09yUnNQZmdoakZ1RXk3a1M0QUpoQk5nZkxhZVB1UHBNdkk4NEcwbTRIYzNaZHFFSmtfY1EwSTVtb3NxN1Q2YVp4dFdLSDlzTDl0TmlVVk9GNVR0R3ktSHJMUHJNNzY1RUdwRWNNcjQzVXQzZ9IBgAJBVV95cUxQYkdUV0ZHMlRwb0VFaGZ3OWFEQm0yRmN4NVBKbExDUFNibkcwWWFDR19pbnBsT1JGTkkwSDd3ZWRsYlN2VldCTFp4dllFNWQ2UVhta195cEJTa0NTMWVvV3BBckthS0FFZHRtLTBIZElETkZhcGxiaXhza216SFlhVW5JVnNLS3kxbHg3VFRJWXhDeDhXZ0wtLWdKNlJPaWQyZGgyRmNHdG5MTld3ekJpZXFxQjJzTktlVmJPZlJWTmpQT0tpR1JtazlNMjhqZFNQbVN5dHhUWlNZd3ZqUm5uTW42cjdzdUtJbGg5R2xhMWw4WVpoY2s0T0UzWTkxYUdM?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-07T08:00:00.000Z"
       },
       {
         "title": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 - Infobae",
@@ -305,6 +370,14 @@
         "publishedAt": "2026-12-30T00:07:32.000Z"
       },
       {
+        "title": "Centros de datos de IA buscan ahorrar energía en todo el edificio, según IDC - Serperuano",
+        "summary": "Centros de datos de IA buscan ahorrar energía en todo el edificio, según IDC &nbsp;&nbsp; Serperuano",
+        "source": "Serperuano",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYTJtNE95dUFmUmR3bTdvY3g1U2xaUHZtSmpYSmtSRm83T1VET0RFc29oVXhiZUpuWGRKWnZvZE1LY19ZMVJidDlTbkFzcUlmYVhUSDhjeHhqZzYtSU9LekIzNGxvZUdwZEllZXBOUE9JU0wyMnIzYnQ0Y2FEYzRxbVVoYXlGTHltRkJjUHJXX0N4WHNkekVtQ3JoNURJZmdXMEIxaXdwck96NUU?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-29T22:59:43.000Z"
+      },
+      {
         "title": "Tecnología e IA en el Perú 2026: lo que llegó y lo que viene en 2027 - Serperuano",
         "summary": "Tecnología e IA en el Perú 2026: lo que llegó y lo que viene en 2027 &nbsp;&nbsp; Serperuano",
         "source": "Serperuano",
@@ -335,14 +408,6 @@
         "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEMya2pBNmZlVk1FdDJrVUJ5M0lJTlM2VWFzNGxQcEszZzJ5ZXU4Ukp4MGJXWVBBT1VHalZBU21hcmgzbWdVbUgxaE1Nb1JacFVoNU1jd29IQW9fQXNGdXh0Rms0ZE5aSUdaRWxTOFBoVXVGSHZmVFlIT1ZpX0tucFRscU1wMlpLTEs1ME1BWEtYSjNEVHBKeGVTMGtldGdrZUJNeFVFbWJLWTN2SUgwTktLUFA1SWRFWTZMQVhmdnd3YUpseFYySGFmaVVMWHpsdTA4b1AyYU14bG93RUo4R2hiZmVXN3lzMGVwY0xqbzlHOEJzcnpoZVJZa29SNC1TTHBaY3ZEQk41eXc?oc=5",
         "image": "",
         "publishedAt": "2026-12-22T08:00:00.000Z"
-      },
-      {
-        "title": "Perú va quedando fuera de la revolución de la IA - Perú 21",
-        "summary": "Perú va quedando fuera de la revolución de la IA &nbsp;&nbsp; Perú 21",
-        "source": "Perú 21",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVlVSDFudWdMeXB3TkxZZTE1cnFpMmR4UjhpZXNOTVVpVi14bzhfU3RsTG5ZNFZYZ0RnVl94SWJGWnFRQXB1Q09kWU9MYW1TU09uYVEyVFZFNUdPYW5iY2pjdmtFUTIwa1YzNV9FczRZR3ZvYjZCYXktTThyTXBSbUJlRnNfampHNEtzcGZyX0s?oc=5",
-        "image": "",
-        "publishedAt": "2026-12-21T08:00:00.000Z"
       }
     ],
     "tendencias": [
@@ -411,7 +476,72 @@
         "publishedAt": "2026-09-10T07:00:00.000Z"
       }
     ],
-    "farandula": [],
+    "farandula": [
+      {
+        "title": "Las parejas de la farándula peruana que sorprendieron con su separación en 2026 - La República",
+        "summary": "Las parejas de la farándula peruana que sorprendieron con su separación en 2026 &nbsp;&nbsp; La República",
+        "source": "La República",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDNPVHNRem9uUF9IWkVBUXhwUXpYd2k3V2h2YUZnanV0aXZjdzZ2ZU5JOXNpcTY0Z25PLUZzTTRubU10YTFNZ1hyUERnLTBnVGFueGhOZ2g2QWkyUzhJR2VaYjE5VC1GM1hwakVhb25WOEdET1pjMmEwMjY2MnB5UWxfRGd5UzNYelljRGhnZHg3dTNodkprQnE4YzUybllsWVZmZmlqaEFuZktqZUNZTnhVQlR1WFp0ZmxoNWJYb3MwZEUxT1RjaGFkVzk3Z9IB0wFBVV95cUxOWXZaMnNMb0NHaVY4RWdmY1FYTWJUSkd2dERXLTNLM20yQUJLdUhGcklIOHVtWkZ4LTdJQ2JZd1huZ2RCS0xlT183YUxpUDNfb0dlUlR4Z0tZODcyV0VmMVUxZ2cxRW5SeDg2Q2FLUjg5NUxXUDBMbTk5Zm9BNzkxNDdLOUdGOFI3WGZEbEw2RjdRQTFQa0lQZVlWSWwzVHpTQk52WmpOdURCcUduTURKWmJyVnp4S1p1TEE5WTZWMTJhZ0FQZDRabFJjdEkyVTJiY2g0?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-27T15:23:52.000Z"
+      },
+      {
+        "title": "Las separaciones más sonadas de la farándula peruana en 2026: parejas que terminaron sus relaciones - Infobae",
+        "summary": "Las separaciones más sonadas de la farándula peruana en 2026: parejas que terminaron sus relaciones &nbsp;&nbsp; Infobae",
+        "source": "Infobae",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUWp4eDZ2dzRzdHVYYVNSaHNwNkpVdU5VbjVwY3V3bHRacGNpcVN3Nm1kOEJUdkZ5cnpCNGxLZVZ6Y0U5UnE5RWhKZ2VyT0ZxalNabEE5eWQxdHVEdDRNbWRXU0o5N2Y5R0xsdHNGNTNrSUVYUFY2YkZRZnVtN3Jhbmc4N2Z0QzJYM2tobkJvYkJRU09IOVl6eXFXY3A3WjhDOUZKeDJPY2luM0RiaEFMYWtyeDRWQnBHUWdzY3ZBZ0x0SVlEcENkdEVtMUozT3dFeTN2LXh30gHwAUFVX3lxTFBTZWptckVPb1pWeTg3UkhqWFllbkdHVWtUYmdkOGhUbUw2THRiYUNwdkZoUzhUWU92eVVWVFZiQ3RVWTJFd1BPTy1rdjVpdzBEcXBMOGtYLXZfZmVnLVNXYWxKQkE2VVJNTUxpbjluSGdXakl0bzVMbHQ0c2RqUEUwWlNrUjFsMGFVSzVDVkhvRWpSU0g0UHVsLVB2aFprR3JWQ3duSXNpdVR4emlJSW9EMmM2YzRHOVQtcWdhM09qQXJkX2N4LUdUZjJZS3p4d1pUOTd5cXJyQmNCUEY5Q25IcFpFM3VZVkJRRFNvYk1Kbw?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-27T14:34:00.000Z"
+      },
+      {
+        "title": "Farándula peruana 2026: romances, bodas y separaciones - América TV",
+        "summary": "Farándula peruana 2026: romances, bodas y separaciones &nbsp;&nbsp; América TV",
+        "source": "América TV",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZXVwclpmTTVWVkFSUlBlcnc4QUZ5cTRfTkhONmhuY0VRcmVqcFhKSDBDSEJIN3k3enhvZjlZUU5lQi04SnpzeVlFU2VBNDQ3NFROU2M4bTVwRkV2NXBkMTJfUFV4OVM0d3JJZWpKa3NEblhIRGJ5NWs3WFZtNHZ0Q3VxLUNoYUkzampEeGZCNEU2TDZnRm5KVmx1X2VCTWlqWnVYMmgxZEx6a0lXQjJNOEpKNNIBuAFBVV95cUxNN1F5R2xhc08wNG1LMkpTR3hUcHozam5TdW90WWZkYVlZSDBCTVZETXlUdWhmZC1vR2FESFNiNVhFWnFqS0RhQndqeVBYa0NwSVNQWExjUUtRQ2ZhYkdTNFlvN1lvcDBlY3BjZWM5QXBvb1BBLVJjcEttQUlxM3FTOVZob2oxVExuQ0p4VDFKclA3QnoyRGZyUVFtUUdqdDRybHlBOV9sRHE5RjJHNEZkVXVYWTRUaXBP?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-26T15:38:00.000Z"
+      },
+      {
+        "title": "¡Lejos de la televisión peruana! Karen Schwarz impacta al revelar en qué está trabajando tras mudarse a España - Trome.com",
+        "summary": "¡Lejos de la televisión peruana! Karen Schwarz impacta al revelar en qué está trabajando tras mudarse a España &nbsp;&nbsp; Trome.com",
+        "source": "Trome.com",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcEFmMm9rbk1QMC05aUlQYnY4VURxdzZleVB1Uy0tQ3EzbEp0UlctRVBVaDA0WXp3X096SXI5RU9PdnRyUGM4a2Jka3JJTTBZOW01d3lWLVFvMW5nTThPZ19MXzJKZjE1Um9rOG9fcEc0SEdlT0dYTEVia1c5UmtuUUdFME4xOU1yVkdMNk1UR2JjMHl4QUdjV1BobV9HTEtObGkxQ2p4VVc1Vm9qU0x4UkN3NzVTeEowVHpydGdMNEpsOGZjRTF0ZWQtTS03MTdjWlA3UXRBNkQ0bWg2UVdJMXIwSldqUHZ1VFhVT3hDQXB3Q1VKVm9acElxdHRmLW9JclhUMF9n0gGaAkFVX3lxTE92MlNzU1lDSC14VXVmTTdvTFlkMjNTeEcwcDRtMExFb1FIWWQ3Ty1qRHFrY016eS1zNVJPbGZVU3p1TWVVTWVteTRmWUwxdFNFbkdJVEFiOFQ5OHdWUS1SYTVCSTUzdzFUSUlGMDBINEdlbjkycERVaEFGclZqVUt1ejFBS08xUXRnbzdlUXFhc0xEMUVUR0QtaUl1T2FRTG1CS2dWMXJsdVBoelZGM2xsQVFmaS0ya3JNcHBjWmlPeVhfaWxoZzFwRUxjeVNYbXlNZ0hOdENpMGpJTlBNcHB4dFlLb0pqbktGLWtzbHJfbEZ5RnlqVm1JaS1WYlo0dUp6VkhGQUliSlhjdWxUa09MTWthSkJZdnFrQQ?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-11T08:00:00.000Z"
+      },
+      {
+        "title": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" - El Popular",
+        "summary": "¡Trágico pronóstico! Anuncian el FALLECIMIENTO de querida mujer de la farándula peruana: \"Es joven y tiene pareja\" &nbsp;&nbsp; El Popular",
+        "source": "El Popular",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVXZ1OHc2VzljWC1WMDh3eEhtdkV5U0ktOVN1R2JvZ3gxaVRCY1JkZThfZHhKZU8yN3AtX1c5Wl9jUmhjc3BjM1dONTdlZGpyb1Z5a1d1b3VueFo4Ykc1TUZmem5PX3htb0pqYk9jeXR1MGxSZmd6VXlkMUZOQ3ZHN0JvaVhZd3FfTzFlLTBQVFAxaC14YnJIQ2UwbDlPb2ZxajZKTXhSbVVMdUtWWFFWSEJLZ3AzZVNiUVRtWlB4NndNZlJFSFkzb3pKSk9sZFBUdG4xcHdVMGdJb25EV3dvUGVBVWUwYnNqd1piMHhacUZfVTNGM0HSAfsBQVVfeXFMT1BKRDJoSzByQ3JuSVZmRVpvYTB1YktFYjAweEFLeFloREUtSk45VGVwWUtuRHAzZFZTdFVPeEd0SmFYb1QzT2hJQ29RMVJtcERFekw3UUFrN3o4RU5pV0p6VmVyMW54MlpfV04yWHMxcVo5RTNxeUM4eUlyN2ZwREUxMHE4NHkyTlJkZjNPUXhxM0x3YTFpdnNmR1dYa1pnaktLeVpGZFpMWnpyeE81NEJXbHVZUXdnOGhMTlBiMUhyQ2JHU1JzbjdsVHQ4UE5zNXJPdHhzN21jVE5oSXhzcE5lTzlHQU9Yb2lVb05xYS02OTdLWU9ELVktWk0?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-10T08:00:00.000Z"
+      },
+      {
+        "title": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 - Facebook",
+        "summary": "🔴🔵Dolor en la farándula peruana: fallece Jim Maelo tras permanecer varios días internado en UCI👇 &nbsp;&nbsp; Facebook",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSDdBaU9OczNqNXlTN0djaHVuMjgxdXpVNlpzMmxzSG45WXdIb1FkRnQ5UGhUV2VnVFk4ak9CbHdYclYzVW9yd3ZMRVhDS3BmRDVkSEFUMDJfazJyV0lWTGU1VzNXQ3l5dHF6REkwRThLMzhGZndNNk1qZlk5WG1VTDBZakdTVUJSdmlYT0M0R2RvbGNmMDlDalhoVFNPZjB0YkFDNG80VHJuWWxqdnZUMFEtRmJnYlRnRDBkdXktQ2ZETXYyNDFGSzVSbGxlVVdNcG9hYWV1UEh1SDdhcEl6LWg3UTYxZ3FRSTY0?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      },
+      {
+        "title": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú - El Men",
+        "summary": "Entretenimiento online: cómo la tecnología está transformando las experiencias digitales en Perú &nbsp;&nbsp; El Men",
+        "source": "El Men",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzNZcUp5RmY1MEd3eEluV01ENmNLMkczNVluRkkxLVFwbTJ1VTFQYTcyVEkyTGlVUHhNX052RHVlRHJiRVRzRDBtamRiVlpHckFtN2wwcVlzejN3T3dvNUhtU3IwMDVYU1hVVnZhNTZwVEppeWhXUkFMUXFZbFM1UkhlNEw1UEJqbVNNeFNSd0UyXzdvNHlsMVEzTTFVaXVBSlZKSDBKb013N01iMTBCdnc5OA?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      },
+      {
+        "title": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana - DSN Noticias",
+        "summary": "Falleció Jim Maelo: cantante de salsa y recordado actor cómico enluta a la farándula peruana &nbsp;&nbsp; DSN Noticias",
+        "source": "DSN Noticias",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVE1hRW1QLXZyV0dldHg4eEdCLUloSVhSR1JoWWNYb3VQZFdSY2RIMXpZYkp4MmozZ0hmN2xVNmo1QS1VWHZicDVCTHBHeTJreUtyMk1zelVxYm85eC1qWTNta3I0QmE5MFBHQkFSUWtYU1hIS2txdUFCNkRWdTR2eXJlaHhpUnIzdm1HNnBPdThtMXhBVVluN0hXdUJKWmpVT3hkVDVYX3RJTGs?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
     "cultura": [
       {
         "title": "Agenda cultural de Lima del 4 al 11 de diciembre: Cascanueces, Happy Music Live, Rústica Fest, coro del Británico y mucho más - Infobae",
@@ -502,8 +632,8 @@
     {
       "id": "negocios",
       "label": "Negocios y emprendimiento",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 8
     },
     {
       "id": "ideas",
@@ -526,8 +656,8 @@
     {
       "id": "farandula",
       "label": "Farándula y espectáculos",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 8
     },
     {
       "id": "cultura",
