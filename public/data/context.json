@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T22:41:50.770Z",
+  "generatedAt": "2027-01-02T03:25:01.536Z",
   "timezone": "America/Lima",
   "region": "Perú y Lima",
   "currentFacts": [
@@ -24,12 +24,28 @@
         "publishedAt": "2026-09-01T00:00:00.000Z"
       },
       {
-        "title": "EN VIVO: Jeanette Alonzo jura como alcaldesa de Lima para el período 2027-2030",
+        "title": "Jeanette Alonzo jura como alcaldesa de Lima: “Yo tomaré las decisiones”",
+        "summary": "Jeanette Alonzo juramenta como alcaldesa de Lima: “Yo tomaré las decisiones”",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/jeanette-alonzo-juramenta-como-alcaldesa-de-lima-yo-tomare-las-decisiones-el-trabajo-de-rafael-lopez-aliaga-sera-de-fiscalizacion-representacion-y-presentacion-de-iniciativa-legislativa-renovacion-popular-ultimas-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/VVSZXEMS3ZEZRCNZWIQN7BXKJI.jpg?auth=741657b60cb0341f06438c26af18a5c9667bda95e1807787cdbe2daf5f34fa1f&smart=true&width=1200&height=812",
+        "publishedAt": "2027-01-02T02:42:11.000Z"
+      },
+      {
+        "title": "Martín Vizcarra: PJ ordena que fiscalía siga tramitando caso por presunto tráfico de influencias",
+        "summary": "El Juzgado de Investigación Preparatoria señaló que el Parlamento debe autorizar la judicialización del proceso contra Martín Vizcarra, en investigación en su contra por presunto tráfico de influencias.",
+        "source": "El Comercio Perú",
+        "url": "https://elcomercio.pe/politica/martin-vizcarra-pj-ordena-que-fiscalia-siga-tramitando-caso-por-presunto-trafico-de-influencias-noticia/",
+        "image": "https://elcomercio.pe/resizer/v2/E22IKM5W5ZFOBMAAV5J76WFT5Y.jpg?auth=4f866a31944e8791251a39b0a2cd9c08faf5abfd31fd405256a39dfcf56c5480&smart=true&width=5472&height=3648",
+        "publishedAt": "2027-01-02T02:30:22.000Z"
+      },
+      {
+        "title": "Jeanette Alonzo jura como alcaldesa de Lima para el período 2027-2030",
         "summary": "Jeanette Alonzo Contreras -quien fue elegida como segunda regidora de Renovación Popular- asume este 1 de enero como nueva alcaldesa de Lima para el período 2027-2030. La ceremonia de juramentación, así como la instalación del Concejo Metropolitano se realizará a las 5 de la tarde.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/jeanette-alonzo-asume-este-1-de-enero-como-alcaldesa-de-lima-para-el-periodo-2027-2030-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/2LZYXGUKGBEHJPZGEVPLDLO3IM.jpg?auth=d150523dc302eb62ba446a2c4929b903cee0d7fd149b4c124c01690536fadcca&smart=true&width=1920&height=1080",
-        "publishedAt": "2027-01-01T22:09:06.000Z"
+        "image": "https://elcomercio.pe/resizer/v2/G7Z3TOR6SVHZDA3LITFTFTYN44.jpg?auth=beea793c245109b66172e02be3a188630137048fe65f6f1ab8e19686ca0d48a8&smart=true&width=1280&height=854",
+        "publishedAt": "2027-01-02T00:40:34.000Z"
       },
       {
         "title": "JP plantea que conductores sancionados por ebriedad y accidentes vuelvan a obtener licencia: ¿segunda oportunidad a costa de la seguridad vial?",
@@ -56,31 +72,23 @@
         "publishedAt": "2027-01-01T19:01:07.000Z"
       },
       {
-        "title": "Martín Vizcarra: PJ ordena que fiscalía siga tramitando caso por presunto tráfico de influencias",
-        "summary": "El Juzgado de Investigación Preparatoria señaló que el Parlamento debe autorizar la judicialización del proceso contra Martín Vizcarra, en investigación en su contra por presunto tráfico de influencias.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/martin-vizcarra-pj-ordena-que-fiscalia-siga-tramitando-caso-por-presunto-trafico-de-influencias-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/E22IKM5W5ZFOBMAAV5J76WFT5Y.jpg?auth=4f866a31944e8791251a39b0a2cd9c08faf5abfd31fd405256a39dfcf56c5480&smart=true&width=5472&height=3648",
-        "publishedAt": "2027-01-01T17:59:39.000Z"
-      },
-      {
         "title": "Congreso establece nuevo horario laboral de 7 a.m. a 3 p.m. desde el 1 de enero tras norma del Gobierno",
         "summary": "El Congreso de la República estableció un nuevo horario laboral para los trabajadores del Servicio y de la Organización Parlamentaria, que entrará en vigencia desde el jueves 1 de enero de 2027. A partir de esa fecha, la jornada de trabajo será de 7:00 a.m. a 3:00 p.m., según un comunicado de la Oficialía Mayor.",
         "source": "El Comercio Perú",
         "url": "https://elcomercio.pe/politica/congreso/congreso-establece-nuevo-horario-laboral-de-7-am-a-3-pm-desde-el-01-de-enero-de-2027-ultimas-noticia/",
         "image": "https://elcomercio.pe/resizer/v2/2OETYLYCXVDMFPBVK3QCM5YHBA.jpg?auth=6711901d9dd77295f3b3085d528d7303a20c69931ce23fcb7de1a4f52213bc99&smart=true&width=1200&height=821",
         "publishedAt": "2027-01-01T16:50:10.000Z"
-      },
-      {
-        "title": "Escenario político 2027: Estos son los casi 40 partidos perderían la inscripción y los 20 que mantienen vigencia",
-        "summary": "Especialista José Tello advierte que podemos volver a escenas del pasado de ver a agrupaciones ofrecer productos a cambio de firmas, o que se podrán ver casos de compras de membretes legales vigentes.",
-        "source": "El Comercio Perú",
-        "url": "https://elcomercio.pe/politica/partidos/escenario-politico-2027-estos-son-los-casi-40-partidos-perderian-la-inscripcion-y-los-20-que-mantienen-vigencia-noticia/",
-        "image": "https://elcomercio.pe/resizer/v2/NJIDGTA5WRHPVJBVZ7AWEGP7OA.jpeg?auth=4547565fe3638816d920421505510e317055c7ea36c333e749d128cc36b7bf61&smart=true&width=1248&height=831",
-        "publishedAt": "2027-01-01T12:21:32.000Z"
       }
     ],
     "economia": [
+      {
+        "title": "Desde hoy sube valor de la UIT a S/ 5,700, ¿qué implica esto?",
+        "summary": "El Poder Ejecutivo subió el valor de la Unidad Impositiva Tributaria (UIT) para el año 2027 a S/ 5,700. La medida fue oficializada mediante el Decreto Supremo N° 325-2026-EF, publicado este miércoles 30 de diciembre en el diario oficial El Peruano.",
+        "source": "Gestión",
+        "url": "https://gestion.pe/economia/gobierno-sube-valor-de-la-uit-a-s-5700-para-este-2027-que-implica-esto-noticia/",
+        "image": "https://gestion.pe/resizer/v2/LWD3NG3UYFH67LXC4KLCA67NZY.png?auth=0fc5d0c4b60cab5e11349ac53e7a8c8d43f230aa93931fe234131899539fdb2f&smart=true&width=1672&height=941",
+        "publishedAt": "2027-01-01T22:46:00.000Z"
+      },
       {
         "title": "Minem amplía medidas excepcionales para evitar desabastecimiento de combustibles",
         "summary": "El Ministerio de Energía y Minas (Minem) extendió hasta el 22 de enero las medidas excepcionales que flexibilizan temporalmente las obligaciones de mantener reservas de combustibles.",
@@ -122,14 +130,6 @@
         "publishedAt": "2027-01-01T16:29:00.000Z"
       },
       {
-        "title": "7 claves que marcarán el rumbo de la economía peruana en 2027",
-        "summary": "La economía peruana cerró el 2026 con un crecimiento esperado de 3.1%, en medio de los severos efectos del fenómeno El Niño (FEN). Para este año, tras una desaceleración prevista para el avance del PBI en el primer trimestre, se espera un rebote en la segunda parte del año.",
-        "source": "Gestión",
-        "url": "https://gestion.pe/economia/economia-peruana-2027-7-claves-que-marcaran-el-rumbo-de-la-dinamica-de-peru-noticia/",
-        "image": "https://gestion.pe/resizer/v2/GB762NA43JDLJOCCQRF4EASZBA.png?auth=2b733e178d814c3c1107d9380b5801dc8ff82e8e7e383086acafa8033dfe2e99&smart=true&width=1200&height=800",
-        "publishedAt": "2027-01-01T16:28:00.000Z"
-      },
-      {
         "title": "Accidentes en playas: ¿en qué casos se puede exigir una indemnización a la municipalidad?",
         "summary": "Conozca cuándo una municipalidad puede ser responsable por accidentes en playas públicas y qué requisitos deben cumplirse para exigir una indemnización.",
         "source": "Gestión",
@@ -138,12 +138,12 @@
         "publishedAt": "2027-01-01T16:28:00.000Z"
       },
       {
-        "title": "Servicios es el protagonista: sector llega a 2.4 millones de empleos, ¿qué rubro destacó?",
-        "summary": "El empleo formal en el sector servicios (dentro del sector privado) creció un 5% interanual en octubre. Implementó 114,000 puestos adicionales respecto a octubre del año anterior.",
+        "title": "7 claves que marcarán el rumbo de la economía peruana en 2027",
+        "summary": "La economía peruana cerró el 2026 con un crecimiento esperado de 3.1%, en medio de los severos efectos del fenómeno El Niño (FEN). Para este año, tras una desaceleración prevista para el avance del PBI en el primer trimestre, se espera un rebote en la segunda parte del año.",
         "source": "Gestión",
-        "url": "https://gestion.pe/economia/servicios-es-protagonista-en-empleo-formal-sector-llega-a-24-millones-de-empleos-que-rubro-destaco-noticia/",
-        "image": "https://gestion.pe/resizer/v2/CSI45GHFYJFNDMP2TQBGLTZZ2Q.png?auth=73bf10ac1a31b4eaba19681e88d3233e49984fec139933706fd23478c3f888f4&smart=true&width=1045&height=682",
-        "publishedAt": "2027-01-01T16:27:00.000Z"
+        "url": "https://gestion.pe/economia/economia-peruana-2027-7-claves-que-marcaran-el-rumbo-de-la-dinamica-de-peru-noticia/",
+        "image": "https://gestion.pe/resizer/v2/GB762NA43JDLJOCCQRF4EASZBA.png?auth=2b733e178d814c3c1107d9380b5801dc8ff82e8e7e383086acafa8033dfe2e99&smart=true&width=1200&height=800",
+        "publishedAt": "2027-01-01T16:28:00.000Z"
       }
     ],
     "sociedad": [
@@ -217,9 +217,9 @@
         "title": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores - Business Empresarial",
         "summary": "Bold inaugura sus primeros dos hubs en Perú para acercar sus soluciones financieras a los emprendedores &nbsp;&nbsp; Business Empresarial",
         "source": "Business Empresarial",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVTdWbnZoTmtYZmJyZjNsZnVRa0xaS3BXMjQ3bGZfMVZGZnd0ejBCRnBiVFRZWXFUSm5PejE4QnBSNVR2YjNtVy13bFhGeW1NWEpuOENodWhLbjY0eV9vSndYSnRfbEZnZVI4Sl8tQUtqaTBiRGV4b1BLSy15N09IUDBFVkV1TmVPOG1BdFJXQ3M5TEZRMUpZWDVUSUljNlhWZTRFRDdyUG9OM1hWcktJMkJER0NMR090S2hFMDJmeFBKREVsbE9fU1JOUGl5R1o3dFBweE9HTS1XR2s?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSXBYUVh3U0c0UUJYUEs4amNDR0hlZ0p1MUtnZ3Zwd0RaZE1tQ3dkU1hTYXZIaDhYM0tQTFlYNW95NHBGUEJxYmIxX05uWGwyRzZyYWZubEhwUVJqc1hyV1R3di1VNWVEWEhNUmF1M1hWbkMtX3FnampPaEFVZW9jTzM3WDZjTmNUQkxMMVBqUlY2WEYxYU42N0Q1NFFjLUpzZzZMazlDVGxwMVFxOHBYVGdwUUZybElzN2tubFBIdmQ4Y2VuMkdVYVNrNURBd3FfeldlNU9sRDFJMUJDQ0E?oc=5",
         "image": "",
-        "publishedAt": "2026-12-17T01:48:41.000Z"
+        "publishedAt": "2026-12-30T04:10:27.000Z"
       },
       {
         "title": "Emprendimiento silver: cinco formas de aprovechar la IA para hacer crecer sus negocios - Gestión",
@@ -312,6 +312,14 @@
         "publishedAt": "2026-11-18T08:00:00.000Z"
       },
       {
+        "title": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú - Diario Correo",
+        "summary": "Día de la Mujer Emprendedora: 4 claves para impulsar un negocio tecnológico en el Perú &nbsp;&nbsp; Diario Correo",
+        "source": "Diario Correo",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0poQURJU3pFU1hEWkgyeWljNzJrZGJvNXRZaExvaDZtbHVJdi0zRnJSSFBVV0tIakRhdWkxbWdBTTRWZklrVzRDd2x4VjR4MjRPb2xPVDExNGhCYmhKSWYyQzRERV9PR0h5UlM0X0k4YXhtYUFLMTYzbC1EX3lCUUtiTnN1c2xiMXBmVU93ZHZRSkZvN2NFUHcyU1E0TFAyUXZ3R1lrWk5lTkk4TWs4REhhdFFyNlNEZEJ2MEFDQl_SAdQBQVVfeXFMTkpZTkpPS1J5VkZXRW1MMHpxZFNfSXBfZ3RHM01Ld242bE9ZQnZiQ2FmTVVnVmtQcF9haG42R2dhM011a0tpVlFiUnYzcVpLa0FManVDOVhXd0VrUVdDMnFHZXpuamJQcUNKMUxFVmVxUkpycEx5YzlXX0FSLWJUSXVYakpCMjBWQVMyZXVOaU5BYlpvTF9TajB0MFBySTE1UmVmMFpvUEtxOWQ4MnZuQjd1U2lhZTdUbFVTbVJvaWhHclNmMkhrbGhnVlpReGpjTG9NcE4?oc=5",
+        "image": "",
+        "publishedAt": "2026-11-17T08:00:00.000Z"
+      },
+      {
         "title": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 - Infobae",
         "summary": "Universidad peruana lleva agentes de IA a sus cursos: 850 docentes ya están certificados y busca llegar a 4.000 &nbsp;&nbsp; Infobae",
         "source": "Infobae",
@@ -334,14 +342,6 @@
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVJkekMyMWViTm5CMnJKVURrMElOTmxIVlFiYlMzZUUwMTNQdnRlSFpEdllGOXRTc2ZPNmtGcXN2RW12YVFVSkh5amNiTmxsMy04NDlBWGl0ZjQ5c284MmhmNFNta3NFZnowVUxZSU1GblFyMVpOQjA5ckU0clZkUzMwX2VNRVdNXzNDcVI1RW9DWV9MXzE2WmM2RGlEZmNuMXAxTWJGbW12OVE0M2ZQLV9JbDRHWllRVzJIT0QyOC1vRGV3UkHSAdoBQVVfeXFMTjRsemR4bV9tUEZJZWZmelRuUjdRdzRxVXozUmtpV3Y4N2I0ZnRlc2FHSVBQVkxTMXZrbHpwU3R0MW5wa1dfN29ZSXppUGhncExPUzJvc3h6TFV6YTJCNGpyUzVDSG5ZeEJ0MzdJNTZyU2p5eVluNVlPSnRIQkY3b3MxZ2pxYmpVN1d3aE9SVzNqQ2h4TEpldnZIZUt3VlhpSktzUDRGY3U5emJWWVNrT0Z1WTZOeEVWZHBHZkRRaU85bDVZQjBWY2RlYmlBcVV0UDZGeHhteVl4cWc?oc=5",
         "image": "",
         "publishedAt": "2026-10-16T07:00:00.000Z"
-      },
-      {
-        "title": "Competencias para liderar la innovación: 9 aprendizajes clave - Gestión",
-        "summary": "Competencias para liderar la innovación: 9 aprendizajes clave &nbsp;&nbsp; Gestión",
-        "source": "Gestión",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVElickVobE9LM1B4N242VXhZb3JYX01XVXJFMklfQmNhWFhpdTA2cHZLenJ5SEZiR2hKcVVkWGdZQUIyV3U3MjNCX3pkN0JoX21UUW5Nc0JWSVFkeGZ5Um53bUxlblJLSWRkOXdFYTNFZWQzcVVodno0UUd1X1ljM0ZDck96X0hIeGljN1lHQlpJaVVWdnVBenJ4cERMT2U0Y1ZQcHluaVRkSE0zVWFtcE4xWlZCYVFBOFZXNHhYVmkxc3FMWkdOMVBXZHlmQWNhOHN1TFF0MmZDQjlWZENXWFdhTW9iUXRNS29sMXJSOXVyZw?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-05T07:00:00.000Z"
       }
     ],
     "ia": [
@@ -544,6 +544,14 @@
     ],
     "cultura": [
       {
+        "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
+        "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
+        "source": "tvperu.gob.pe",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjc5M3NpSVJMa0t6TUVBbkNicDlON1V1TzQwYjV5Qk9QZzYySEFhdjFTSmlZcFNpZGlKQWJIaVhicm53WExjNXRtUUlRcTNMWEtwZ2ZMMWs0NjduU3k4ZzZmNmxCTXQ3ejhGLWhiSUlOQlN5eHFmd3ZQUFlwYjRyQXpsZkZHZnBEdGJaRXhKMjktYmMyUDlxQVZCMjc2ZExLMmtreUl4a0JuTDQ1WVRaUFA3c3c?oc=5",
+        "image": "",
+        "publishedAt": "2026-12-31T15:28:00.000Z"
+      },
+      {
         "title": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado - RPP Noticias",
         "summary": "Candelaria en Lima: pese a cancelación de evento, titular de la Federación Regional de Folklore y Cultura de Puno fue ratificado &nbsp;&nbsp; RPP Noticias",
         "source": "RPP Noticias",
@@ -574,14 +582,6 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTNkd0ZBVmN4TmhTRHIxTGNQckZQaXpEMDJzYlM5SVhIaWVnMGlEemwwcFRwcUpCeTRyNzVkQm5KWEtPSTdMN0dtY3RvblBvNjNrMDVHc3NzcVBoT015YnZ2OFZULWdWTE84R011SU9iTmR4SmUzZjI3bk1QVlR2MGhpZjlDeE0tMVFObUxmbGZ5aEcwVHR6UFpfbHVlR1dNWm5YdVJWdVlYQWJPcHNLWFRxWFhXY05SREpHVTltRnBJWEHSAd4BQVVfeXFMUENPaTh4WVpFRDg1ZjFseGdlbThTY2RaREpJQVZRWkg3NWZwS2x4c0JiMGhCS2tndWtpa0pmZW1iOTZma3RtSHdSUTdpejdrZ3cwdGRvV0hRV1pFQ29wbm5COGZFcTB2WUtDbTczT1NNcHF6cnFhQXZ1ZlVEWUhkVFk4MEl1aXNCclJhUGhCWnZPanFORVVXYjBnc3pDR1d0T3FOWjZYT1V1T2VLdWJ4ZWhxSEFHcHVleWwtb0Fhblp6TFZjV1Nvb2hxd1ZSSmVkX2VFTFZTMW5LQS1lcC1R?oc=5",
         "image": "",
         "publishedAt": "2026-11-09T08:00:00.000Z"
-      },
-      {
-        "title": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima - tvperu.gob.pe",
-        "summary": "Anime Perú Fest reunirá música, cosplay e invitados internacionales en Lima &nbsp;&nbsp; tvperu.gob.pe",
-        "source": "tvperu.gob.pe",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlgyQTlFOTA4WTBFaUozWWt1Y2VyZXNkZWdPNjRjalRPLXVUdF9pYzEwdDBkNjIycFE5YmhOQ0ZBekdQZEg2RkJDZFVFZnpsT2pzS05lTGFoUE00MTB2TUtVWThLVUdWRFNienRsWnNRWXh6ZEJvTncyWXRVZHZlNkUxZVo4R0tGU2QxN25HcUxISVYyVTFqbnM1UjRvZHhrQzZMdmNSUXl0MEczUTE0dVJJaTI0VHdGeGc?oc=5",
-        "image": "",
-        "publishedAt": "2026-10-27T23:01:47.000Z"
       },
       {
         "title": "31 Minutos llega a Lima con “Radio Guaripolo Tour 2026”: humor, música y canciones que ya son parte de la cultura pop - Blog Joinnus",
